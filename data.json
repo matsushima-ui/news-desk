@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T05:18:27.814Z",
+  "syncedAt": "2026-11-29T05:18:50.843Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,142 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "2025年度の「不適切会計」開示 35社・41件に減少 開示企業は12年ぶり40社を下回る、粉飾決算は7件",
+      "url": "https://news.yahoo.co.jp/articles/5536a6ff1ad9658ebaec3144a39f467c69cbca71",
+      "source": "Yahoo!ニュース（東京商工リサーチ）",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "東京商工リサーチの調査で、2025年度に「不適切会計」を開示した上場企業は35社・41件に減少し、開示企業数は12年ぶりに40社を下回ったことが分かった。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【速報】与党、暗号資産は「分離課税」へ、金商法施行の翌年から適用──税制改正大綱",
+      "url": "https://news.yahoo.co.jp/articles/dccba4da4751daea2f916ae603ccf3fe714954a9",
+      "source": "Yahoo!ニュース（CoinDesk JAPAN）",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "与党の税制改正大綱で、暗号資産の課税方式を金融商品取引法施行の翌年から分離課税とする方針が示された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "株価下落で日銀は12月利上げを見送りへ 注目は植田総裁の名古屋講演",
+      "url": "https://news.yahoo.co.jp/articles/2be26dac7493f304767aadf66dab089f5653ea3e",
+      "source": "Yahoo!ニュース（TBS CROSS DIG with Bloomberg）",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "株価下落を受け日銀が12月の利上げを見送るとの観測が強まっており、植田総裁の名古屋での講演内容が焦点となっている。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "【日経平均株価考察】キオクシアの好決算を受けて底堅い展開か",
+      "url": "https://news.yahoo.co.jp/articles/857b5463f853d5aa48fe3e3aba9b963d6c823ec6",
+      "source": "Yahoo!ニュース（LIMO）",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "キオクシアの好決算を受け、日経平均株価は底堅い展開になるとの見方が示された。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "早期事業再生法の概要とポイント",
+      "url": "https://www.businesslawyers.jp/articles/1484",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "早期事業再生法の概要と、企業が押さえておくべきポイントについて解説された。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "【2026年11月更新】能動的サイバー防御法（サイバー対処能力強化法）の企業対応　施行令・主務省令を踏まえた届出・報告義務を弁護士が解説",
+      "url": "https://unitis.jp/articles/16521/",
+      "source": "UNITIS",
+      "publishedAt": "2026-11-28T22:06:57.000Z",
+      "summary": "能動的サイバー防御法（サイバー対処能力強化法）について、施行令・主務省令を踏まえた企業の届出・報告義務の実務対応を弁護士が解説した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "ＮＹ株４日続伸、５９１ドル高 ハイテク株に買い",
+      "url": "https://www.jiji.com/jc/article?k=2026112800086&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "ニューヨーク株式市場でダウ平均は4日続伸し591ドル高となり、ハイテク株に買いが広がった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "アメリカで年末商戦本格化 「ブラックフライデー」、物価高でも消費堅調―格差は拡大",
+      "url": "https://jiji.com/jc/article?g=int&k=2026112800088&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "米国で年末商戦「ブラックフライデー」が本格化し、物価高にもかかわらず消費は堅調だったが、所得層による消費格差は拡大しているとされる。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米空軍の中核システムに不正侵入 被害の全容把握急ぐ―報道",
+      "url": "https://www.jiji.com/jc/article?k=2026112800105&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "米空軍の中核システムに不正侵入があったと報じられ、被害の全容把握が急がれている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米オープンＡＩ、アップル側を反訴 製品開発に圧力",
+      "url": "https://www.jiji.com/jc/article?g=int&k=2026112800181",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "米オープンAIがアップル側を反訴し、製品開発を巡り圧力をかけられたと主張していることが伝えられた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "学校近くで爆発、生徒７人死亡 約１００人負傷、鉱山用爆薬事故―アフガン",
+      "url": "https://www.jiji.com/jc/article?k=2026112800325&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "アフガニスタンの学校近くで鉱山用爆薬による爆発事故が発生し、生徒7人が死亡、約100人が負傷した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "与党候補が敗北宣言 台北市長選",
+      "url": "https://www.jiji.com/jc/article?k=2026112800344&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "台北市長選で与党候補が敗北を宣言したことを伝える記事。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "原潜導入「検討し結論」 ３文書明記で政府調整",
+      "url": "https://www.jiji.com/jc/article?k=2026112800078&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "政府は安保関連3文書に原子力潜水艦の導入について「検討の上で結論を得る」との文言を明記する方向で調整していることが分かった。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "政党収入さまざま、グッズ販売・YouTube広告・動画講座 個人収入にはオンラインサロンや同人誌販売も―収支報告書",
+      "url": "https://jiji.com/jc/article?g=pol&k=2026112800080",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "2025年の政治資金収支報告書で、政党収入にグッズ販売やYouTube広告、動画講座、個人収入にはオンラインサロンや同人誌販売なども計上されていたことが分かった。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "宮城・七ケ宿町の山中に２遺体 不明少女か、誘拐容疑で男逮捕―身元確認進める・神奈川県警",
+      "url": "https://www.jiji.com/jc/article?k=2026112800022&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "宮城県七ケ宿町の山中で2遺体が見つかり、不明になっていた少女とみられる中、神奈川県警は誘拐容疑で男を逮捕し身元確認を進めている。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "鎌田大地、不注意運転で起訴 サッカー",
+      "url": "https://www.jiji.com/jc/article?k=2026112800205&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "サッカー選手の鎌田大地が不注意運転の疑いで起訴されたことを伝える記事。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "海産物の強引勧誘、トラブル相次ぐ 年末にかけ増加傾向―国民生活センター",
+      "url": "https://www.jiji.com/jc/article?k=2026112800241&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-28T03:00:00.000Z",
+      "summary": "国民生活センターによると、海産物の強引な勧誘によるトラブルが相次いでおり、年末にかけて増加する傾向があるという。"
+    },
     {
       "categoryId": "base-economy",
       "title": "11月27日のNY為替概況",
@@ -106,6 +242,22 @@
       "summary": "大阪府で運転免許試験の予約が急に埋まる事態が発生し、不正の可能性があるとして府警に問い合わせの電話が殺到した。"
     },
     {
+      "categoryId": "base-accounting",
+      "title": "税収格差「自治体の声受け止め」 是正策、税制改正で対応―高市首相",
+      "url": "https://www.jiji.com/jc/article?k=2026112700713&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "高市首相は自治体間の税収格差について「自治体の声を受け止める」とし、是正策を税制改正で対応する考えを示した。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "ふるさと納税手数料、引き下げへ 段階的に１０％未満に―政府・与党",
+      "url": "https://www.jiji.com/jc/article?k=2026112700994&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "政府・与党はふるさと納税の仲介手数料について、段階的に10％未満へ引き下げる方針を示した。"
+    },
+    {
       "categoryId": "base-economy",
       "title": "来週の日経平均見通し（11/30～12/4）｜1,211円高と大幅反発！6万円台回復なるか？エヌビディアCEOの議会聴取と米雇用統計が焦点",
       "url": "https://www.gaitame.com/media/entry/2026/11/27/163540",
@@ -120,6 +272,14 @@
       "source": "Investing.com（フィスコ）",
       "publishedAt": "2026-11-27T03:00:00.000Z",
       "summary": "27日の東京株式市場で日経平均株価は1147円高となり、来週は配当金再投資の動きにも関心が集まるとされる。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "【独自】基礎控除上乗せ、見直し先送り 所得税、最大４２万円―政府・与党",
+      "url": "https://www.jiji.com/jc/article?k=2026112700712&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "政府・与党は所得税の基礎控除上乗せ措置（最大42万円）の見直しを先送りする方向で調整していることが分かった。"
     },
     {
       "categoryId": "base-economy",
@@ -170,6 +330,14 @@
       "summary": "邦人女性殺害事件の遺族が、時効まで残り1年弱となる中、タイ外相に事件解決を訴えた。"
     },
     {
+      "categoryId": "base-law",
+      "title": "ＡＩ法改正で罰則導入へ サイバー攻撃多発受け",
+      "url": "https://www.jiji.com/jc/article?k=2026112700977&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "サイバー攻撃の多発を受け、政府はAI関連法の改正により罰則規定を導入する方向で検討していることが分かった。"
+    },
+    {
       "categoryId": "base-politics",
       "title": "日ロ首脳の接触認める 「関係改善に期待」―ロシア外務省",
       "url": "https://www.jiji.com/jc/article?k=2026112700111&g=pol",
@@ -211,11 +379,27 @@
     },
     {
       "categoryId": "base-politics",
+      "title": "自民、政活費ゼロに 廃止を１年前倒し―政治資金",
+      "url": "https://www.jiji.com/jc/article?g=pol&k=2026112700783",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "自民党が政策活動費を廃止する方針を1年前倒しで実施し、支出額をゼロにすることを決めた。"
+    },
+    {
+      "categoryId": "base-politics",
       "title": "欧州製優遇策、対日配慮を要請 高市首相、仏産業界に",
       "url": "https://www.jiji.com/jc/article?k=2026112700859&g=pol",
       "source": "時事ドットコム",
       "publishedAt": "2026-11-27T03:00:00.000Z",
       "summary": "高市首相がフランスの産業界に対し、欧州製品を優遇する政策において日本への配慮を要請した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "薄氷の問責否決、火種消えず 与党にも批判、野党追及継続―減税・定数巡り攻防激化へ",
+      "url": "https://www.jiji.com/jc/article?k=2026112700938&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "参院での文科相問責決議案が僅差で否決されたが与党内にも批判があり、消費税減税や衆院定数削減を巡る与野党攻防が今後激化するとみられている。"
     },
     {
       "categoryId": "base-society",
@@ -224,6 +408,22 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-27T03:00:00.000Z",
       "summary": "東京都中野区の商店街で歩行者がけがをする事故があり、警視庁は芸人のあべこうじさんにひき逃げの疑いがあるとして捜査している。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "現場付近で情報提供呼び掛け 会社員刺殺事件から１５年―警視庁",
+      "url": "https://www.jiji.com/jc/article?k=2026112700294&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "会社員が刺殺された事件から15年を迎え、警視庁が現場付近で情報提供を呼び掛けていることを伝える記事。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "事件直前、管理人室に１～２分滞在 被害者とやりとりか―駐輪場刺殺・福岡県警",
+      "url": "https://www.jiji.com/jc/article?k=2026112700767&g=soc&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T03:00:00.000Z",
+      "summary": "福岡県の駐輪場刺殺事件で、容疑者が事件直前に管理人室に1〜2分滞在し被害者とやりとりしていた可能性があることが分かった。"
     },
     {
       "categoryId": "base-society",
@@ -328,6 +528,14 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-26T03:00:00.000Z",
       "summary": "衆議院の委員会で予定されていた比例代表定数削減法案の26日の採決が見送られ、野党は審議が不十分だとして反発した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "問責可否、消費減税へ波及 迫る会期末、自民に延長論",
+      "url": "https://www.jiji.com/jc/article?k=2026112601104&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-26T03:00:00.000Z",
+      "summary": "文科相への問責決議案の可否が消費税減税法案の審議にも影響し、会期末が迫る中、自民党内で会期延長論が浮上していることを伝えた。"
     },
     {
       "categoryId": "base-society",
@@ -554,22 +762,6 @@
       "summary": "24日の東京株式市場で日経平均株価は大幅反発し、前日比2286円高となった。米国の経済指標や企業決算の内容に関心が集まったことが背景とみられる。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "日経平均の上げ幅が2100円突破",
-      "url": "https://s.kabutan.jp/news/n202611240349/",
-      "source": "株探",
-      "publishedAt": "2026-11-24T22:13:56.000Z",
-      "summary": "24日の東京株式市場で日経平均株価は急反発し、取引時間中に上げ幅が2100円を突破した。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均 大引け｜急反発、エヌビディア効果でAI関連に買い戻し（11月24日）",
-      "url": "https://kabutan.jp/news/marketnews/?b=n202611241187",
-      "source": "株探",
-      "publishedAt": "2026-11-24T22:13:56.000Z",
-      "summary": "24日の東京株式市場で日経平均株価は大引けにかけて急反発し、米エヌビディアの好調な決算を受けてAI関連銘柄に買い戻しが広がった。"
-    },
-    {
       "categoryId": "base-politics",
       "title": "運輸安全委法、次期国会で改正へ 自動運転事故を調査対象に",
       "url": "https://www.jiji.com/jc/article?k=2026112400570&g=pol",
@@ -610,22 +802,6 @@
       "summary": "各省庁から令和9年度（2027年度）の税制改正要望が出そろったことを伝える記事。"
     },
     {
-      "categoryId": "base-accounting",
-      "title": "第279回 令和8年度税制改正によるインボイス制度に係る改正",
-      "url": "https://www.zeiken.co.jp/zeikenpress/?p=14868",
-      "source": "ZEIKEN PRESS（税務研究会）",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "令和8年度税制改正によるインボイス制度に関する改正内容を解説した記事。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "COP31が決裂、化石燃料からの脱却で各国合意に至らず",
-      "url": "https://www.cnn.co.jp/world/35255289.html",
-      "source": "CNN.co.jp",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "気候変動対策の国際会議COP31が決裂し、化石燃料からの脱却を巡り各国が合意に至らなかったことを伝える記事。"
-    },
-    {
       "categoryId": "base-law",
       "title": "2026年12月1日施行「改正公益通報者保護法」 4つの法改正ポイントをわかりやすく解説",
       "url": "https://hrmos.co/roumu-journal/whistleblower-protection-amendment/",
@@ -642,60 +818,12 @@
       "summary": "旧統一教会が献金勧誘を巡り「訴訟を起こさない」とする念書を根拠に勝訴していた判決を最高裁が破棄し、念書は無効との初判断を示した。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "相場展望 11月23日号 米国株：アンソロピック上場も期待外れ、AI株冷え込み、NYダウ大幅下落 日本株：日経平均は「弱気相場」入り、年初来安値銘柄が続々：中島義之",
-      "url": "https://www.zaikei.co.jp/article/20261124/878810.html",
-      "source": "財経新聞",
-      "publishedAt": "2026-11-23T15:00:00.000Z",
-      "summary": "米国株はアンソロピック上場が期待外れとなりAI株が冷え込みNYダウが大幅下落、日本株は日経平均が弱気相場入りし年初来安値銘柄が続いていることを解説した記事。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "ＮＹ市場 この後のイベント - 2026年11月23日21:50",
-      "url": "https://fx.minkabu.jp/news/385198",
-      "source": "みんかぶ FX/為替",
-      "publishedAt": "2026-11-23T12:50:00.000Z",
-      "summary": "ニューヨーク市場でこの後予定されているイベントについてまとめた記事。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "イラン再攻撃の可能性警告 来年以降、交渉決裂なら―米大統領",
-      "url": "https://www.jiji.com/jc/article?k=2026112300216&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-23T03:00:00.000Z",
-      "summary": "トランプ米大統領が、交渉が決裂すれば来年以降イランに再攻撃する可能性があると警告したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "トランプ氏、イラン再攻撃に言及 交渉停滞でいら立ち",
-      "url": "https://www.sakigake.jp/news/article/20261123CO0026/",
-      "source": "秋田魁新報電子版",
-      "publishedAt": "2026-11-23T03:00:00.000Z",
-      "summary": "トランプ米大統領がイランへの再攻撃に言及し、交渉の停滞にいら立ちを見せていることを伝える記事。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "受刑者の選挙権制限に“合憲”判決も…最高裁15人全員が個別意見、6人が違憲・8人が“見直し”言及 「議論せず維持なら違憲」の警告も",
-      "url": "https://ben54.jp/news/4103",
-      "source": "弁護士ドットコムニュース（ben54.jp）",
-      "publishedAt": "2026-11-22T22:09:01.000Z",
-      "summary": "受刑者の選挙権を制限する規定について最高裁大法廷は合憲と判断したが、15人の裁判官全員が個別意見を述べ、6人が違憲、8人が制度の見直しに言及した。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "国税庁 消費税率引下げの説明会開催",
       "url": "https://www.zeiken.co.jp/zeimutusin/article/no3923/TA00039231101.html",
       "source": "税務通信（税務研究会）",
       "publishedAt": "2026-11-20T22:09:28.000Z",
       "summary": "国税庁が、飲食料品に係る消費税率の臨時的な引下げに関する説明会を開催したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "東京海上など損保が上方修正、JTは想定内も下方修正＆減配/日経平均急落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月20日号(ダイヤモンド・ザイ)",
-      "url": "https://finance.yahoo.co.jp/news/detail/1a150951cd059a94698f08048d7583e3df06e806",
-      "source": "Yahoo!ファイナンス（ダイヤモンド・ザイ）",
-      "publishedAt": "2026-11-20T08:00:00.000Z",
-      "summary": "東京海上など損害保険各社が業績を上方修正した一方、JTは下方修正と減配を発表し、日経平均が急落したことを伝える記事。"
     },
     {
       "categoryId": "base-international",
@@ -706,36 +834,12 @@
       "summary": "ロシアによる攻撃でウクライナの首都にある外国大使館が被害を受け、窓が吹き飛ぶ被害が出たことを伝える記事。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "比例定数31減案が衆院審議入り 自・維・国が特別委で趣旨説明",
-      "url": "https://kumanichi.com/articles/2058719",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-11-20T03:00:00.000Z",
-      "summary": "衆議院比例代表の定数を31削減する法案が審議入りし、自民・維新・国民の3党が衆院特別委員会で趣旨説明を行った。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "大の里１０勝目、若元春首位守る　熱海富士、金峰山も１差追走",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021051989.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-19T09:44:00.000Z",
-      "summary": "大相撲九州場所12日目（福岡国際センター）で横綱大の里が勝って10勝目を挙げ、単独首位の若元春（1敗）も勝利して首位を守った。熱海富士と金峰山が1差で追う展開となっている。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "住まい、子育ての支援を拡充 自民税調、２７年度税制改正で",
       "url": "https://kumanichi.com/articles/2059755",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-11-19T09:28:00.000Z",
       "summary": "自民党税制調査会は2027年度税制改正に向けた議論を開始し、高騰するマンション価格やベビーシッター利用者への税優遇など住まいや子育て支援の拡充を検討する一方、消費税減税の財源を補うため中小企業向け優遇措置の縮小も論点となっている。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "北-東日本で荒れた天気　山地は積雪、路面凍結注意",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021050305.shtml",
-      "source": "神戸新聞NEXT",
-      "publishedAt": "2026-11-19T07:05:00.000Z",
-      "summary": "19日は北日本から東日本にかけて荒れた天気となり、北海道や北陸で強い風が吹いた。気象庁は21日ごろにかけて冬型の気圧配置が強まるとして、山地の積雪や路面凍結への注意を呼びかけている。"
     },
     {
       "categoryId": "base-economy",
@@ -754,36 +858,12 @@
       "summary": "台湾の頼政権は、米中ロ首脳会談において台湾問題は議題ではなかったと強調し、3カ国それぞれ重点が異なるとの見方を示した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "国交相、ランチ会で会費超の支出 公選法違反は否定",
-      "url": "https://kumanichi.com/articles/2057351",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-11-19T03:00:00.000Z",
-      "summary": "井林国土交通相が主催した「女性部ランチ会」で会費を超える支出があったことについて、公選法違反は否定したことを伝える記事。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "日本企業が進出先国で経験した国際課税問題等",
       "url": "https://www.zeiken.co.jp/kokusaizeimu/article/202611/KZ2026110160101.html",
       "source": "国際税務（税務研究会）",
       "publishedAt": "2026-11-18T22:07:54.000Z",
       "summary": "日本企業が海外進出先国で実際に経験した国際課税に関する問題点について解説した記事。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "自民、比例３１減で公約実現　野党「民意反映されず」",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021047031.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-18T08:28:00.000Z",
-      "summary": "18日の衆院政治改革特別委員会で、自民・維新・国民の3党が主導する比例代表定数を31削減する法案について各党が意見を述べ、自民党は公約実現だと主張したが、他の野党からは「民意が反映されなくなる」との批判が上がった。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "受刑者の選挙権制限、最高裁は合憲判断も「見直し」言及…6裁判官は「違憲無効」 大法廷判決を読み解く",
-      "url": "https://www.bengo4.com/c_1017/n_21205/",
-      "source": "弁護士ドットコムニュース",
-      "publishedAt": "2026-11-18T03:00:00.000Z",
-      "summary": "受刑者の選挙権を制限する公職選挙法の規定について最高裁大法廷が合憲と判断した一方、15人の裁判官中6人は違憲無効との意見を示したことを解説した記事。"
     },
     {
       "categoryId": "base-law",
@@ -795,43 +875,11 @@
     },
     {
       "categoryId": "base-law",
-      "title": "「意味ある訴訟」 合憲判断に原告の八木橋さん―受刑者選挙権：時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=2026111801127&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-18T03:00:00.000Z",
-      "summary": "受刑者の選挙権制限を合憲とした最高裁判決を受け、原告の八木橋さんが「意味のある訴訟だった」と述べたことを伝える記事。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "受刑者の選挙権制限は「合憲」 最高裁大法廷が初の統一的判断 公選法の規定巡り",
       "url": "https://news.yahoo.co.jp/articles/a299cc019a4e904cfdc6fcc8d2ba153ae5a09a51",
       "source": "Yahoo!ニュース（産経新聞）",
       "publishedAt": "2026-11-18T03:00:00.000Z",
       "summary": "受刑者に選挙権を認めない公職選挙法の規定について、最高裁大法廷が初めて統一的な合憲判断を示した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "米、ロシア内陸部への攻撃批判　独「ばかげている」と反論",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021046503.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-17T21:48:00.000Z",
-      "summary": "ブリュッセルで開かれたNATOのウクライナ支援会合で、米国防次官（政策担当）コルビー氏がウクライナによるロシア内陸部への攻撃を「あまり効果的ではない」と批判したのに対し、ドイツのピストリウス国防相は「ばかげている」と反論し、ロシアによるウクライナのインフラ攻撃こそ非難すべきだと訴えた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ロシア占領１０集落で人道支援を　ウクライナ、米と協議へ",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021046486.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-17T21:33:00.000Z",
-      "summary": "ゼレンスキー大統領は17日、ロシアが占領するヘルソン州・ザポロジエ州の10の集落で人道支援や住民の避難を実現したい考えを示し、米国と協議する意向を明らかにした。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "甲南大体育会学生とスポーツ体験を　小学生向け「フェス」　12月5日、神戸・六アイ",
-      "url": "https://www.kobe-np.co.jp/news/society/202611/0021045465.shtml",
-      "source": "神戸新聞NEXT",
-      "publishedAt": "2026-11-17T20:10:00.000Z",
-      "summary": "小学生向けのスポーツ体験イベント「甲南大学キッズスポーツフェスティバル2026」が12月5日、神戸市東灘区の甲南大学六甲アイランド施設で開催され、大学の運動部23団体が20のブースを出展する。"
     },
     {
       "categoryId": "base-international",
@@ -858,14 +906,6 @@
       "summary": "2026年11月17日に開催された第588回企業会計基準委員会の概要が公表された。"
     },
     {
-      "categoryId": "base-accounting",
-      "title": "予想信用損失モデルを取り入れた改正金融商品会計基準等のポイント",
-      "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/accounting-topics/2026/accounting-topics-2026-11-16",
-      "source": "EY Japan",
-      "publishedAt": "2026-11-16T03:00:00.000Z",
-      "summary": "予想信用損失モデルを取り入れた改正金融商品会計基準等のポイントが解説された。"
-    },
-    {
       "categoryId": "base-economy",
       "title": "【速報】７～９月期の実質ＧＤＰは年率換算で０．１％減だった",
       "url": "https://www.jiji.com/jc/article?k=2026111600149&g=flash",
@@ -880,22 +920,6 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-16T03:00:00.000Z",
       "summary": "物価上昇が再加速する兆しの中でGDP統計は個人消費の腰折れ回避が焦点となる一方、AI需要を背景に設備投資は堅調に推移しているという。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "「消費税減税関連法案」衆院通過…反対した公明党は参院で“握る”のか? 自民スリ寄りの“裏切りシナリオ”",
-      "url": "https://www.nikkan-gendai.com/articles/view/news/395309",
-      "source": "日刊ゲンダイ",
-      "publishedAt": "2026-11-16T03:00:00.000Z",
-      "summary": "消費税減税関連法案が衆院を通過したことを受け、衆院で反対した公明党が参院審議でどう対応するかが焦点になっていることを伝える記事。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "政治資金関連３法案、採決見送り　第三者監視委の具体化では合意",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021030932.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-13T09:05:00.000Z",
-      "summary": "衆院政治改革特別委員会は13日、政治資金関連の3法案について質疑を行ったが、与党が目指した同日中の採決は野党との折り合いがつかず見送られた一方、第三者による「政治資金監視委員会」の制度設計の詳細については与野党が合意した。"
     },
     {
       "categoryId": "base-law",
@@ -946,28 +970,12 @@
       "summary": "最高裁大法廷は、1票の格差を巡り昨年の参院選について「違憲状態」だったとする判決を示した。"
     },
     {
-      "categoryId": "base-society",
-      "title": "鳥取ガス、前社長を提訴　無断で３千万円送金か",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021020630.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-10T11:18:00.000Z",
-      "summary": "鳥取ガスは、取締役会の承認を得ずに自ら設立した会社へ3000万円を送金させたとして、9月に解任した前社長の児嶋太一氏を相手取り、鳥取地裁に損害賠償を求める訴訟を起こした。前社長側の代理人は全面的に争う考えを示している。"
-    },
-    {
       "categoryId": "base-law",
       "title": "Legal Update 第58回 2026年11月に押さえておくべき企業法務の最新動向",
       "url": "https://www.businesslawyers.jp/articles/1585",
       "source": "BUSINESS LAWYERS",
       "publishedAt": "2026-11-09T22:00:00.000Z",
       "summary": "2026年11月に企業法務の担当者が押さえておくべき法改正や実務上の最新動向がまとめられた。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "福井で発見の遺体は２６歳女性　石川県警、殺人容疑視野に捜査",
-      "url": "https://www.kobe-np.co.jp/news/zenkoku/compact/202611/0021014321.shtml",
-      "source": "神戸新聞NEXT（共同通信）",
-      "publishedAt": "2026-11-08T13:50:00.000Z",
-      "summary": "福井県内の山林で見つかった遺体は、野々市市の飲食店従業員の26歳女性と判明した。監禁容疑で逮捕された広島県の49歳の男が殺害をほのめかす供述をしたとされ、石川県警は殺人容疑も視野に捜査している。"
     },
     {
       "categoryId": "base-politics",
@@ -984,14 +992,6 @@
       "source": "BUSINESS LAWYERS",
       "publishedAt": "2026-11-01T00:00:00.000Z",
       "summary": "2026年11月時点における重要な法改正のタイムラインと施行日の一覧をまとめた記事。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "改正企業会計基準第10号「金融商品に関する会計基準」等の公表",
-      "url": "https://www.asb-j.jp/jp/accounting_standards/y2026/2026-1016.html",
-      "source": "企業会計基準委員会（ASBJ）",
-      "publishedAt": "2026-10-16T03:00:00.000Z",
-      "summary": "企業会計基準委員会が、改正企業会計基準第10号「金融商品に関する会計基準」等を公表した。"
     }
   ]
 }
