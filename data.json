@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T05:18:50.843Z",
+  "syncedAt": "2026-11-30T05:18:00.886Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,70 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "25.1円安くなる? ガソリンの「暫定税率」廃止決定! 実際は12月11日から? 国民生活は変わるのか?",
+      "url": "https://kuruma-news.jp/post/971748",
+      "source": "くるまのニュース",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "ガソリンの「暫定税率」廃止が正式に決定し、1リットルあたり25.1円安くなる見通しであること、実際の適用開始は12月11日からとみられることが伝えられた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米中貿易、改善へ期待感を表明 首脳会談でトランプ大統領",
+      "url": "https://kumanichi.com/articles/2059653",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "トランプ米大統領が米中首脳会談を踏まえ、米中間の貿易関係が改善に向かうとの期待感を表明した。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "遺族補償費、夫の年齢要件を撤廃 男女格差解消、改正公健法が成立",
+      "url": "https://kumanichi.com/articles/2057367",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "遺族補償費の支給における夫の年齢要件を撤廃し男女間の格差を解消する改正公害健康被害補償法が成立したことを伝えた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "B型肝炎、給付金期限延長 32年3月まで、改正法成立",
+      "url": "https://kumanichi.com/articles/2057394",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "B型肝炎訴訟の給付金受給に関する請求期限を2032年3月まで延長する改正特別措置法が成立したことを伝えた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "東京外環道 車など4台絡む事故 バイク運転の男性死亡",
+      "url": "https://news.yahoo.co.jp/articles/01c2af0a92ed5ba9539c3dced8df682b77f62fb6",
+      "source": "Yahoo!ニュース（テレビ朝日系 ANN）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "東京外環道で車など4台が絡む事故が発生し、バイクを運転していた男性が死亡した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "元モデルの女性殴って殺害疑い 同居の42歳男逮捕、警視庁",
+      "url": "https://kumanichi.com/articles/2058379",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "同居していた元モデルの女性を殴って殺害した疑いで、警視庁が42歳の男を逮捕した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "3歳娘暴行死疑いで男逮捕、兵庫 顔や体に多数のあざ",
+      "url": "https://kumanichi.com/articles/2059162",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-11-29T22:08:31.000Z",
+      "summary": "兵庫県内で3歳の娘を暴行して死亡させた疑いで男が逮捕され、娘の顔や体に多数のあざがあったことが分かった。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "三軒茶屋駅構内で男性が殴られ死亡 傷害致死容疑で捜査",
+      "url": "https://news.livedoor.com/topics/detail/32930201",
+      "source": "ライブドアニュース",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "summary": "東京・三軒茶屋駅の構内で男性が何者かに殴られて死亡し、警視庁が傷害致死容疑で捜査していることを伝えた。"
+    },
     {
       "categoryId": "base-accounting",
       "title": "2025年度の「不適切会計」開示 35社・41件に減少 開示企業は12年ぶり40社を下回る、粉飾決算は7件",
@@ -168,6 +232,14 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-28T03:00:00.000Z",
       "summary": "国民生活センターによると、海産物の強引な勧誘によるトラブルが相次いでおり、年末にかけて増加する傾向があるという。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "為替週間見通し：下げ渋りか、株式市場の不透明感で米金融政策を見極め",
+      "url": "https://zaikei.co.jp/article/20261128/879560.html",
+      "source": "財経新聞",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "為替市場の週間見通しとして、株式市場の不透明感を背景に下げ渋る可能性があり、米国の金融政策の行方を見極める展開になるとの見方が示された。"
     },
     {
       "categoryId": "base-economy",
@@ -595,14 +667,6 @@
     },
     {
       "categoryId": "base-international",
-      "title": "イラン、女性歌手ら5人に鞭打ち刑執行か ヒジャブ非着用のパフォーマンスが理由と人権団体",
-      "url": "https://www.cnn.co.jp/world/35255315.html",
-      "source": "CNN.co.jp",
-      "publishedAt": "2026-11-25T22:06:48.000Z",
-      "summary": "イランで女性歌手ら5人に鞭打ち刑が執行された疑いがあり、人権団体はヒジャブを着用しないパフォーマンスが理由だと指摘している。"
-    },
-    {
-      "categoryId": "base-international",
       "title": "ソロモン諸島、豪と安保協定署名 中国に打撃",
       "url": "https://news.yahoo.co.jp/articles/34c3ff601f8d48fef343d84e1b166d87f4334e35",
       "source": "Yahoo!ニュース（ロイター）",
@@ -722,46 +786,6 @@
       "summary": "福岡県の駅駐輪場で男性が刺されて死亡し、直前に駅員への暴行があったとして男が逮捕された。"
     },
     {
-      "categoryId": "base-society",
-      "title": "クレーン車と自転車が衝突 自転車の60代女性死亡 東京・練馬区",
-      "url": "https://news.yahoo.co.jp/articles/3ac309cb5095fd7ddc96fef6770840284f566656",
-      "source": "Yahoo!ニュース（日テレNEWS NNN）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "東京都練馬区でクレーン車と自転車が衝突する事故があり、自転車に乗っていた60代の女性が死亡した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "事件への関与疑われる49歳の男を別容疑で逮捕 福岡市の男性刺殺事件 死亡した男性は多数の刺し傷",
-      "url": "https://news.yahoo.co.jp/articles/72d530db66f222d916531adf938b8d0ee5b97816",
-      "source": "Yahoo!ニュース（RKB毎日放送）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "福岡市で発生した男性刺殺事件に関与した疑いがある49歳の男が別の容疑で逮捕され、死亡した男性には多数の刺し傷があったことが分かった。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "鉄鋼メーカーの工場で爆発事故 屋根が吹き飛ぶなどの被害 作業員1人けが 名古屋・中川区",
-      "url": "https://news.yahoo.co.jp/articles/bea070f113159fc031296049b3c959e1bfe98cf9",
-      "source": "Yahoo!ニュース（メ〜テレ）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "名古屋市中川区の鉄鋼メーカーの工場で爆発事故が発生し、屋根が吹き飛ぶなどの被害が出て作業員1人がけがをした。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "軽自動車が大型トラックと衝突 軽自動車の男性(57)が意識不明の重体の模様 香川・三豊市",
-      "url": "https://news.yahoo.co.jp/articles/c073a1176935f96bbd016e740050a883e36b6be3",
-      "source": "Yahoo!ニュース（KSB瀬戸内海放送）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "香川県三豊市で軽自動車が大型トラックと衝突する事故があり、軽自動車を運転していた57歳の男性が意識不明の重体となっている模様。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均は2286円高、米経済指標や企業決算に関心",
-      "url": "https://jp.investing.com/news/forex-news/article-1768637",
-      "source": "Investing.com（フィスコ）",
-      "publishedAt": "2026-11-24T22:13:56.000Z",
-      "summary": "24日の東京株式市場で日経平均株価は大幅反発し、前日比2286円高となった。米国の経済指標や企業決算の内容に関心が集まったことが背景とみられる。"
-    },
-    {
       "categoryId": "base-politics",
       "title": "運輸安全委法、次期国会で改正へ 自動運転事故を調査対象に",
       "url": "https://www.jiji.com/jc/article?k=2026112400570&g=pol",
@@ -792,30 +816,6 @@
       "source": "あおい税理士法人",
       "publishedAt": "2026-11-23T22:09:04.000Z",
       "summary": "2027年度（令和9年度）税制改正に向けた各省庁の主要な要望をまとめた記事。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "各省の令和9年度（2027年度）税制改正要望、出そろう",
-      "url": "https://www.yamada-partners.jp/tax-topics/r080907",
-      "source": "山田＆パートナーズ",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "各省庁から令和9年度（2027年度）の税制改正要望が出そろったことを伝える記事。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "2026年12月1日施行「改正公益通報者保護法」 4つの法改正ポイントをわかりやすく解説",
-      "url": "https://hrmos.co/roumu-journal/whistleblower-protection-amendment/",
-      "source": "HRMOS",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "2026年12月1日に施行される改正公益通報者保護法について、4つの法改正ポイントを解説した記事。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "旧統一教会の勝訴破棄 「訴訟起こさぬ」念書は無効―献金勧誘で初判断・最高裁",
-      "url": "https://sp.m.jiji.com/english/show/34192",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "旧統一教会が献金勧誘を巡り「訴訟を起こさない」とする念書を根拠に勝訴していた判決を最高裁が破棄し、念書は無効との初判断を示した。"
     },
     {
       "categoryId": "base-accounting",
