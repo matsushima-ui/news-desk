@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T05:18:00.886Z",
+  "syncedAt": "2026-12-01T05:19:27.500Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,142 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-economy",
+      "title": "株価「長い目では大きく上昇」 金融環境、緩和状態の継続強調 植田日銀総裁（時事通信）",
+      "url": "https://news.yahoo.co.jp/articles/149c0059c5e47397c02af090ae9b862d21cd7b75",
+      "source": "Yahoo!ニュース（時事通信）",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "日銀の植田総裁は、株価について長期的には大きく上昇しているとの見方を示し、金融緩和状態が継続しているとの認識を強調した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ＩＣＣでドゥテルテ比前大統領の公判開始へ 「麻薬戦争」巡り（ロイター）",
+      "url": "https://news.yahoo.co.jp/articles/2057cdbc9c750dfbe27d81fb8cbe5051408c59de",
+      "source": "Yahoo!ニュース（ロイター）",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "国際刑事裁判所（ICC）で、フィリピンのドゥテルテ前大統領の「麻薬戦争」を巡る公判が開始される見通しとなった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "トランプ氏、スペイン左派首相の総選挙敗北を歓迎 「素晴らしいニュース」（ＡＦＰ＝時事）",
+      "url": "https://news.yahoo.co.jp/articles/416dd65e9b9db06134e460b3362966817c7a9d72",
+      "source": "Yahoo!ニュース（AFP＝時事）",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "トランプ米大統領はスペインの左派首相が総選挙で敗北したことを歓迎し、「素晴らしいニュースだ」と述べた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "“殿ご乱心!”トランプ大統領の感謝祭メッセージに波紋 移民、記者、議員など次々攻撃 職務解除求める声も（FNNプライムオンライン）",
+      "url": "https://news.yahoo.co.jp/articles/ef9704c1a8fe61b29825f67d7e3f46922c799851",
+      "source": "Yahoo!ニュース（FNNプライムオンライン）",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "トランプ米大統領が感謝祭に合わせて投稿したメッセージで移民や記者、議員などを相次いで攻撃し、波紋を呼んでいる。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "2026年11月の法令改正情報リスト",
+      "url": "https://keiyaku-watch.jp/download/01089_2026_november_law_amendments_list/",
+      "source": "契約ウォッチ",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "2026年11月に施行・予定される法令改正の情報がリストとしてまとめられた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "一礼する自民党の加藤氏ら（時事通信）",
+      "url": "https://news.yahoo.co.jp/articles/9248e0edd6b8c57e4d29a7dc1ff07ed3699ff292",
+      "source": "Yahoo!ニュース（時事通信）",
+      "publishedAt": "2026-11-30T22:06:31.000Z",
+      "summary": "自民党の加藤氏らが一礼する場面を伝える時事通信の写真付きニュース。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "【↑】日経平均 大引け｜ 3連騰、AI・半導体関連株が買われ6万円台回復 (11月30日)",
+      "url": "https://s.kabutan.jp/news/n202611301090/",
+      "source": "株探",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "summary": "30日の東京株式市場で日経平均株価は3日続伸し、AI・半導体関連株が買われて6万円台を回復した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "日経平均大引け：前週末比1359.64円高の60070.75円｜FX・為替ニュース",
+      "url": "https://zai.diamond.jp/articles/-/499880",
+      "source": "ザイFX！",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
+      "summary": "30日の東京株式市場で日経平均株価は前週末比1359.64円高の6万0070.75円で取引を終えた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "追加利上げ、１２月含め判断 株安でも「金融は緩和状態」―日銀総裁",
+      "url": "https://www.jiji.com/jc/article?k=2026113000319&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "日銀の植田総裁は追加利上げについて12月の会合を含めて判断する考えを示し、株安が続いても金融環境は緩和状態にあるとの認識を強調した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "イエメン戦争、フーシ派次第で明日にも終結可能＝サウジ連合軍",
+      "url": "https://news.infoseek.co.jp/article/30reutersJAPAN_KBN3X503M/",
+      "source": "ロイター（Infoseekニュース）",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "サウジ主導連合軍は、フーシ派の対応次第でイエメン戦争が早ければ翌日にも終結し得るとの見解を示した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "立民代表、会期延長に言及",
+      "url": "https://www.daily.co.jp/society/politics/2026/11/30/0021088592.shtml",
+      "source": "デイリースポーツ online",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "立憲民主党の代表が、今国会の会期延長について言及した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "衆院定数削減法案が衆院特別委員会で可決",
+      "url": "https://www.jiji.com/jc/article?k=2026113000868&g=flash&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "衆議院の比例代表定数削減法案が30日、衆院特別委員会で可決された。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "定数減法案、６０日ルール使わず 自民、衆院特別委で明言",
+      "url": "https://www.tokyo-np.co.jp/article/531691",
+      "source": "東京新聞デジタル",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "衆院定数削減法案を巡り、自民党は衆院特別委員会で「60日ルール」を使わない方針を明言した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "不明の女子生徒、「学校のこと」と説明し外出 宮城２遺体、男宅付近に立ち寄り",
+      "url": "https://www.jiji.com/jc/article?k=2026113000350&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "宮城県で遺体2体が見つかった事件で、不明になっていた女子生徒は「学校のこと」と説明して外出し、容疑者の男の自宅付近に立ち寄っていたことが分かった。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "高橋洋子さん死去（俳優、作家）",
+      "url": "https://www.jiji.com/jc/article?k=2026113000592&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "俳優で作家の高橋洋子さんが死去したことが伝えられた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "新教科書、議論取りまとめ 紙中心のデジタル併用型に―近く指針策定へ・文科省",
+      "url": "https://www.jiji.com/jc/article?k=2026113000777&g=soc&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "文部科学省は新たな教科書について紙を中心にデジタルを併用する形式とする議論を取りまとめ、近く指針を策定する方針を示した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "ＪＲ馬喰町駅で女性突き落とされ死亡 中国籍の男逮捕「背中押した」―警視庁",
+      "url": "https://www.jiji.com/jc/article?k=2026113001076&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-30T03:00:00.000Z",
+      "summary": "JR馬喰町駅で女性がホームから突き落とされて死亡し、警視庁は「背中を押した」と供述している中国籍の男を逮捕した。"
+    },
     {
       "categoryId": "base-accounting",
       "title": "25.1円安くなる? ガソリンの「暫定税率」廃止決定! 実際は12月11日から? 国民生活は変わるのか?",
@@ -307,6 +443,14 @@
     },
     {
       "categoryId": "base-society",
+      "title": "作家の宮原昭夫さん死去",
+      "url": "https://www.jiji.com/jc/article?k=2026112701023&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-11-27T22:06:29.000Z",
+      "summary": "作家の宮原昭夫さんが死去したことが伝えられた。"
+    },
+    {
+      "categoryId": "base-society",
       "title": "免許試験予約が急に埋まる、大阪 不正か、府警に電話殺到",
       "url": "https://news.yahoo.co.jp/articles/94a166ca2b9bd4b9f403023edd5ff7407189a798",
       "source": "Yahoo!ニュース（共同通信）",
@@ -522,14 +666,6 @@
       "summary": "沖縄県の尖閣諸島沖で日本領海に侵入していた中国公船が領海を出たことが伝えられた。"
     },
     {
-      "categoryId": "base-society",
-      "title": "作家の宮原昭夫さん死去",
-      "url": "https://www.jiji.com/jc/article?k=2026112701023&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "作家の宮原昭夫さんが死去したことが伝えられた。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "自民党税調 飲食料品の消費税減税に向けて議論開始【消費税減税動向ニュース～令和9年4月より飲食料品の税率を1％に引下げへ～】",
       "url": "https://www.zeiken.co.jp/news/23968350.html",
@@ -610,30 +746,6 @@
       "summary": "文科相への問責決議案の可否が消費税減税法案の審議にも影響し、会期末が迫る中、自民党内で会期延長論が浮上していることを伝えた。"
     },
     {
-      "categoryId": "base-society",
-      "title": "福井の山中で女性遺体、殺人容疑で４９歳男を再逮捕―石川県警",
-      "url": "https://www.jiji.com/jc/article?k=2026112600986&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "summary": "福井県の山中で見つかった女性の遺体を巡り、石川県警が殺人容疑で49歳の男を再逮捕した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "スバル、１７万台リコール エンジン停止の恐れ―国交省",
-      "url": "https://jiji.com/jc/article?g=soc&k=2026112601056&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "summary": "国土交通省は、エンジンが停止する恐れがあるとしてスバル車約17万台のリコールを発表した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "死亡男性、顔や首に多数の傷 事件２０分前、周辺カメラに逮捕の男か―福岡駐輪場刺殺・県警",
-      "url": "https://www.jiji.com/jc/article?k=2026112601183&g=soc&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "summary": "福岡の駐輪場刺殺事件で死亡した男性の顔や首に多数の傷があったことが分かり、事件20分前に周辺の防犯カメラに逮捕された男とみられる人物が映っていた。"
-    },
-    {
       "categoryId": "base-law",
       "title": "AIチャットボット搭載おもちゃの製造・流通・販売を5年間停止する法律にニューヨーク州知事が署名",
       "url": "https://gigazine.net/news/20261126-new-york-state-bans-ai-toys",
@@ -656,38 +768,6 @@
       "source": "Yahoo!ニュース（東京商工リサーチ）",
       "publishedAt": "2026-11-25T22:06:48.000Z",
       "summary": "東京商工リサーチの調査で、上場企業による「不適切会計」の開示が27社・27件に上り、うち上半期の「粉飾」は12件と前年同期の3倍に増加したことが分かった。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "米、14カ国・地域に新関税案 日本15％・中国20％ 過剰生産対抗で",
-      "url": "https://news.yahoo.co.jp/articles/e99dd9ef1067a14ffc46280cf69e393c154a94ec",
-      "source": "Yahoo!ニュース（ロイター）",
-      "publishedAt": "2026-11-25T22:06:48.000Z",
-      "summary": "米国が過剰生産への対抗を理由に、日本を含む14カ国・地域に新たな関税案を示し、日本には15％、中国には20％の税率が提案された。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ソロモン諸島、豪と安保協定署名 中国に打撃",
-      "url": "https://news.yahoo.co.jp/articles/34c3ff601f8d48fef343d84e1b166d87f4334e35",
-      "source": "Yahoo!ニュース（ロイター）",
-      "publishedAt": "2026-11-25T22:06:48.000Z",
-      "summary": "ソロモン諸島がオーストラリアと安全保障協定に署名し、同地域で影響力を強めてきた中国にとって打撃になるとみられている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "プーチン大統領、米中ロ3カ国首脳会談後にウクライナを大規模攻撃…キーウ近郊攻撃で少なくとも15人死亡",
-      "url": "https://news.yahoo.co.jp/articles/d484ef79e0dc76763f5dd68e9ded94811ed7249a",
-      "source": "Yahoo!ニュース（中央日報日本語版）",
-      "publishedAt": "2026-11-25T22:06:48.000Z",
-      "summary": "米中ロ3カ国首脳会談の後にロシアのプーチン大統領がウクライナへの大規模攻撃を行い、キーウ近郊への攻撃で少なくとも15人が死亡した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ウクライナ向けパトリオット約60発、米国防長官の承認下りず ＦＴ報道",
-      "url": "https://news.yahoo.co.jp/articles/fad7c9a1d008765a2c5b3f2a2b58f81fedceba4b",
-      "source": "Yahoo!ニュース（ロイター）",
-      "publishedAt": "2026-11-25T22:06:48.000Z",
-      "summary": "ウクライナ向けに予定されていたパトリオットミサイル約60発について、米国防長官の承認が下りていないと英紙フィナンシャル・タイムズが報じた。"
     },
     {
       "categoryId": "base-law",
@@ -714,76 +794,12 @@
       "summary": "明治安田生命が通期のグループ業務利益を上方修正し、9月中間決算は増収となったことを伝える記事。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "ＬＩＸＩＬ、一部建材・設備機器を値上げ 来年4月受注分から",
-      "url": "https://news.yahoo.co.jp/articles/d6402235d1f534ee7a894c392f05ad239a64c226",
-      "source": "Yahoo!ニュース（ロイター）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "LIXILが一部の建材・設備機器を来年4月受注分から値上げすると発表したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均は大幅反落、AI関連一転軟化し下げ幅一時1600円超に＝25日前場",
-      "url": "https://finance.yahoo.co.jp/news/detail/410f457ea0b4334d4aaca10e24abd710a37a6c1c",
-      "source": "Yahoo!ファイナンス（ウエルスアドバイザー）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "25日前場の東京株式市場で日経平均が大幅反落し、AI関連株が軟化して下げ幅が一時1600円を超えた。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均、2100円超安＝東京株式",
-      "url": "https://finance.yahoo.co.jp/news/detail/f3c2e2e297aa525961fa5ce858d67f6010fdc71d",
-      "source": "Yahoo!ファイナンス（時事通信）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "25日の東京株式市場で日経平均株価が2100円を超えて下落したことを伝える記事。"
-    },
-    {
       "categoryId": "base-law",
       "title": "参院、違憲状態判決を聴取 1票格差、合区解消の思惑",
       "url": "https://news.yahoo.co.jp/articles/453968497fc6526aa90e38aa2786f0e00683f0cd",
       "source": "Yahoo!ニュース（共同通信）",
       "publishedAt": "2026-11-25T03:00:00.000Z",
       "summary": "参議院の1票の格差を巡る違憲状態判決について参院が説明を聴取し、選挙区の合区解消につなげたい思惑があるとされる。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "重要土地法改正案、今国会成立へ 与野党賛成多数で衆院通過 外国政府の取得原則認めず",
-      "url": "https://news.yahoo.co.jp/articles/76c3e3dc50416dd7ac474f158600e7993b66761c",
-      "source": "Yahoo!ニュース（産経新聞）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "重要施設周辺の土地取得を規制する改正法案が衆議院を通過し、外国政府による取得を原則として認めない内容を含み、今国会での成立が見込まれている。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "国の庁舎、木造で整備しやすく",
-      "url": "https://daily.co.jp/society/politics/2026/11/25/0021071941.shtml",
-      "source": "デイリースポーツ online",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "国の庁舎を木造で整備しやすくする方針が示されたことを伝える記事。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "定数削減、全参考人が否定的 与党は26日採決提案、野党拒否 衆院委",
-      "url": "https://news.yahoo.co.jp/articles/ab71710c67c9f71436acd7c37c6c2ea838a2377b",
-      "source": "Yahoo!ニュース（時事通信）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "衆院定数削減法案を審議した委員会で全ての参考人が否定的な見解を示す中、与党は26日の採決を提案したが野党は拒否した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "参院6野党国対委員長が文科相問責協議へ",
-      "url": "https://news.yahoo.co.jp/articles/b6afbb76d4e2202b1ea4d0c5bf6a18ad7927cb5d",
-      "source": "Yahoo!ニュース（共同通信）",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "参議院の野党6党の国会対策委員長が、関文部科学相に対する問責決議案の提出に向けて協議することが伝えられた。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "駐輪場で刺され７０歳男性死亡 直前に駅員暴行、容疑で男逮捕―福岡県警",
-      "url": "https://www.jiji.com/jc/article?k=2026112500741&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-25T03:00:00.000Z",
-      "summary": "福岡県の駅駐輪場で男性が刺されて死亡し、直前に駅員への暴行があったとして男が逮捕された。"
     },
     {
       "categoryId": "base-politics",
@@ -802,36 +818,12 @@
       "summary": "衆院委員会で開かれた比例代表定数削減法案の参考人質疑で全参考人が否定的な見解を示す中、与党は26日の採決を提案したが野党は拒否した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "維新幹部、60日ルール排除せず 衆院定数削減法案巡り",
-      "url": "https://www.jiji.com/jc/article?k=2026112401008&g=pol&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-24T03:00:00.000Z",
-      "summary": "衆議院の比例代表定数31削減法案を巡り、日本維新の会幹部が与党提案の「60日ルール」適用について排除しない考えを示した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "2027年度（令和9年度）の税制改正はどうなる？各省庁の主要な要望まとめ",
-      "url": "https://aoi-mirai.jp/blog/2026/11/89724/",
-      "source": "あおい税理士法人",
-      "publishedAt": "2026-11-23T22:09:04.000Z",
-      "summary": "2027年度（令和9年度）税制改正に向けた各省庁の主要な要望をまとめた記事。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "国税庁 消費税率引下げの説明会開催",
       "url": "https://www.zeiken.co.jp/zeimutusin/article/no3923/TA00039231101.html",
       "source": "税務通信（税務研究会）",
       "publishedAt": "2026-11-20T22:09:28.000Z",
       "summary": "国税庁が、飲食料品に係る消費税率の臨時的な引下げに関する説明会を開催したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ロシア攻撃で外国大使館被害 窓吹き飛ぶ―ウクライナ首都",
-      "url": "https://jiji.com/jc/article?g=int&k=2026112000785&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-20T03:00:00.000Z",
-      "summary": "ロシアによる攻撃でウクライナの首都にある外国大使館が被害を受け、窓が吹き飛ぶ被害が出たことを伝える記事。"
     },
     {
       "categoryId": "base-accounting",
@@ -872,14 +864,6 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-18T03:00:00.000Z",
       "summary": "受刑者の選挙権を制限する公職選挙法の規定について最高裁大法廷が初めて合憲との判断を示し、原告の敗訴が確定した。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "受刑者の選挙権制限は「合憲」 最高裁大法廷が初の統一的判断 公選法の規定巡り",
-      "url": "https://news.yahoo.co.jp/articles/a299cc019a4e904cfdc6fcc8d2ba153ae5a09a51",
-      "source": "Yahoo!ニュース（産経新聞）",
-      "publishedAt": "2026-11-18T03:00:00.000Z",
-      "summary": "受刑者に選挙権を認めない公職選挙法の規定について、最高裁大法廷が初めて統一的な合憲判断を示した。"
     },
     {
       "categoryId": "base-international",
@@ -971,6 +955,14 @@
     },
     {
       "categoryId": "base-law",
+      "title": "【判例速報】最高裁・清算結了した弁護士法人の懲戒と当事者能力ほか計3件（2026年11月10日）",
+      "url": "https://shin-shimizu.com/2026/11/10/hanrei-20261110/",
+      "source": "判例速報（法律事務所ブログ）",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "summary": "清算結了した弁護士法人の懲戒と当事者能力など、最高裁の判例3件が速報として紹介された。"
+    },
+    {
+      "categoryId": "base-law",
       "title": "Legal Update 第58回 2026年11月に押さえておくべき企業法務の最新動向",
       "url": "https://www.businesslawyers.jp/articles/1585",
       "source": "BUSINESS LAWYERS",
@@ -984,6 +976,14 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-07T03:00:00.000Z",
       "summary": "少数与党が参院での多数派工作を進める中、消費税減税法案が11日に参院審議入りする見通しとなったことを伝えた。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "IFRS第18号の適用に向けて押さえたい4つのアジェンダ決定",
+      "url": "https://www.ey.com/ja_jp/insights/ifrs/info-sensor-2026-11-04-ifrs-course",
+      "source": "EY Japan",
+      "publishedAt": "2026-11-04T00:00:00.000Z",
+      "summary": "IFRS第18号の適用に向けて、企業が押さえておくべき4つのアジェンダ決定についてEYが解説した。"
     },
     {
       "categoryId": "base-law",
