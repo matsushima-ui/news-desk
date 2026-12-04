@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T05:14:11.000Z",
+  "syncedAt": "2026-12-04T05:18:09.758Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,174 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "【令和8年（2026年）度税制改正対応】これで安心！少額減価償却資産・インボイスほか、法人実務に影響する主要改正を整理",
+      "url": "https://keiridriven.mjs.co.jp/179160/",
+      "source": "経理ドリブン（ミロク情報サービス）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "令和8年度税制改正のうち、少額減価償却資産やインボイス制度など法人実務に影響する主要な改正点が整理された。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【速報】令和8年度(2026年)税制改正大綱のポイントを税理士が解説！実務への影響は？",
+      "url": "https://maro-kaikei.co.jp/2026-tax-reform/",
+      "source": "まろ会計事務所",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "令和8年度税制改正大綱の主なポイントと実務への影響について税理士が解説した。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "2026年度税制改正のポイント｜経理に影響する変更点",
+      "url": "https://wheat-biz.com/acc/2026-zeisei-kaisei-keiri-point/",
+      "source": "株式会社Wheat",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "2026年度税制改正のうち、経理実務に影響する変更点のポイントがまとめられた。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "超速報！令和8年度（2026年度）税制改正大綱を徹底解説！",
+      "url": "https://ampersand-tax.jp/%E8%B6%85%E9%80%9F%E5%A0%B1%EF%BC%81%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%EF%BC%882026%E5%B9%B4%E5%BA%A6%EF%BC%89%E7%A8%8E%E5%88%B6%E6%94%B9%E6%AD%A3%E5%A4%A7%E7%B6%B1%E3%82%92%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%EF%BC%81/",
+      "source": "アンパサンド税理士法人",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "令和8年度税制改正大綱の内容が速報として徹底解説された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "12月3日のNY為替・原油概況",
+      "url": "https://zaikei.co.jp/article/20261204/880477.html",
+      "source": "財経新聞",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "12月3日のニューヨーク市場における為替相場と原油価格の動向が伝えられた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ウクライナの戦火「他国に飛び火の兆候高まる」米長官",
+      "url": "https://news.yahoo.co.jp/articles/1f2f4b183e64c94e637a90f8934c6684993e72d2",
+      "source": "Yahoo!ニュース（ABEMA TIMES）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "米高官が、ウクライナの戦火が他国に飛び火する兆候が高まっていると述べた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」",
+      "url": "https://news.yahoo.co.jp/articles/5f17922b18199ce1cece3382e563c6c9d02217f8",
+      "source": "Yahoo!ニュース（AFP＝時事）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "ロシアが、ポーランドに対しミサイル迎撃を行わないよう警告し、応じない場合は対抗措置を取ると表明した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ロシアの大規模攻撃で24人死亡 ドイツ大使館も被害 「卑劣なテロだ」ゼレンスキー大統領が非難 各国に防空支援呼びかけ",
+      "url": "https://news.yahoo.co.jp/articles/9e4661cb33be04c1514f757e36fcbb4ddf9c3ddb",
+      "source": "Yahoo!ニュース（テレビ朝日系 ANN）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "ロシアによる大規模攻撃で24人が死亡しドイツ大使館も被害を受け、ゼレンスキー大統領が非難し各国に防空支援を呼びかけた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "エヌビディアCEO、半導体の中国流出認める 米民主党議員が声明",
+      "url": "https://news.yahoo.co.jp/articles/d2dd5dd0766921f81b34f17afdfafb3feeea8ec9",
+      "source": "Yahoo!ニュース（AFP＝時事）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "エヌビディアのCEOが半導体の中国への流出を認め、これを受けて米民主党議員が声明を発表した。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "人事・法務関係者が押さえておくべき主要法改正",
+      "url": "https://www.profile.bando-law.com/legal-updates/2026kaisei",
+      "source": "阪野法律事務所",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "人事・法務関係者が押さえておくべき2026年の主要な法改正がまとめられた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "参院 野党6党 消費税減税・定数削減“並行審議は認めず”",
+      "url": "https://kiosknews.app/article/32054fe605112736",
+      "source": "KioskNews",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "参院の野党6党が、消費税減税と定数削減法案の並行審議を認めない方針を確認した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "記事で被害者住所を詳細記載 批判",
+      "url": "https://news.yahoo.co.jp/pickup/6604968",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "事件報道の記事で被害者の住所が詳細に記載されたことについて批判が上がっている。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "突き落とし事件で国交相「転落」「事故」 吉村・大阪知事「ホームドアの問題ではない」",
+      "url": "https://news.yahoo.co.jp/articles/e7507e0f574f01df5ecfea978bf98654a67b6fe4",
+      "source": "Yahoo!ニュース（産経新聞）",
+      "publishedAt": "2026-12-03T22:07:24.000Z",
+      "summary": "駅での突き落とし事件を巡り、国交相が「転落」「事故」と発言し、大阪府の吉村知事は「ホームドアの問題ではない」と述べた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "東京時間に伝わった指標・ニュース",
+      "url": "https://fx.minkabu.jp/news/386108",
+      "source": "みんかぶ FX/為替",
+      "publishedAt": "2026-12-03T05:40:00.000Z",
+      "summary": "12月3日の東京時間に伝わった為替関連の経済指標とニュースがまとめられた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "12月3日日本国債市場：債券先物は127円24銭で取引終了",
+      "url": "https://jp.investing.com/news/forex-news/article-1777742",
+      "source": "Investing.com（フィスコ）",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "12月3日の日本国債市場で、債券先物は127円24銭で取引を終えた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "政府「南鳥島沖レアアース開発加速」へ3,000億円規模を投資…国策の追い風で株価13%急伸した〈注目企業〉の正体【12月3日の国内株式市場概況】",
+      "url": "https://news.yahoo.co.jp/articles/e1b8e75e346b437e5e57eee616628b8de28832fd",
+      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "政府が南鳥島沖のレアアース開発加速に3,000億円規模を投資する方針を受け、関連企業の株価が急伸した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "疑惑発覚時に総務省調査 政治資金監視委で自民案",
+      "url": "https://www.chunichi.co.jp/article/1348490",
+      "source": "中日新聞Web",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "政治資金を巡る疑惑が発覚した際に総務省が調査を行う仕組みについて、自民党が政治資金監視委員会での議論案を示した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "関文科相辞任検討、重ねて要求 維新前代表、法案成立が必要",
+      "url": "https://www.tokyo-np.co.jp/article/532453",
+      "source": "東京新聞デジタル",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "日本維新の会の前代表が、関文部科学相の辞任検討を改めて要求し、法案成立の必要性を訴えた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "国会は12月12日に閉じられる？ 定数削減法案をめぐり「1週間の会期延長」論、参院の野党6党は並行審議を拒否",
+      "url": "https://8and.jp/2026/12/03/%E5%9B%BD%E4%BC%9A%E3%81%AF12%E6%9C%8812%E6%97%A5%E3%81%AB%E9%96%89%E3%81%98%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E3%80%80%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E6%B3%95%E6%A1%88%E3%82%92%E3%82%81/",
+      "source": "8and（エイトアンド）",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "衆院定数削減法案を巡り会期延長論が浮上する中、参院の野党6党が並行審議を拒否する方針を示した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "名古屋駅前3人死傷事故、拘禁4年6月判決",
+      "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/nation/kyodo_nor-2026120301000452",
+      "source": "共同通信（dメニューニュース）",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "名古屋駅前で3人が死傷した事故を巡り、被告に拘禁4年6か月の判決が言い渡された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "乳児に暴行、死なせた疑い 同居の39歳男逮捕、山梨",
+      "url": "https://news.yahoo.co.jp/articles/324ab4af53e63944ce7d92113cd8e244fd62863f",
+      "source": "Yahoo!ニュース（共同通信）",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "山梨県で乳児に暴行を加えて死なせた疑いで、同居していた39歳の男が逮捕された。"
+    },
     {
       "categoryId": "base-society",
       "title": "生後半年長女を暴行死 父親逮捕、容疑認める―山梨県警",
@@ -160,6 +328,14 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-12-02T03:00:00.000Z",
       "summary": "駐ロシア大使の武藤氏がロシアの次官と会談し、2国間関係を協議するとともに離任のあいさつを行った。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "捜査機関のデータ抽出は「違法」 スマホ記録の提供命令取り消し―改正刑訴法で初判断・最高裁",
+      "url": "https://www.jiji.com/jc/article?k=2026120200345&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-02T03:00:00.000Z",
+      "summary": "改正刑事訴訟法のもとで、最高裁が捜査機関によるスマートフォン記録のデータ抽出を違法と初めて判断し、提供命令を取り消した。"
     },
     {
       "categoryId": "base-law",
@@ -403,6 +579,14 @@
     },
     {
       "categoryId": "base-law",
+      "title": "不正を通報した社員をクビにした上司らに最大6月の拘禁刑、企業は3000万円の罰金も 改正公益通報者保護法が12月1日施行",
+      "url": "https://ben54.jp/news/4145",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "改正公益通報者保護法が12月1日に施行され、内部通報者を解雇した上司らに最大6月の拘禁刑、企業に最大3000万円の罰金が科される可能性がある。"
+    },
+    {
+      "categoryId": "base-law",
       "title": "内部通報者への報復解雇・懲戒処分に「3000万円以下の罰金」、“犯人捜し”も明確に禁止する改正法が12月1日施行",
       "url": "https://www.ben54.jp/news/4113",
       "source": "弁護士JPニュース",
@@ -626,22 +810,6 @@
       "summary": "同居していた元モデルの女性を殴って殺害した疑いで、警視庁が42歳の男を逮捕した。"
     },
     {
-      "categoryId": "base-society",
-      "title": "3歳娘暴行死疑いで男逮捕、兵庫 顔や体に多数のあざ",
-      "url": "https://kumanichi.com/articles/2059162",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-11-29T22:08:31.000Z",
-      "summary": "兵庫県内で3歳の娘を暴行して死亡させた疑いで男が逮捕され、娘の顔や体に多数のあざがあったことが分かった。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "三軒茶屋駅構内で男性が殴られ死亡 傷害致死容疑で捜査",
-      "url": "https://news.livedoor.com/topics/detail/32930201",
-      "source": "ライブドアニュース",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "summary": "東京・三軒茶屋駅の構内で男性が何者かに殴られて死亡し、警視庁が傷害致死容疑で捜査していることを伝えた。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "2025年度の「不適切会計」開示 35社・41件に減少 開示企業は12年ぶり40社を下回る、粉飾決算は7件",
       "url": "https://news.yahoo.co.jp/articles/5536a6ff1ad9658ebaec3144a39f467c69cbca71",
@@ -656,22 +824,6 @@
       "source": "Yahoo!ニュース（CoinDesk JAPAN）",
       "publishedAt": "2026-11-28T22:06:57.000Z",
       "summary": "与党の税制改正大綱で、暗号資産の課税方式を金融商品取引法施行の翌年から分離課税とする方針が示された。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "株価下落で日銀は12月利上げを見送りへ 注目は植田総裁の名古屋講演",
-      "url": "https://news.yahoo.co.jp/articles/2be26dac7493f304767aadf66dab089f5653ea3e",
-      "source": "Yahoo!ニュース（TBS CROSS DIG with Bloomberg）",
-      "publishedAt": "2026-11-28T22:06:57.000Z",
-      "summary": "株価下落を受け日銀が12月の利上げを見送るとの観測が強まっており、植田総裁の名古屋での講演内容が焦点となっている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "【日経平均株価考察】キオクシアの好決算を受けて底堅い展開か",
-      "url": "https://news.yahoo.co.jp/articles/857b5463f853d5aa48fe3e3aba9b963d6c823ec6",
-      "source": "Yahoo!ニュース（LIMO）",
-      "publishedAt": "2026-11-28T22:06:57.000Z",
-      "summary": "キオクシアの好決算を受け、日経平均株価は底堅い展開になるとの見方が示された。"
     },
     {
       "categoryId": "base-law",
@@ -706,54 +858,6 @@
       "summary": "米国で年末商戦「ブラックフライデー」が本格化し、物価高にもかかわらず消費は堅調だったが、所得層による消費格差は拡大しているとされる。"
     },
     {
-      "categoryId": "base-international",
-      "title": "米空軍の中核システムに不正侵入 被害の全容把握急ぐ―報道",
-      "url": "https://www.jiji.com/jc/article?k=2026112800105&g=int",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "米空軍の中核システムに不正侵入があったと報じられ、被害の全容把握が急がれている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "米オープンＡＩ、アップル側を反訴 製品開発に圧力",
-      "url": "https://www.jiji.com/jc/article?g=int&k=2026112800181",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "米オープンAIがアップル側を反訴し、製品開発を巡り圧力をかけられたと主張していることが伝えられた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "学校近くで爆発、生徒７人死亡 約１００人負傷、鉱山用爆薬事故―アフガン",
-      "url": "https://www.jiji.com/jc/article?k=2026112800325&g=int",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "アフガニスタンの学校近くで鉱山用爆薬による爆発事故が発生し、生徒7人が死亡、約100人が負傷した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "与党候補が敗北宣言 台北市長選",
-      "url": "https://www.jiji.com/jc/article?k=2026112800344&g=int",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "台北市長選で与党候補が敗北を宣言したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "原潜導入「検討し結論」 ３文書明記で政府調整",
-      "url": "https://www.jiji.com/jc/article?k=2026112800078&g=pol",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "政府は安保関連3文書に原子力潜水艦の導入について「検討の上で結論を得る」との文言を明記する方向で調整していることが分かった。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "政党収入さまざま、グッズ販売・YouTube広告・動画講座 個人収入にはオンラインサロンや同人誌販売も―収支報告書",
-      "url": "https://jiji.com/jc/article?g=pol&k=2026112800080",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "2025年の政治資金収支報告書で、政党収入にグッズ販売やYouTube広告、動画講座、個人収入にはオンラインサロンや同人誌販売なども計上されていたことが分かった。"
-    },
-    {
       "categoryId": "base-economy",
       "title": "為替週間見通し：下げ渋りか、株式市場の不透明感で米金融政策を見極め",
       "url": "https://zaikei.co.jp/article/20261128/879560.html",
@@ -776,30 +880,6 @@
       "source": "TAMASTERS（新日本法規）",
       "publishedAt": "2026-11-27T22:06:29.000Z",
       "summary": "法人税等に関する会計基準の改正を踏まえ、財務諸表等規則等が改正される見通しであることが伝えられた。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "会計方針の変更 減価償却の方法や税金費用の計算方法の変更目立つ",
-      "url": "https://www.zeiken.co.jp/keieizaimu/article/no3726/ZA00037260601.html",
-      "source": "経営財務（税務研究会）",
-      "publishedAt": "2026-11-27T22:06:29.000Z",
-      "summary": "企業による会計方針の変更事例として、減価償却方法や税金費用の計算方法の変更が目立っていることが解説された。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "日本政府、AI開発企業に事故報告義務を導入へ、法改正案に罰則を明記",
-      "url": "https://tradersunion.com/ja/news/regulators/show/4443652-japan-government-ai-accident-reporting-law",
-      "source": "TradersUnion",
-      "publishedAt": "2026-11-27T22:06:29.000Z",
-      "summary": "日本政府がAI開発企業に事故報告を義務付ける法改正案を検討しており、罰則規定も明記される見通しであることが伝えられた。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "最高裁、未完成のシステムでも「検査合格」…民事裁判IT化で13.8億円支払い、マニュアルは表紙と目次だけ",
-      "url": "https://news.yahoo.co.jp/articles/26435d0d4de9c93ff1739649130c83604bcbeb17",
-      "source": "Yahoo!ニュース（弁護士ドットコムニュース）",
-      "publishedAt": "2026-11-27T22:06:29.000Z",
-      "summary": "民事裁判IT化を巡り、未完成のシステムでも「検査合格」とされ13.8億円が支払われていたことが報じられ、マニュアルが表紙と目次のみだった実態も指摘された。"
     },
     {
       "categoryId": "base-accounting",
@@ -827,27 +907,11 @@
     },
     {
       "categoryId": "base-economy",
-      "title": "日経平均は1147円高、来週は配当金再投資の動きにも関心 執筆 Fisco",
-      "url": "https://jp.investing.com/news/forex-news/article-1771966",
-      "source": "Investing.com（フィスコ）",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "27日の東京株式市場で日経平均株価は1147円高となり、来週は配当金再投資の動きにも関心が集まるとされる。"
-    },
-    {
-      "categoryId": "base-economy",
       "title": "【独自】基礎控除上乗せ、見直し先送り 所得税、最大４２万円―政府・与党",
       "url": "https://www.jiji.com/jc/article?k=2026112700712&g=eco",
       "source": "時事ドットコム",
       "publishedAt": "2026-11-27T03:00:00.000Z",
       "summary": "政府・与党は所得税の基礎控除上乗せ措置（最大42万円）の見直しを先送りする方向で調整していることが分かった。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "【株式市場】大引け、日経平均は１２１１円高と大幅続伸、５万８７００円台回復、ＡＩ・半導体株や金融株に買い",
-      "url": "https://www.media-ir.com/news/?p=189674",
-      "source": "Media-IR",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "27日の東京株式市場で日経平均株価は1211円高と大幅続伸し、5万8700円台を回復した。AI・半導体株や金融株に買いが入った。"
     },
     {
       "categoryId": "base-law",
@@ -867,67 +931,11 @@
     },
     {
       "categoryId": "base-politics",
-      "title": "欧州製優遇策、対日配慮を要請 高市首相、仏産業界に",
-      "url": "https://www.jiji.com/jc/article?k=2026112700859&g=pol",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "高市首相がフランスの産業界に対し、欧州製品を優遇する政策において日本への配慮を要請した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "薄氷の問責否決、火種消えず 与党にも批判、野党追及継続―減税・定数巡り攻防激化へ",
-      "url": "https://www.jiji.com/jc/article?k=2026112700938&g=pol",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "参院での文科相問責決議案が僅差で否決されたが与党内にも批判があり、消費税減税や衆院定数削減を巡る与野党攻防が今後激化するとみられている。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "現場付近で情報提供呼び掛け 会社員刺殺事件から１５年―警視庁",
-      "url": "https://www.jiji.com/jc/article?k=2026112700294&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "会社員が刺殺された事件から15年を迎え、警視庁が現場付近で情報提供を呼び掛けていることを伝える記事。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "事件直前、管理人室に１～２分滞在 被害者とやりとりか―駐輪場刺殺・福岡県警",
-      "url": "https://www.jiji.com/jc/article?k=2026112700767&g=soc&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "福岡県の駐輪場刺殺事件で、容疑者が事件直前に管理人室に1〜2分滞在し被害者とやりとりしていた可能性があることが分かった。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "自民党税調 飲食料品の消費税減税に向けて議論開始【消費税減税動向ニュース～令和9年4月より飲食料品の税率を1％に引下げへ～】",
-      "url": "https://www.zeiken.co.jp/news/23968350.html",
-      "source": "ZEIKEN Online News（税務研究会）",
-      "publishedAt": "2026-11-26T22:08:45.000Z",
-      "summary": "自民党税制調査会が、令和9年4月から飲食料品の消費税率を1％に引き下げる方向で議論を開始したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "自民党税調 令和9年度税制改正大綱の取りまとめに向けた議論がスタート",
-      "url": "https://www.zeiken.co.jp/zeimutusin/article/no3925/TA00039250601.html",
-      "source": "税務通信（税務研究会）",
-      "publishedAt": "2026-11-26T22:08:45.000Z",
-      "summary": "自民党税制調査会が、令和9年度税制改正大綱の取りまとめに向けた議論を開始したことを伝える記事。"
-    },
-    {
-      "categoryId": "base-politics",
       "title": "問責可否、消費減税へ波及 迫る会期末、自民に延長論",
       "url": "https://www.jiji.com/jc/article?k=2026112601104&g=pol",
       "source": "時事ドットコム",
       "publishedAt": "2026-11-26T03:00:00.000Z",
       "summary": "文科相への問責決議案の可否が消費税減税法案の審議にも影響し、会期末が迫る中、自民党内で会期延長論が浮上していることを伝えた。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "AIチャットボット搭載おもちゃの製造・流通・販売を5年間停止する法律にニューヨーク州知事が署名",
-      "url": "https://gigazine.net/news/20261126-new-york-state-bans-ai-toys",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "summary": "ニューヨーク州知事が、AIチャットボットを搭載したおもちゃの製造・流通・販売を5年間停止する法律に署名した。"
     },
     {
       "categoryId": "base-accounting",
@@ -944,14 +952,6 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-11-19T03:00:00.000Z",
       "summary": "自民党税制調査会が2027年度税制改正に向け、消費減税の財源として租税特別措置の見直しや中小企業優遇への照準を議論した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "日本企業が進出先国で経験した国際課税問題等",
-      "url": "https://www.zeiken.co.jp/kokusaizeimu/article/202611/KZ2026110160101.html",
-      "source": "国際税務（税務研究会）",
-      "publishedAt": "2026-11-18T22:07:54.000Z",
-      "summary": "日本企業が海外進出先国で実際に経験した国際課税に関する問題点について解説した記事。"
     },
     {
       "categoryId": "base-accounting",
