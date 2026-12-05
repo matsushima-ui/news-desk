@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T05:18:09.758Z",
+  "syncedAt": "2026-12-05T05:18:13.000Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,54 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "食料品消費税１%、税制改正大綱を閣議決定。2027年4月から2年間、その後は「給付付き税額控除」へ（THE GOLD ONLINE）",
+      "url": "https://news.yahoo.co.jp/articles/7dca7e963e9f5daec45aad18fe09ac173477764a",
+      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
+      "publishedAt": "2026-12-04T22:10:21.000Z",
+      "summary": "政府が食料品の消費税率を2027年4月から2年間１%に引き下げる税制改正大綱を閣議決定し、その後は給付付き税額控除へ移行する方針を示した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "首相、会期内成立を指示 減税・定数減法案巡り",
+      "url": "https://www.tokyo-np.co.jp/article/532257",
+      "source": "東京新聞デジタル",
+      "publishedAt": "2026-12-04T22:10:21.000Z",
+      "summary": "高市首相が、消費税減税法案と衆院定数削減法案について今国会の会期内に成立させるよう関係者に指示したと伝えられた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "【独自】中2男子が女性教諭の首絞め疑い、逮捕 ピンポン玉遊び注意され 大阪府警（時事通信）",
+      "url": "https://news.yahoo.co.jp/articles/3cdcfe50c1af4dd7cbbad1532e97d7180664bd71",
+      "source": "Yahoo!ニュース（時事通信）",
+      "publishedAt": "2026-12-04T22:10:21.000Z",
+      "summary": "ピンポン玉遊びを注意されたことに立腹し、女性教諭の首を絞めたとして、大阪府警が中学2年の男子生徒を逮捕した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ロシア、ウクライナに3日連続攻撃 10人死亡",
+      "url": "https://www.afpbb.com/articles/-/3665586",
+      "source": "AFPBB News",
+      "publishedAt": "2026-12-03T23:50:00.000Z",
+      "summary": "ロシアがキーウなどへの攻撃を繰り返し、ウクライナで少なくとも10人が死亡。ドイツは防空ミサイルの追加供与を発表し、大使館損傷を受けロシア大使を召喚した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ロシア、ウクライナ首都に3日連続で猛攻 歌劇場や商業施設が被弾 計20人死亡",
+      "url": "https://www.cnn.co.jp/world/35255815.html",
+      "source": "CNN.co.jp",
+      "publishedAt": "2026-12-03T23:22:00.000Z",
+      "summary": "ロシアがキーウに3日連続で攻撃を行い、歌劇場や商業施設が被害を受け、3日間で少なくとも20人が死亡。ゼレンスキー大統領は同盟国に防空支援と対ロ制裁強化を求めた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "法務のAI活用の現在地 第2回 YKK AP法務のAI活用 ─ Gemini Notebookで作るチャットボットと本気の若手育成",
+      "url": "https://www.businesslawyers.jp/articles/1591",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "summary": "住宅建材メーカーYKK APの法務部門が、社内規則等を情報源にしたAIチャットボットを構築した経緯と、若手育成の取り組みを紹介している。"
+    },
     {
       "categoryId": "base-accounting",
       "title": "【令和8年（2026年）度税制改正対応】これで安心！少額減価償却資産・インボイスほか、法人実務に影響する主要改正を整理",
@@ -186,6 +234,14 @@
       "summary": "衆院定数削減法案を巡り会期延長論が浮上する中、参院の野党6党が並行審議を拒否する方針を示した。"
     },
     {
+      "categoryId": "base-politics",
+      "title": "定数３１減、審議めど立たず 高市首相「会期内」指示、駆け引き激化へ",
+      "url": "https://www.jiji.com/jc/article?k=2026120301515&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-03T03:00:00.000Z",
+      "summary": "衆院定数31削減法案の審議のめどが立たない中、高市首相が会期内成立を重ねて指示し、与野党の駆け引きが激化している。"
+    },
+    {
       "categoryId": "base-society",
       "title": "名古屋駅前3人死傷事故、拘禁4年6月判決",
       "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/nation/kyodo_nor-2026120301000452",
@@ -312,6 +368,14 @@
       "source": "時事通信",
       "publishedAt": "2026-12-02T22:07:48.000Z",
       "summary": "死亡した住民の遺留金500万円を役所保管中に盗んだとして、警視庁が市職員を窃盗容疑で逮捕した。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "法改正タイムライン｜企業法務に関わる法改正・施行日まとめ",
+      "url": "https://www.businesslawyers.jp/articles/1502",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-02T09:20:00.000Z",
+      "summary": "企業法務に関連する主な法改正を、未施行・施行済み・最近公表のガイドラインに分けて整理した一覧記事。"
     },
     {
       "categoryId": "base-economy",
@@ -850,14 +914,6 @@
       "summary": "ニューヨーク株式市場でダウ平均は4日続伸し591ドル高となり、ハイテク株に買いが広がった。"
     },
     {
-      "categoryId": "base-international",
-      "title": "アメリカで年末商戦本格化 「ブラックフライデー」、物価高でも消費堅調―格差は拡大",
-      "url": "https://jiji.com/jc/article?g=int&k=2026112800088&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-28T03:00:00.000Z",
-      "summary": "米国で年末商戦「ブラックフライデー」が本格化し、物価高にもかかわらず消費は堅調だったが、所得層による消費格差は拡大しているとされる。"
-    },
-    {
       "categoryId": "base-economy",
       "title": "為替週間見通し：下げ渋りか、株式市場の不透明感で米金融政策を見極め",
       "url": "https://zaikei.co.jp/article/20261128/879560.html",
@@ -930,14 +986,6 @@
       "summary": "自民党が政策活動費を廃止する方針を1年前倒しで実施し、支出額をゼロにすることを決めた。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "問責可否、消費減税へ波及 迫る会期末、自民に延長論",
-      "url": "https://www.jiji.com/jc/article?k=2026112601104&g=pol",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-26T03:00:00.000Z",
-      "summary": "文科相への問責決議案の可否が消費税減税法案の審議にも影響し、会期末が迫る中、自民党内で会期延長論が浮上していることを伝えた。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "中小企業の税優遇廃止を 27年度改正へ議論本格化―維新税調",
       "url": "https://www.jiji.com/jc/article?k=2026112000432&g=pol",
@@ -960,14 +1008,6 @@
       "source": "企業会計基準委員会（ASBJ）",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "summary": "2026年11月17日に開催された第588回企業会計基準委員会の概要が公表された。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "2026年12月施行！公益通報者保護法改正の概要と企業への影響",
-      "url": "https://www.businesslawyers.jp/articles/1451",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-11-12T06:00:00.000Z",
-      "summary": "2026年12月に施行される公益通報者保護法改正の概要と、企業への影響について解説された。"
     },
     {
       "categoryId": "base-law",
