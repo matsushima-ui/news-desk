@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-08T05:17:54.683Z",
+  "syncedAt": "2026-12-09T05:17:45.574Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,110 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "マンションの短期転売に課税強化?いまの税率は約40%、「5年」の数え方を間違えると損する人は",
+      "url": "https://www.all-senmonka.jp/moneyizm/news/316476/",
+      "source": "all about 専門家パネル（マネーイズム）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "新築マンションの短期転売を抑制するための課税強化が検討されており、短期譲渡の税率や「5年」の数え方について解説された。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "2027年度税制改正はどこへ向かうのか 扶養控除は守られ、優遇は削られる。くらしと企業への影響を論点ごとに読み解く",
+      "url": "https://note.com/hirokimiyano/n/n0fbed7cdc0c3",
+      "source": "note（宮野宏樹）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "2027年度税制改正を巡り、扶養控除は維持される一方で各種優遇税制の縮小が進む方向性が論点ごとに解説された。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【審理部】2026年度税制改正大綱 ~まずは概要把握を目的に~",
+      "url": "https://www.zeiken.co.jp/zeikenpress/?p=14677",
+      "source": "税務研究会（ZEIKEN PRESS）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "2026年度税制改正大綱の全体像を把握することを目的に、主なポイントが整理された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "東京株式　　８日０９時１５分",
+      "url": "https://www.chunichi.co.jp/article/1350512",
+      "source": "中日新聞Web",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "8日午前9時15分時点の東京株式市場の株価動向が伝えられた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "日経388円高で6万円回復、東エレクとソフトバンクGが牽引｜日経平均の概況【12月8日】",
+      "url": "https://tbladvisory.com/20261208nk/",
+      "source": "世界一やさしい投資の学校",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "8日の日経平均は388円高と反発して6万円台を回復し、東京エレクトロンやソフトバンクグループの上昇がけん引した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "日経平均「一時1,000円安」から6万円回復…エヌビディア報道で買い戻しが殺到した〈プライム値上がり1位銘柄〉の正体【12月8日の国内株式市場概況】",
+      "url": "https://news.yahoo.co.jp/articles/fa0577ce387336b4b51fbec32dc1ce3d4099bdc6",
+      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "8日の東京株式市場で日経平均は一時1000円超下落した後、エヌビディア関連報道を受けた買い戻しで6万円台まで回復した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "＜マーケット日報＞ 2026年12月8日(株探ニュース)",
+      "url": "https://finance.yahoo.co.jp/news/detail/47822345c881f7c68a3ae1a06d7f79a758a72466",
+      "source": "Yahoo!ファイナンス（株探ニュース）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "2026年12月8日の国内株式市場の値動きや注目銘柄の動向がまとめられた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "イスラエル、野党が新政権樹立で合意 12年間のネタニヤフ政権の終幕迫る",
+      "url": "https://www.cnn.co.jp/world/35171723.html",
+      "source": "CNN.co.jp",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "イスラエルの野党側が新政権樹立で合意し、12年間続いたネタニヤフ政権の終幕が迫っていると伝えられた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "最高裁がスマホデータ令状を違法判断、新法でトクリュウ対策も成立",
+      "url": "https://news.ksb.co.jp/ann/article/17114884",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "最高裁が捜査機関によるスマートフォンデータの提供命令を違法と判断したほか、「トクリュウ」対策を含む新法も成立したことが伝えられた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "2026年改正個人情報保護法で中小企業は何を対応すべき?",
+      "url": "https://sogyotecho.jp/2026-kojinjhouhou-hogo-kaisei/",
+      "source": "創業手帳",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "2026年に改正された個人情報保護法について、中小企業が対応すべき実務上のポイントが解説された。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "【高市内閣の支持率】高水準を維持 ━「人柄」「政策」に期待:報道8社12月調査",
+      "url": "https://www.nippon.com/ja/japan-data/h30019/",
+      "source": "nippon.com",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "報道各社による12月の世論調査で高市内閣の支持率は高水準を維持し、首相の人柄や政策への期待が理由に挙げられている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "高市総理が「4分超の長すぎ質問」に“たった一言”→国会笑いの瞬間 消費減税めぐり",
+      "url": "https://news.yahoo.co.jp/articles/1eea14f633293385f9710ef8c13f60a26749a0fd",
+      "source": "Yahoo!ニュース（ABEMA TIMES）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "消費税減税を巡る国会審議で、高市首相が4分を超える長い質問に短い一言で応じ、笑いが起きた場面が伝えられた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "高市首相の「講師役」出席も判明 問責決議の否決後も拡大する関文科相の政治資金パーティー問題",
+      "url": "https://news.yahoo.co.jp/articles/d810cf932fc72ae141b5ff8b77dabb19e900b02c",
+      "source": "Yahoo!ニュース（AERA DIGITAL）",
+      "publishedAt": "2026-12-08T22:07:46.000Z",
+      "summary": "関文科相の政治資金パーティー問題が問責決議否決後も拡大しており、高市首相が講師役として出席していたことも新たに判明した。"
+    },
     {
       "categoryId": "base-accounting",
       "title": "国土交通省住宅局・住団連、贈与税非課税枠の延長・拡充要望=12月の2027年度与党税制大綱",
@@ -195,6 +299,14 @@
     },
     {
       "categoryId": "base-politics",
+      "title": "隔たり埋まらず、迫る採決 高市首相秋波、野党冷ややか―消費税減税関連法案",
+      "url": "https://www.jiji.com/jc/article?k=2026120700885&g=pol",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-07T03:00:00.000Z",
+      "summary": "消費税減税関連法案の採決が迫る中、高市首相が野党への協調を呼びかけているが、立場の隔たりは埋まっていない。"
+    },
+    {
+      "categoryId": "base-politics",
       "title": "ＡＩ活用、制度設計の前提に　政府、医療・建設で数値目標―改革原則",
       "url": "https://www.jiji.com/jc/article?k=2026120700887&g=pol&m=rss",
       "source": "時事ドットコム",
@@ -282,6 +394,14 @@
       "summary": "タレントの滝川クリステルさんが運転する車が事故を起こし、同乗していた息子ら2人が重軽傷を負った。"
     },
     {
+      "categoryId": "base-society",
+      "title": "滝川さん事故で小泉防衛相、Xで「おわび」",
+      "url": "https://kumanichi.com/articles/2065790",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-06T13:30:00.000Z",
+      "summary": "滝川クリステルさんが起こした事故を受け、小泉防衛相がX（旧ツイッター）でおわびの言葉を投稿した。"
+    },
+    {
       "categoryId": "base-politics",
       "title": "【独自】米、日本の防衛費規模に不満伝達　１１月非公開会合で",
       "url": "https://www.kumanichi.com/articles/2065779",
@@ -352,6 +472,14 @@
       "source": "AFPBB News",
       "publishedAt": "2026-12-06T00:42:00.000Z",
       "summary": "イラン革命防衛隊が、許可されていないルートでホルムズ海峡を通過しようとしたタンカー5隻が爆発・炎上したと発表した。同日にはUAE沖でもタンカーが攻撃を受けた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "SCOグループ元代表を逮捕 傷害容疑、サッカー協会契約終了",
+      "url": "https://kumanichi.com/articles/2065643",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-05T22:30:00.000Z",
+      "summary": "傷害容疑でSCOグループの元代表が逮捕され、サッカー協会との契約が終了したことが分かった。"
     },
     {
       "categoryId": "base-economy",
@@ -482,6 +610,14 @@
       "summary": "ピンポン玉遊びを注意されたことに立腹し、女性教諭の首を絞めたとして、大阪府警が中学2年の男子生徒を逮捕した。"
     },
     {
+      "categoryId": "base-international",
+      "title": "ロシアの「影の船団」対策強化へ 英仏主導、約20カ国",
+      "url": "https://kumanichi.com/articles/2065386",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-04T22:00:00.000Z",
+      "summary": "英仏主導のもと、約20カ国がロシアの石油輸送を担う「影の船団」への対策強化で足並みをそろえた。"
+    },
+    {
       "categoryId": "base-society",
       "title": "取引先経由に最大リスク　大手１４％でサイバー被害",
       "url": "https://kumanichi.com/articles/2065369",
@@ -594,14 +730,6 @@
       "summary": "令和8年度税制改正大綱の内容が速報として徹底解説された。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "12月3日のNY為替・原油概況",
-      "url": "https://zaikei.co.jp/article/20261204/880477.html",
-      "source": "財経新聞",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "12月3日のニューヨーク市場における為替相場と原油価格の動向が伝えられた。"
-    },
-    {
       "categoryId": "base-international",
       "title": "ロシア、ポーランドにミサイル迎撃を行わないよう警告「対抗措置取る」",
       "url": "https://news.yahoo.co.jp/articles/5f17922b18199ce1cece3382e563c6c9d02217f8",
@@ -610,36 +738,12 @@
       "summary": "ロシアが、ポーランドに対しミサイル迎撃を行わないよう警告し、応じない場合は対抗措置を取ると表明した。"
     },
     {
-      "categoryId": "base-international",
-      "title": "ロシアの大規模攻撃で24人死亡 ドイツ大使館も被害 「卑劣なテロだ」ゼレンスキー大統領が非難 各国に防空支援呼びかけ",
-      "url": "https://news.yahoo.co.jp/articles/9e4661cb33be04c1514f757e36fcbb4ddf9c3ddb",
-      "source": "Yahoo!ニュース（テレビ朝日系 ANN）",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "ロシアによる大規模攻撃で24人が死亡しドイツ大使館も被害を受け、ゼレンスキー大統領が非難し各国に防空支援を呼びかけた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "エヌビディアCEO、半導体の中国流出認める 米民主党議員が声明",
-      "url": "https://news.yahoo.co.jp/articles/d2dd5dd0766921f81b34f17afdfafb3feeea8ec9",
-      "source": "Yahoo!ニュース（AFP＝時事）",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "エヌビディアのCEOが半導体の中国への流出を認め、これを受けて米民主党議員が声明を発表した。"
-    },
-    {
       "categoryId": "base-law",
       "title": "人事・法務関係者が押さえておくべき主要法改正",
       "url": "https://www.profile.bando-law.com/legal-updates/2026kaisei",
       "source": "阪野法律事務所",
       "publishedAt": "2026-12-03T22:07:24.000Z",
       "summary": "人事・法務関係者が押さえておくべき2026年の主要な法改正がまとめられた。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "参院 野党6党 消費税減税・定数削減“並行審議は認めず”",
-      "url": "https://kiosknews.app/article/32054fe605112736",
-      "source": "KioskNews",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "参院の野党6党が、消費税減税と定数削減法案の並行審議を認めない方針を確認した。"
     },
     {
       "categoryId": "base-society",
@@ -722,36 +826,12 @@
       "summary": "12月3日の日本国債市場で、債券先物は127円24銭で取引を終えた。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "政府「南鳥島沖レアアース開発加速」へ3,000億円規模を投資…国策の追い風で株価13%急伸した〈注目企業〉の正体【12月3日の国内株式市場概況】",
-      "url": "https://news.yahoo.co.jp/articles/e1b8e75e346b437e5e57eee616628b8de28832fd",
-      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "summary": "政府が南鳥島沖のレアアース開発加速に3,000億円規模を投資する方針を受け、関連企業の株価が急伸した。"
-    },
-    {
       "categoryId": "base-politics",
       "title": "疑惑発覚時に総務省調査 政治資金監視委で自民案",
       "url": "https://www.chunichi.co.jp/article/1348490",
       "source": "中日新聞Web",
       "publishedAt": "2026-12-03T03:00:00.000Z",
       "summary": "政治資金を巡る疑惑が発覚した際に総務省が調査を行う仕組みについて、自民党が政治資金監視委員会での議論案を示した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "関文科相辞任検討、重ねて要求 維新前代表、法案成立が必要",
-      "url": "https://www.tokyo-np.co.jp/article/532453",
-      "source": "東京新聞デジタル",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "summary": "日本維新の会の前代表が、関文部科学相の辞任検討を改めて要求し、法案成立の必要性を訴えた。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "国会は12月12日に閉じられる？ 定数削減法案をめぐり「1週間の会期延長」論、参院の野党6党は並行審議を拒否",
-      "url": "https://8and.jp/2026/12/03/%E5%9B%BD%E4%BC%9A%E3%81%AF12%E6%9C%8812%E6%97%A5%E3%81%AB%E9%96%89%E3%81%98%E3%82%89%E3%82%8C%E3%82%8B%EF%BC%9F%E3%80%80%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E6%B3%95%E6%A1%88%E3%82%92%E3%82%81/",
-      "source": "8and（エイトアンド）",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "summary": "衆院定数削減法案を巡り会期延長論が浮上する中、参院の野党6党が並行審議を拒否する方針を示した。"
     },
     {
       "categoryId": "base-politics",
@@ -778,44 +858,12 @@
       "summary": "山梨県で乳児に暴行を加えて死なせた疑いで、同居していた39歳の男が逮捕された。"
     },
     {
-      "categoryId": "base-society",
-      "title": "生後半年長女を暴行死 父親逮捕、容疑認める―山梨県警",
-      "url": "https://www.jiji.com/jc/article?k=2026120300128&g=soc&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-03T03:00:00.000Z",
-      "summary": "山梨県警は生後半年の長女に暴行を加え死亡させたとして父親を逮捕し、容疑を認めているという。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "第26回 日中韓三カ国会計基準設定主体会議を開催",
       "url": "https://www.asb-j.jp/jp/international_issue/jck/2026-1203.html",
       "source": "企業会計基準委員会（ASBJ）",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "summary": "企業会計基準委員会は、日中韓の会計基準設定主体による第26回三カ国会議を開催したことを公表した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "監査法人の最低人数引上げへ、AI・暗号資産の専門性も点検",
-      "url": "https://www.zeiken.co.jp/news/03363555.php",
-      "source": "ZEIKEN Online News（税務研究会）",
-      "publishedAt": "2026-12-02T22:07:48.000Z",
-      "summary": "監査法人に求める最低人数の引き上げが検討されており、AIや暗号資産に関する専門性の点検も行われる見通し。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均は続伸で寄り付く、米ハイテク株高や円安が支え",
-      "url": "https://www.newsweekjapan.jp/articles/-/341949",
-      "source": "Newsweek日本版",
-      "publishedAt": "2026-12-02T22:07:48.000Z",
-      "summary": "東京株式市場で日経平均株価は、米ハイテク株高や円安進行を支えに続伸して取引を始めた。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均は5日続伸、米株高でAI株先導 後半は伸び悩み",
-      "url": "https://www.newsweekjapan.jp/articles/-/342030",
-      "source": "Newsweek日本版",
-      "publishedAt": "2026-12-02T22:07:48.000Z",
-      "summary": "東京株式市場で日経平均株価が5営業日続伸し、米株高を受けてAI関連株が相場をけん引したが、後半は伸び悩んだ。"
     },
     {
       "categoryId": "base-law",
@@ -866,38 +914,6 @@
       "summary": "最高裁は、捜査機関が容疑者にスマートフォンデータの提出を命じる「電磁的記録提供命令」を違法と判断した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "関文科相に辞任要求 維新・馬場氏",
-      "url": "https://www.jiji.com/jc/article?k=2026120201117&g=pol&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-02T03:00:00.000Z",
-      "summary": "日本維新の会の馬場代表が、政治資金パーティー問題をめぐり関文部科学相に辞任を求めた。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "同居男性殺害疑い26歳女逮捕「手で首を絞めた」―宮城県警",
-      "url": "https://www.jiji.com/jc/article?k=2026120201005&g=soc",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-02T03:00:00.000Z",
-      "summary": "宮城県警は、同居男性を手で首を絞めて殺害した疑いで26歳の女を逮捕した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【12月の給与明細】今年は所得税がいつもと違う？会社員の年末調整は12月に1年分を計算し直す（LIMO）",
-      "url": "https://news.yahoo.co.jp/articles/3447fb46dda6618d4e4799c1666bee51836b28a0",
-      "source": "Yahoo!ニュース（LIMO）",
-      "publishedAt": "2026-12-01T22:07:14.000Z",
-      "summary": "12月の給与明細では年末調整により1年分の所得税が計算し直され、例年と異なる点があると解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "12月の年末調整で会社員の“手取り増”へ “178万円の壁”引き上げの裏で“扶養控除の適用漏れ”に要注意（弁護士JPニュース）",
-      "url": "https://news.yahoo.co.jp/articles/80db70f0e2f86f2aa141aadc3768c3efe439c0cc",
-      "source": "Yahoo!ニュース（弁護士JPニュース）",
-      "publishedAt": "2026-12-01T22:07:14.000Z",
-      "summary": "12月の年末調整で「178万円の壁」引き上げにより会社員の手取りが増える見込みである一方、扶養控除の適用漏れに注意が必要と指摘された。"
-    },
-    {
       "categoryId": "base-law",
       "title": "なぜ25歳まで待てない？ 立候補の年齢制限、東京高裁「社会経験を示す目安」と合憲も…提訴から3年、20代原告「18歳の感覚、代弁できる自信ない」",
       "url": "https://www.ben54.jp/news/4141",
@@ -931,14 +947,6 @@
     },
     {
       "categoryId": "base-law",
-      "title": "公益通報者保護法の改正法が施行 通報を理由とする解雇や懲戒処分に刑事罰導入／兵庫県（サンテレビ）",
-      "url": "https://news.yahoo.co.jp/articles/ce3abc5fa51b7e755efb084fa1169a125585dd7a",
-      "source": "Yahoo!ニュース（サンテレビ）",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "改正公益通報者保護法が施行され、通報を理由とする解雇や懲戒処分に対して刑事罰が導入された。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "犯罪者の更生支えるボランティア「保護司」 2024年の大津市殺害事件受け、国に安全確保の責務を課す改正法が12月1日施行",
       "url": "https://www.ben54.jp/news/4139",
       "source": "弁護士JPニュース",
@@ -960,14 +968,6 @@
       "source": "野村総合研究所（木内登英のGlobal Economy & Policy Insight）",
       "publishedAt": "2026-11-29T23:06:00.000Z",
       "summary": "食料品消費税減税の財源確保が進まない一方、賃上げ促進税制など優遇措置の拡充案も浮上しており、恒久減税化のリスクや租税特別措置の検証の必要性が指摘されている。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【独自】基礎控除上乗せ、見直し先送り 所得税、最大42万円―政府・与党",
-      "url": "https://www.jiji.com/jc/article?k=2026112700712&g=eco",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-11-27T03:00:00.000Z",
-      "summary": "政府・与党は所得税の基礎控除上乗せ（最大42万円）の見直しを先送りする方針を固めた。"
     },
     {
       "categoryId": "base-accounting",
@@ -1003,14 +1003,6 @@
     },
     {
       "categoryId": "base-law",
-      "title": "Legal Update 第58回 2026年11月に押さえておくべき企業法務の最新動向",
-      "url": "https://www.businesslawyers.jp/articles/1585",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-11-09T22:00:00.000Z",
-      "summary": "2026年11月に企業法務の担当者が押さえておくべき法改正や実務上の最新動向がまとめられた。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "【2026年12月施行】公益通報者保護法改正で中小企業が対応すべきこと",
       "url": "https://sogyotecho.jp/kouekituuhou-hogouhou/",
       "source": "創業手帳",
@@ -1040,6 +1032,14 @@
       "source": "EY Japan",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "summary": "EY Japanが、法人税等会計基準及びステーブルコイン実務対応報告案の公表に伴う財務諸表等規則等の改正案のポイントを解説した。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "令和8年度 税制改正(速報)",
+      "url": "https://www.zeiken.co.jp/zeikenpress/press/0007pp20251225/",
+      "source": "税務研究会（ZEIKEN PRESS）",
+      "publishedAt": "2025-12-25T00:00:00.000Z",
+      "summary": "令和8年度税制改正大綱の内容が速報としてまとめられた。"
     }
   ]
 }
