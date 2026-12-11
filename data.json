@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-10T05:13:35.686Z",
+  "syncedAt": "2026-12-11T05:17:28.547Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,230 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-economy",
+      "title": "ＮＹ株、一時１０００ドル超安",
+      "url": "https://www.jiji.com/jc/article?k=2026121100044&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "summary": "ニューヨーク株式市場で、ダウ平均が一時1000ドルを超える下落となる場面があった。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "自民党税調　令和9年度税制改正は非上場株評価・事業承継税制・中小特例等が焦点",
+      "url": "https://www.zeiken.co.jp/news/32470283.html",
+      "source": "ZEIKEN Online News（税務研究会）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "自民党税制調査会で、令和9年度税制改正に向け非上場株式評価や事業承継税制、中小企業向け特例の見直しが焦点となっている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "取引相場のない株式の評価の見直しは見送りへ【令和9年度税制改正動向ニュース】",
+      "url": "https://www.zeiken.co.jp/news/33070335.html",
+      "source": "ZEIKEN Online News（税務研究会）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "与党税制調査会の議論で、取引相場のない株式の評価方法の見直しは令和9年度税制改正では見送られる見通しとなった。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "自民党税調　実務上の影響が大きい納税環境整備の全容が明らかに",
+      "url": "https://www.zeiken.co.jp/news/33170351.html",
+      "source": "ZEIKEN Online News（税務研究会）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "自民党税制調査会で、企業実務への影響が大きい納税環境整備に関する改正内容の全容が明らかになった。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "ベビーシッター費用の税額控除やマンションの投機的取引の税率引上げ等を議論",
+      "url": "https://www.zeiken.co.jp/news/34370511.html",
+      "source": "ZEIKEN Online News（税務研究会）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "与党税制調査会で、ベビーシッター費用への税額控除導入や、マンションの投機的な短期売買に対する税率引き上げなどが議論された。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "自民党税調　最終処理案でインボイス経過措置の見直し案が判明",
+      "url": "https://www.zeiken.co.jp/news/35159349.php",
+      "source": "ZEIKEN Online News（税務研究会）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "自民党税制調査会の最終処理案で、インボイス発行事業者の小規模事業者向け経過措置を見直す方向であることが分かった。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "無印良品、六花亭…クレカ情報流出相次ぐ 通知が来たら即“利用停止・再発行”申請すべき？",
+      "url": "https://www.ben54.jp/news/4144",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "無印良品や六花亭など複数の企業でクレジットカード情報の流出が相次いでおり、カード会社各社が利用者に推奨する対応が紹介されている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "朝テスト不合格で「きょうの裏切り者」クラス全員に“連帯責任”の20分早朝登校…高2男子が自死 8年経っても癒えぬ遺族の傷",
+      "url": "https://www.ben54.jp/news/4148",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "高校のテスト不合格者への連帯責任とする早朝登校指導を巡り、自死した高2男子生徒の遺族が8年を経てもなお苦しみを抱えている実態が伝えられた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "「ミスが多い」「指導従わず」理由に障害者雇い止め　“配慮”求め指導強化を要請 労組に相談相次ぐ",
+      "url": "https://www.ben54.jp/news/4153",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "障害のある労働者が「ミスが多い」等を理由に雇い止めされたとする相談が労働組合に相次いでおり、合理的配慮のあり方が問われている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "AV出演歴がバレて大手企業を解雇…夜職女性のセカンドキャリア阻む「意外な壁」",
+      "url": "https://www.ben54.jp/news/4159",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "過去のAV出演歴が発覚したことを理由に大手企業を解雇された女性の事例から、セカンドキャリア形成を阻む法的な壁が指摘されている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "７０歳以上、医療費３割負担の対象拡大へ",
+      "url": "https://kumanichi.com/articles/2065853",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "政府が70歳以上の高齢者を対象に、医療費の窓口負担を3割とする対象者の範囲を拡大する方針を固めた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "自民総裁選投票、１８歳以上に　青年局提言「若い世代の声反映」",
+      "url": "https://kumanichi.com/articles/2067199",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "自民党青年局が、党総裁選の投票資格を18歳以上に広げるよう提言し、若い世代の声の反映を求めた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "生後３カ月娘に傷害疑い父親逮捕　「泣きやまず」、警視庁",
+      "url": "https://kumanichi.com/articles/2066310",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "生後3カ月の娘に暴行を加えたとして、警視庁が「泣きやまなかった」と説明する父親を傷害容疑で逮捕した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "首都圏強盗致死で懲役３０年　横浜地裁、実行役の２４歳男",
+      "url": "https://kumanichi.com/articles/2066729",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "首都圏で発生した強盗致死事件で、実行役とされる24歳の男に対し、横浜地裁が懲役30年の判決を言い渡した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "性的暴行の罪懲役２０年求刑　看護師立場で鎮静剤入手か",
+      "url": "https://kumanichi.com/articles/2066805",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "看護師の立場を利用して鎮静剤を入手したとされる性的暴行事件の裁判で、検察側が懲役20年を求刑した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "陸自３尉、入隊間もなく私的訓練　昨秋家族に「やめたい」",
+      "url": "https://kumanichi.com/articles/2066945",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "陸上自衛隊の3尉が入隊間もない時期に私的な訓練を行っていたことが分かり、昨秋には家族に「やめたい」と漏らしていた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "容疑者、予約せず歯科医院訪問か　射殺後に自ら撃ち死亡",
+      "url": "https://kumanichi.com/articles/2066946",
+      "source": "熊本日日新聞（共同通信）",
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "歯科医院で発生した発砲事件で、容疑者が予約をせずに訪問していたとみられ、医師を射殺した後に自らも撃って死亡した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "ＪＡＭ、ベア要求１万７０００円以上　中小労組、春闘方針案を発表",
+      "url": "https://www.jiji.com/jc/article?k=2026121000222&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "中小企業の労働組合でつくるJAMが、来春闘でベースアップ1万7000円以上を要求する方針案を発表した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "１１月の企業物価、７．７％上昇　日銀",
+      "url": "https://www.jiji.com/jc/article?k=2026121000442&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "日銀が発表した11月の企業物価指数は前年同月比7.7%上昇し、原材料高などの影響が続いている。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "スズキ、「空飛ぶクルマ」量産へ　小型自動運転車も",
+      "url": "https://www.jiji.com/jc/article?k=2026121001300&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "スズキが「空飛ぶクルマ」の量産に乗り出す方針を示し、小型の自動運転車開発も進めている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "記者殺害、過去２０年で最少　身柄拘束は中国突出―国際団体",
+      "url": "https://www.jiji.com/jc/article?k=2026121000298&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "国際団体の調査で、記者の殺害件数が過去20年で最少となった一方、記者の身柄拘束件数は中国が突出して多いことが分かった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "侵攻「主導権はロシアに」　プーチン氏、モスクワで内外記者会見",
+      "url": "https://www.jiji.com/jc/article?k=2026121000783&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "プーチン大統領はモスクワでの内外記者会見で、ウクライナ侵攻について主導権はロシア側にあるとの認識を示した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ガザで建物崩壊、３人死亡　復興進まず天井崩落",
+      "url": "https://www.jiji.com/jc/article?k=2026121001329&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "ガザ地区で復興が進まない中、老朽化した建物の天井が崩落し、3人が死亡した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "中国との貿易休戦「延長」　米大統領",
+      "url": "https://www.jiji.com/jc/article?k=2026121001482&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "米大統領が、中国との貿易摩擦を巡る「休戦」状態を延長する考えを示した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "消費減税採決で攻防　自・立参院国対委員長が会談",
+      "url": "https://www.jiji.com/jc/article?k=2026121000623&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "消費税減税関連法案の採決を巡り、自民・立憲両党の参院国対委員長が会談し、攻防が続いている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "立民・民改、再結集協議へ　小川氏が回答、１１日に党首会談",
+      "url": "https://www.jiji.com/jc/article?k=2026121001159&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "立憲民主党と民主党系会派の再結集に向け小川氏が協議入りに回答し、11日に党首会談が行われる見通し。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "安保関連費、ＧＤＰ比３％に　３１年度、実質倍増を高市首相が表明へ―ＡＩ・テロ対策含めかさ増し",
+      "url": "https://jiji.com/jc/article?g=pol&k=2026121001174&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "高市首相が2031年度に安全保障関連費をGDP比3%に拡大し実質倍増させる方針を表明する見通しで、AI・テロ対策費も算入される。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "小沢系新党、年内結成で調整　代表に羽田次郎氏検討",
+      "url": "https://www.jiji.com/jc/article?k=2026121001296&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-10T04:00:00.000Z",
+      "summary": "小沢一郎氏系の新党が年内の結成に向けて調整しており、代表には羽田次郎氏を起用する案が検討されている。"
+    },
     {
       "categoryId": "base-accounting",
       "title": "【令和8年度改正】関連者間取引の書類保存特例とは？ チェックリストで確認！",
@@ -192,6 +416,14 @@
       "source": "BUSINESS LAWYERS",
       "publishedAt": "2026-12-09T06:30:00.000Z",
       "summary": "個人情報保護法のガイドライン改正案について、企業が実務上どのように対応すべきかが解説された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "Ｍ＆Ａ、地銀出資募り拡大　追加ファンドも―あおぞら銀社長",
+      "url": "https://www.jiji.com/jc/article?k=2026120901012&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-09T04:00:00.000Z",
+      "summary": "あおぞら銀行の社長が、地方銀行への出資を通じたM&A支援を拡大する考えを示し、追加ファンド設立にも言及した。"
     },
     {
       "categoryId": "base-law",
@@ -547,14 +779,6 @@
     },
     {
       "categoryId": "base-international",
-      "title": "米上院の民主党トップ、シューマー氏が2029年1月に引退へ",
-      "url": "https://www.kumanichi.com/articles/2065844",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T20:57:00.000Z",
-      "summary": "米上院民主党トップのシューマー院内総務が、2029年1月に引退する意向を示した。"
-    },
-    {
-      "categoryId": "base-international",
       "title": "サウジアラビアの首都の高層ビルが、フーシ派による無人機攻撃を受けたと報じられる",
       "url": "https://www.kumanichi.com/articles/2065843",
       "source": "熊本日日新聞（共同通信）",
@@ -618,28 +842,12 @@
       "summary": "滝川クリステルさんが起こした事故を受け、小泉防衛相がX（旧ツイッター）でおわびの言葉を投稿した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "【独自】米、日本の防衛費規模に不満伝達　１１月非公開会合で",
-      "url": "https://www.kumanichi.com/articles/2065779",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T12:02:00.000Z",
-      "summary": "米国が11月の非公開会合で、日本の防衛費の規模について不満を伝達していたことが分かった。"
-    },
-    {
       "categoryId": "base-society",
       "title": "熊本と佐賀、土砂崩れや浸水　西日本中心に大雨、人的被害なし",
       "url": "https://www.kumanichi.com/articles/2065780",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-12-06T12:02:00.000Z",
       "summary": "西日本を中心に12月としては異例の大雨となり、熊本や佐賀で土砂崩れや浸水が発生したが、人的被害は確認されていない。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "政治資金報告書、８割が紙提出　衆参議員、オンライン低迷",
-      "url": "https://www.kumanichi.com/articles/2065778",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T12:01:00.000Z",
-      "summary": "衆参議員の政治資金収支報告書は約8割が紙で提出されており、オンライン提出の利用が低迷していることが分かった。"
     },
     {
       "categoryId": "base-society",
@@ -650,14 +858,6 @@
       "summary": "広島の原爆ドームが世界遺産登録から30年を迎え、記念式典が開かれ「次の世代に」引き継ぐ思いが語られた。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "スバル、レイバックの試作車公開　アウトドア重視",
-      "url": "https://www.kumanichi.com/articles/2065693",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T08:15:00.000Z",
-      "summary": "スバルがアウトドア重視をうたう新型車「レイバック」の試作車を公開した。"
-    },
-    {
       "categoryId": "base-politics",
       "title": "首相答弁「身支度に時間」は戦略　女性保守政治家の研究者が分析",
       "url": "https://www.kumanichi.com/articles/2065681",
@@ -666,28 +866,12 @@
       "summary": "高市首相の国会答弁での「身支度に時間がかかる」との発言について、女性保守政治家を研究する識者が戦略的な発言だったと分析した。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "【独自】日銀、１・５％に今月利上げへ　物価抑制、３７年ぶり年３回",
-      "url": "https://www.kumanichi.com/articles/2065682",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T06:37:00.000Z",
-      "summary": "日銀が物価抑制のため今月の会合で政策金利を1.5%に引き上げる方針を固め、実現すれば37年ぶりの年3回の利上げとなる。"
-    },
-    {
       "categoryId": "base-politics",
       "title": "非核三原則の例外、排除せず　自民幹部、野党は軍縮主張",
       "url": "https://www.kumanichi.com/articles/2065649",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-12-06T02:35:00.000Z",
       "summary": "自民党幹部が非核三原則の例外を認める可能性を排除しない考えを示し、野党側は軍縮を主張した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ホルムズ海峡でタンカー5隻が爆発・炎上 イラン革命防衛隊発表",
-      "url": "https://www.afpbb.com/articles/-/3665870",
-      "source": "AFPBB News",
-      "publishedAt": "2026-12-06T00:42:00.000Z",
-      "summary": "イラン革命防衛隊が、許可されていないルートでホルムズ海峡を通過しようとしたタンカー5隻が爆発・炎上したと発表した。同日にはUAE沖でもタンカーが攻撃を受けた。"
     },
     {
       "categoryId": "base-society",
@@ -699,27 +883,11 @@
     },
     {
       "categoryId": "base-economy",
-      "title": "米ＡＩ、ネットの脆弱性発見　大手２社が声明、将来的に影響も",
-      "url": "https://www.kumanichi.com/articles/2065611",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T21:40:00.000Z",
-      "summary": "米国のAI大手2社がインターネットの暗号技術に脆弱性を発見したとする声明を発表し、将来的な影響に言及した。"
-    },
-    {
-      "categoryId": "base-economy",
       "title": "日本製ＥＶは「対象外」維持　ＥＵ優遇策、議長国修正案",
       "url": "https://www.kumanichi.com/articles/2065604",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-12-05T20:05:00.000Z",
       "summary": "EUの優遇策を巡る議長国の修正案で、日本製EVを対象外とする方針が維持されることが分かった。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "マグロ大型魚枠「２５％拡大」　日本の提案通りで最終合意",
-      "url": "https://kumanichi.com/articles/2065553",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T12:44:00.000Z",
-      "summary": "国際会議でクロマグロなど大型魚の漁獲枠を25%拡大することが、日本の提案通りの内容で最終合意した。"
     },
     {
       "categoryId": "base-economy",
@@ -731,43 +899,11 @@
     },
     {
       "categoryId": "base-politics",
-      "title": "【独自】裏金議員パーティー６割増　旧安倍派幹部の団体、再開相次ぐ",
-      "url": "https://kumanichi.com/articles/2065547",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T12:05:00.000Z",
-      "summary": "旧安倍派幹部の政治団体による政治資金パーティーの開催が昨年より6割増加し、再開が相次いでいることが分かった。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "２６年も議員会館パーティー　労組系団体、国民民主側に依頼",
-      "url": "https://kumanichi.com/articles/2065543",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T11:36:00.000Z",
-      "summary": "労働組合系の政治団体が、2026年も国民民主党側に議員会館内でのパーティー開催を依頼していたことが分かった。"
-    },
-    {
-      "categoryId": "base-politics",
       "title": "首相、メーク代「透明性確保」　資金団体から支出、日頃は自費",
       "url": "https://www.kumanichi.com/articles/2065517",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-12-05T09:51:00.000Z",
       "summary": "高市首相は自身のメーク代について、資金管理団体からの支出は透明性確保のためで、日頃の分は自費だと説明した。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "消費減税、インフレ加速も　黒田日銀前総裁、利上げ要因に",
-      "url": "https://kumanichi.com/articles/2065481",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T09:37:00.000Z",
-      "summary": "黒田東彦日銀前総裁は、消費税減税がインフレを加速させる可能性があり、追加利上げの要因になり得るとの見方を示した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "国民、元維新の２氏擁立へ　来春の大阪市議選、都構想に反対",
-      "url": "https://kumanichi.com/articles/2065465",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T08:03:00.000Z",
-      "summary": "国民民主党が、来春の大阪市議選で都構想に反対する元日本維新の会所属の2氏を擁立する方針を固めた。"
     },
     {
       "categoryId": "base-law",
@@ -776,22 +912,6 @@
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-05T01:37:00.000Z",
       "summary": "KADOKAWA元会長の角川歴彦氏が、5度の保釈却下を経て226日間勾留されたことの違法性を主張し、国家賠償請求訴訟を起こした。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "食料品消費税１%、税制改正大綱を閣議決定。2027年4月から2年間、その後は「給付付き税額控除」へ（THE GOLD ONLINE）",
-      "url": "https://news.yahoo.co.jp/articles/7dca7e963e9f5daec45aad18fe09ac173477764a",
-      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
-      "publishedAt": "2026-12-04T22:10:21.000Z",
-      "summary": "政府が食料品の消費税率を2027年4月から2年間１%に引き下げる税制改正大綱を閣議決定し、その後は給付付き税額控除へ移行する方針を示した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "【独自】中2男子が女性教諭の首絞め疑い、逮捕 ピンポン玉遊び注意され 大阪府警（時事通信）",
-      "url": "https://news.yahoo.co.jp/articles/3cdcfe50c1af4dd7cbbad1532e97d7180664bd71",
-      "source": "Yahoo!ニュース（時事通信）",
-      "publishedAt": "2026-12-04T22:10:21.000Z",
-      "summary": "ピンポン玉遊びを注意されたことに立腹し、女性教諭の首を絞めたとして、大阪府警が中学2年の男子生徒を逮捕した。"
     },
     {
       "categoryId": "base-international",
@@ -803,99 +923,11 @@
     },
     {
       "categoryId": "base-society",
-      "title": "取引先経由に最大リスク　大手１４％でサイバー被害",
-      "url": "https://kumanichi.com/articles/2065369",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T21:18:00.000Z",
-      "summary": "大手企業の14%で、取引先を経由したサイバー攻撃被害が発生しており、サプライチェーン経由のリスクが最大であることが分かった。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "不明中１男子、写真公開　福島、父「無事信じる」",
-      "url": "https://kumanichi.com/articles/2065368",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T21:13:00.000Z",
-      "summary": "福島県で行方不明になっている中学1年の男子生徒について、父親が無事を信じるとして写真が公開された。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "大阪・藤井寺で長屋火災　２４００平方メートル全焼",
-      "url": "https://kumanichi.com/articles/2065236",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T15:45:00.000Z",
-      "summary": "大阪府藤井寺市で長屋の火災が発生し、約2400平方メートルが全焼した。"
-    },
-    {
-      "categoryId": "base-society",
       "title": "インターンなのに食器洗いは違法　大阪、ベトナム元留学生が提訴へ",
       "url": "https://kumanichi.com/articles/2065201",
       "source": "熊本日日新聞（共同通信）",
       "publishedAt": "2026-12-04T12:34:00.000Z",
       "summary": "大阪で、インターンシップ中に食器洗いなどの業務をさせられたのは違法だとして、ベトナム人の元留学生が提訴する方針を示した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "発掘調査で虚偽の作業報告　大阪の業者、奈良の遺跡で",
-      "url": "https://kumanichi.com/articles/2065290",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T12:07:00.000Z",
-      "summary": "奈良県の遺跡発掘調査で、大阪の業者が虚偽の作業報告を行っていたことが分かった。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "文科相、企業名公表を拒否　「訴訟リスク」理由に",
-      "url": "https://kumanichi.com/articles/2065291",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T12:05:00.000Z",
-      "summary": "関文部科学相は、自身の政治資金パーティーに関連する企業名の公表について、訴訟リスクを理由に拒否した。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "法務のAI活用の現在地 第2回 YKK AP法務のAI活用 ─ Gemini Notebookで作るチャットボットと本気の若手育成",
-      "url": "https://www.businesslawyers.jp/articles/1591",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-12-03T23:00:00.000Z",
-      "summary": "住宅建材メーカーYKK APの法務部門が、社内規則等を情報源にしたAIチャットボットを構築した経緯と、若手育成の取り組みを紹介している。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【速報】令和8年度(2026年)税制改正大綱のポイントを税理士が解説！実務への影響は？",
-      "url": "https://maro-kaikei.co.jp/2026-tax-reform/",
-      "source": "まろ会計事務所",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "令和8年度税制改正大綱の主なポイントと実務への影響について税理士が解説した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "2026年度税制改正のポイント｜経理に影響する変更点",
-      "url": "https://wheat-biz.com/acc/2026-zeisei-kaisei-keiri-point/",
-      "source": "株式会社Wheat",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "2026年度税制改正のうち、経理実務に影響する変更点のポイントがまとめられた。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "超速報！令和8年度（2026年度）税制改正大綱を徹底解説！",
-      "url": "https://ampersand-tax.jp/%E8%B6%85%E9%80%9F%E5%A0%B1%EF%BC%81%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%EF%BC%882026%E5%B9%B4%E5%BA%A6%EF%BC%89%E7%A8%8E%E5%88%B6%E6%94%B9%E6%AD%A3%E5%A4%A7%E7%B6%B1%E3%82%92%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%EF%BC%81/",
-      "source": "アンパサンド税理士法人",
-      "publishedAt": "2026-12-03T22:07:24.000Z",
-      "summary": "令和8年度税制改正大綱の内容が速報として徹底解説された。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "金正恩氏が訪中終え帰国と北朝鮮メディア",
-      "url": "https://kumanichi.com/articles/2064949",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-03T21:16:00.000Z",
-      "summary": "北朝鮮メディアは、金正恩総書記が中国訪問を終えて帰国したと報じた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "国連総会で核廃絶決議採択　３３年連続、日本提出",
-      "url": "https://kumanichi.com/articles/2064948",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-03T21:05:00.000Z",
-      "summary": "国連総会は、日本が提出した核兵器廃絶決議を33年連続で採択した。"
     },
     {
       "categoryId": "base-law",
@@ -923,35 +955,11 @@
     },
     {
       "categoryId": "base-law",
-      "title": "法改正タイムライン｜企業法務に関わる法改正・施行日まとめ",
-      "url": "https://www.businesslawyers.jp/articles/1502",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-12-02T09:20:00.000Z",
-      "summary": "企業法務に関連する主な法改正を、未施行・施行済み・最近公表のガイドラインに分けて整理した一覧記事。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "【速報】最高裁、スマホデータ提出命令「電磁的記録提供命令」を違法と判断",
-      "url": "https://www.jiji.com/jc/article?k=2026120200343&g=flash&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-02T03:00:00.000Z",
-      "summary": "最高裁は、捜査機関が容疑者にスマートフォンデータの提出を命じる「電磁的記録提供命令」を違法と判断した。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "なぜ25歳まで待てない？ 立候補の年齢制限、東京高裁「社会経験を示す目安」と合憲も…提訴から3年、20代原告「18歳の感覚、代弁できる自信ない」",
       "url": "https://www.ben54.jp/news/4141",
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-01T02:41:00.000Z",
       "summary": "被選挙権の年齢制限をめぐる訴訟で、東京高裁は「社会経験を示す目安」として合憲と判断したが、20代の原告らは引き続き疑問を呈している。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "不正を通報した社員をクビにした上司らに最大6月の拘禁刑、企業は3000万円の罰金も 改正公益通報者保護法が12月1日施行",
-      "url": "https://ben54.jp/news/4145",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "summary": "改正公益通報者保護法が12月1日に施行され、内部通報者を解雇した上司らに最大6月の拘禁刑、企業に最大3000万円の罰金が科される可能性がある。"
     },
     {
       "categoryId": "base-law",
@@ -1024,14 +1032,6 @@
       "source": "創業手帳（税理士監修）",
       "publishedAt": "2026-10-08T15:00:00.000Z",
       "summary": "2026年分の年末調整における基礎控除の引き上げや給与所得控除の最低保障額、扶養親族の所得要件の見直しなど、企業の実務に関わる変更点が税理士監修で解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "法人税等会計基準及びステーブルコイン実務対応報告(案)の公表に伴う財務諸表等規則等の改正案のポイント",
-      "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/accounting-topics/2026/accounting-topics-2026-10-01",
-      "source": "EY Japan",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "summary": "EY Japanが、法人税等会計基準及びステーブルコイン実務対応報告案の公表に伴う財務諸表等規則等の改正案のポイントを解説した。"
     },
     {
       "categoryId": "base-accounting",
