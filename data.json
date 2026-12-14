@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T05:17:37.651Z",
+  "syncedAt": "2026-12-14T05:17:39.745Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,182 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-accounting",
+      "title": "令和9年度税制改正はどうなる? 各省庁の主要要望と、注目しておきたい不動産関連要望",
+      "url": "https://www.ht-tax.or.jp/topics/reiwa9-kaiseiyobo/",
+      "source": "辻・本郷税理士法人",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "令和9年度税制改正に向けた各省庁の主要な要望内容が整理され、特に不動産関連の要望が注目されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【2026年(令和8年)・税理士監修】年末調整の変更点は?基礎控除・扶養などの改正を解説",
+      "url": "https://sogyotecho.jp/nenmatuchosei-henkouten-2026/",
+      "source": "創業手帳",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "2026年(令和8年)分の年末調整について、基礎控除や扶養控除などの改正点が税理士監修のもとで解説されている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "【2026年12月最新】法改正タイムライン｜重要法令・施行日一覧",
+      "url": "https://www.businesslawyers.jp/articles/1502",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "2026年12月時点で施行・予定されている重要な法改正について、法令名と施行日が一覧で整理されている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "2026年12月に押さえておくべき企業法務の最新動向",
+      "url": "https://www.businesslawyers.jp/articles/1593",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "2026年12月に企業法務担当者が押さえておくべき国内の法改正や実務上の最新動向がまとめられている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "2026年12月に押さえておくべき海外法の最新動向",
+      "url": "https://www.businesslawyers.jp/articles/1596",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "2026年12月に注目すべき海外の法改正や規制動向について、企業法務の観点から整理されている。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "男性に性的暴行を加えた疑いで男（36）逮捕　SNSで“オイルマッサージモニター募集”し…（日テレNEWS NNN）",
+      "url": "https://news.yahoo.co.jp/articles/2f0051826be3d064c98924d29a4e1d3fe5b2634c",
+      "source": "Yahoo!ニュース（日テレNEWS NNN）",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "SNSで「オイルマッサージモニター募集」と呼びかけて男性を呼び出し、性的暴行を加えたとして36歳の男が逮捕された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "ひき逃げなどの疑い　事故後に逃走か　男を逮捕（テレビ朝日系（ANN））",
+      "url": "https://news.yahoo.co.jp/articles/3f82dbbce73faf93281cbcb1f617961bd68188f3",
+      "source": "Yahoo!ニュース（テレビ朝日系ANN）",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "事故を起こした後に現場から逃走したとして、ひき逃げなどの疑いで男が逮捕された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "“飲酒運転”子どもら3人けが　危険運転疑いで男逮捕（ABEMA TIMES）",
+      "url": "https://news.yahoo.co.jp/articles/9f9099d56ac4f2f6f94298bcaf848479d249116e",
+      "source": "Yahoo!ニュース（ABEMA TIMES）",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "飲酒運転による事故で子ども3人がけがをし、運転していた男が危険運転致傷の疑いで逮捕された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "「アルコールは抜けていると思った」会社員の男を酒酔い運転で現行犯逮捕（テレビ新広島）",
+      "url": "https://news.yahoo.co.jp/articles/9fbd8e268faa74220522885db3c1eec1b65c9342",
+      "source": "Yahoo!ニュース（テレビ新広島）",
+      "publishedAt": "2026-12-13T22:20:00.000Z",
+      "summary": "「アルコールは抜けていると思った」と話す会社員の男が、酒酔い運転の容疑で現行犯逮捕された。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "「グローバリズム終焉」宣言　労働者重視の政策訴え―米副大統領",
+      "url": "https://www.jiji.com/jc/article?k=2026121300280&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "summary": "米副大統領が「グローバリズムの終焉」を宣言し、労働者重視の政策への転換を訴えた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "首相動静（１２月１３日）",
+      "url": "https://www.jiji.com/jc/article?k=2026121300216&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "summary": "12月13日の高市首相の動静(面会者や公務日程)がまとめられた。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "【↓】日経平均 大引け｜ 5日ぶり反落、米株安を受け利益確定売りが優勢 (12月13日)",
+      "url": "https://finance.yahoo.co.jp/news/detail/1c87160f554ef40adbcadca8b3c3b63f2638b0ae",
+      "source": "Yahoo!ファイナンス（株探ニュース）",
+      "publishedAt": "2026-12-13T06:00:00.000Z",
+      "summary": "12月13日の東京株式市場で日経平均は5日ぶりに反落し、前日の米国株安を受けて利益確定売りが優勢となった。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "再結集「統一選後までに結論」　小川民改代表",
+      "url": "https://www.jiji.com/jc/article?k=2026121300333&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T06:00:00.000Z",
+      "summary": "民主改革の会の小川代表は、立憲民主党との再結集について統一地方選後までに結論を出す考えを示した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ニカラグア大統領、重篤か　健康不安説強まる―報道",
+      "url": "https://www.jiji.com/jc/article?k=2026121300285&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T05:00:00.000Z",
+      "summary": "ニカラグアの大統領が重篤な状態にあるとの報道が伝えられ、健康不安説が強まっている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "１３人死亡、１７００人超負傷　破壊工作情報なし―セルビア工場爆発",
+      "url": "https://www.jiji.com/jc/article?k=2026121300184&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T04:00:00.000Z",
+      "summary": "セルビアの工場で爆発が発生し13人が死亡、1700人超が負傷したが、破壊工作をうかがわせる情報はないとされている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "殺害の中国系移民を追悼　全米１００都市でデモ　「ジャッキーの日」　カナダや欧州でも",
+      "url": "https://www.jiji.com/jc/article?k=2026121300274&g=int&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "summary": "殺害された中国系移民を追悼する「ジャッキーの日」のデモが全米100都市のほか、カナダや欧州でも行われた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "１５日に米中首脳会談　Ｇ２０閉幕後、夕食会形式で―ロシア大統領はサミット遠隔参加",
+      "url": "https://www.jiji.com/jc/article?k=2026121300026&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-13T02:00:00.000Z",
+      "summary": "G20サミット閉幕後の15日に米中首脳会談が夕食会形式で開かれる見通しで、ロシア大統領はサミットに遠隔参加する。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "【今週のマクロ経済】FRB利上げとAI投資への不安で日米株安、日経は週間2,380円安｜来週は日銀・ECB・英中銀",
+      "url": "https://crypto-times.jp/news-weekly-macro-20261213/",
+      "source": "CRYPTO TIMES",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "summary": "FRBの利上げとAI投資への不安を背景に日米株式市場が下落し、日経平均は週間で2380円安となった。来週は日銀やECB、英中銀の金融政策会合が注目される。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "パンチの死、世界で悲しみ　「優しさ引き出してくれた」",
+      "url": "https://www.jiji.com/jc/article?k=2026121200576&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-12T14:00:00.000Z",
+      "summary": "著名な存在「パンチ」の死去を悼む声が世界各地で上がっており、その存在が人々の優しさを引き出していたことが伝えられた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "再結集、揺れる民改　立・公板挟み、分裂含み",
+      "url": "https://www.jiji.com/jc/article?k=2026121200413&g=pol&m=rss",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "summary": "立憲民主党との再結集を巡り、民主改革の会内で立憲と公明の間で板挟みとなり、分裂含みの情勢となっている。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "問われる私的訓練「黙認」姿勢　実態把握遅く・陸自隊員死亡事件―防衛省",
+      "url": "https://www.jiji.com/jc/article?k=2026121200419&g=soc",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "summary": "陸上自衛隊員が私的訓練中に死亡した事件を巡り、防衛省の実態把握の遅れや私的訓練を黙認してきた姿勢が問われている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "イラン・パレスチナは変化懐疑的　サウジと正常化進むか―イスラエル新政権",
+      "url": "https://www.jiji.com/jc/article?k=2026121200496&g=int",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "summary": "イスラエルの新政権発足を受け、サウジアラビアとの関係正常化が進むか注目される一方、イランやパレスチナ側は変化に懐疑的な見方を示している。"
+    },
     {
       "categoryId": "base-international",
       "title": "イスラエル新政権が始動　ネタニヤフ氏、対決姿勢",
@@ -240,6 +416,14 @@
       "source": "時事ドットコム",
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "インドネシアでアムラン氏が新たに副大統領に就任し、プラボウォ大統領の再選に向けた基盤強化との見方が出ている。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "減税控え、食品値上げ前倒し　消費者の反発懸念―メーカー各社",
+      "url": "https://www.jiji.com/jc/article?k=2026121101171&g=eco",
+      "source": "時事ドットコム",
+      "publishedAt": "2026-12-11T04:00:00.000Z",
+      "summary": "消費税減税の実施を控え、食品メーカー各社が値上げを前倒しする動きを見せており、消費者の反発を懸念する声が上がっている。"
     },
     {
       "categoryId": "base-politics",
@@ -667,22 +851,6 @@
     },
     {
       "categoryId": "base-international",
-      "title": "国際法「平和の必須条件で基盤」　ピレイ氏のノーベル賞受賞は最適",
-      "url": "https://kumanichi.com/articles/2066965",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "ノーベル賞を受賞したピレイ氏について、国際法が平和の必須条件であり基盤であるとの考えを示したことが伝えられた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ゼレンスキー氏、米支援に不満　トランプ政権が勝利「望まず」",
-      "url": "https://kumanichi.com/articles/2066966",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "ウクライナのゼレンスキー大統領が、米国の支援姿勢に不満を示し、トランプ政権側が「勝利を望んでいない」との認識を伝えた。"
-    },
-    {
-      "categoryId": "base-international",
       "title": "米民主党急進左派のオカシオコルテス氏、2028年上院選出馬へ　大統領選見送り",
       "url": "https://www.afpbb.com/articles/-/3666513",
       "source": "AFPBB News",
@@ -715,14 +883,6 @@
     },
     {
       "categoryId": "base-politics",
-      "title": "渡邉氏が3選不出馬　熊本・小国町長選　町議選に立候補へ",
-      "url": "https://kumanichi.com/articles/2066762",
-      "source": "熊本日日新聞",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "熊本県小国町の渡邉町長が町長選での3選を目指さない意向を示し、今後の町議選への立候補を検討している。"
-    },
-    {
-      "categoryId": "base-politics",
       "title": "内閣支持率低下し5割切る 自民内ざわつく 高市氏は閉会後の審議に出席",
       "url": "https://news.yahoo.co.jp/articles/7675cef7fc2253181491e87b5b19b94c2f84845a",
       "source": "Yahoo!ニュース（テレビ朝日系ANN）",
@@ -736,22 +896,6 @@
       "source": "Yahoo!ニュース（日テレNEWS NNN）",
       "publishedAt": "2026-12-09T22:09:30.000Z",
       "summary": "会期末が迫る中、消費税減税法案と衆院定数削減法案の審議が関文科相問題の影響で大幅に遅れており、高市首相は会期内成立にこだわっている。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "水俣病救済法案「コメント難しい」　環境相",
-      "url": "https://kumanichi.com/articles/2066325",
-      "source": "熊本日日新聞",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "水俣病の救済法案について、環境相が「コメントは難しい」との考えを示した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "老人福祉センター、年齢制限撤廃　28年度　熊本市、多世代型への転換",
-      "url": "https://kumanichi.com/articles/2066851",
-      "source": "熊本日日新聞",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "熊本市が2028年度から老人福祉センターの年齢制限を撤廃し、多世代が利用できる施設へ転換する方針を示した。"
     },
     {
       "categoryId": "base-law",
@@ -810,14 +954,6 @@
       "summary": "内部の不正を通報した調理師が、逆にハラスメントの加害者として扱われたとして、約691万円の損害賠償を求めて提訴した。"
     },
     {
-      "categoryId": "base-society",
-      "title": "オンラインの「半額」セールが実は通常価格、返金を受ける条件とは",
-      "url": "https://www.ben54.jp/news/4168",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-09T00:57:00.000Z",
-      "summary": "オンラインショップの「半額」セールが実際には通常価格だった事案について、返金を受けるための条件が解説された。"
-    },
-    {
       "categoryId": "base-law",
       "title": "捜査機関にスマホのデータ提出…最高裁はなぜ「待った」をかけたのか",
       "url": "https://nikkan-gendai.com/articles/view/life/396840",
@@ -835,14 +971,6 @@
     },
     {
       "categoryId": "base-accounting",
-      "title": "マンションの短期転売に課税強化?いまの税率は約40%、「5年」の数え方を間違えると損する人は",
-      "url": "https://www.all-senmonka.jp/moneyizm/news/316476/",
-      "source": "all about 専門家パネル（マネーイズム）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "新築マンションの短期転売を抑制するための課税強化が検討されており、短期譲渡の税率や「5年」の数え方について解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
       "title": "2027年度税制改正はどこへ向かうのか 扶養控除は守られ、優遇は削られる。くらしと企業への影響を論点ごとに読み解く",
       "url": "https://note.com/hirokimiyano/n/n0fbed7cdc0c3",
       "source": "note（宮野宏樹）",
@@ -856,70 +984,6 @@
       "source": "税務研究会（ZEIKEN PRESS）",
       "publishedAt": "2026-12-08T22:07:46.000Z",
       "summary": "2026年度税制改正大綱の全体像を把握することを目的に、主なポイントが整理された。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経388円高で6万円回復、東エレクとソフトバンクGが牽引｜日経平均の概況【12月8日】",
-      "url": "https://tbladvisory.com/20261208nk/",
-      "source": "世界一やさしい投資の学校",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "8日の日経平均は388円高と反発して6万円台を回復し、東京エレクトロンやソフトバンクグループの上昇がけん引した。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "日経平均「一時1,000円安」から6万円回復…エヌビディア報道で買い戻しが殺到した〈プライム値上がり1位銘柄〉の正体【12月8日の国内株式市場概況】",
-      "url": "https://news.yahoo.co.jp/articles/fa0577ce387336b4b51fbec32dc1ce3d4099bdc6",
-      "source": "Yahoo!ニュース（THE GOLD ONLINE）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "8日の東京株式市場で日経平均は一時1000円超下落した後、エヌビディア関連報道を受けた買い戻しで6万円台まで回復した。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "＜マーケット日報＞ 2026年12月8日(株探ニュース)",
-      "url": "https://finance.yahoo.co.jp/news/detail/47822345c881f7c68a3ae1a06d7f79a758a72466",
-      "source": "Yahoo!ファイナンス（株探ニュース）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "2026年12月8日の国内株式市場の値動きや注目銘柄の動向がまとめられた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "イスラエル、野党が新政権樹立で合意 12年間のネタニヤフ政権の終幕迫る",
-      "url": "https://www.cnn.co.jp/world/35171723.html",
-      "source": "CNN.co.jp",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "イスラエルの野党側が新政権樹立で合意し、12年間続いたネタニヤフ政権の終幕が迫っていると伝えられた。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "最高裁がスマホデータ令状を違法判断、新法でトクリュウ対策も成立",
-      "url": "https://news.ksb.co.jp/ann/article/17114884",
-      "source": "KSBニュース（瀬戸内海放送）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "最高裁が捜査機関によるスマートフォンデータの提供命令を違法と判断したほか、「トクリュウ」対策を含む新法も成立したことが伝えられた。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "2026年改正個人情報保護法で中小企業は何を対応すべき?",
-      "url": "https://sogyotecho.jp/2026-kojinjhouhou-hogo-kaisei/",
-      "source": "創業手帳",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "2026年に改正された個人情報保護法について、中小企業が対応すべき実務上のポイントが解説された。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "高市総理が「4分超の長すぎ質問」に“たった一言”→国会笑いの瞬間 消費減税めぐり",
-      "url": "https://news.yahoo.co.jp/articles/1eea14f633293385f9710ef8c13f60a26749a0fd",
-      "source": "Yahoo!ニュース（ABEMA TIMES）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "消費税減税を巡る国会審議で、高市首相が4分を超える長い質問に短い一言で応じ、笑いが起きた場面が伝えられた。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "高市首相の「講師役」出席も判明 問責決議の否決後も拡大する関文科相の政治資金パーティー問題",
-      "url": "https://news.yahoo.co.jp/articles/d810cf932fc72ae141b5ff8b77dabb19e900b02c",
-      "source": "Yahoo!ニュース（AERA DIGITAL）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "関文科相の政治資金パーティー問題が問責決議否決後も拡大しており、高市首相が講師役として出席していたことも新たに判明した。"
     },
     {
       "categoryId": "base-law",
@@ -944,70 +1008,6 @@
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-08T00:58:00.000Z",
       "summary": "弁護士や個人事業主らが保育料の必要経費該当性を争った訴訟が結審し、判決は来年2月に言い渡される見通し。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "2027年度税制改正大綱｜改正項目や企業・個人への影響を解説",
-      "url": "https://www.tsurutax.com/blog/18027/",
-      "source": "鶴田公認会計士税理士事務所",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "summary": "2027年度税制改正大綱の主な改正項目と、企業・個人それぞれへの影響がまとめられた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "中国、都知事発言に反論 突き落とし事件は「遺憾」",
-      "url": "https://ryukyushimpo.jp/kyodo/entry-5630247.html",
-      "source": "琉球新報（共同通信）",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "summary": "中国側が東京都知事の発言に反論し、駅での突き落とし事件を巡る発言は遺憾だとの考えを示した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "日中友好協会が抗議声明 都知事発言「差別的」",
-      "url": "https://news.yahoo.co.jp/articles/a3d8164a71bc8ab7732a1915339d3a4d28ad636d",
-      "source": "Yahoo!ニュース（共同通信）",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "summary": "日中友好協会が、東京都知事の発言を「差別的」だとして抗議する声明を発表した。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "改正公益通報者保護法が12月1日施行 従事者を指定しない企業に命令・罰則、通報体制の周知も義務に",
-      "url": "https://boxil.jp/mag/a12047/",
-      "source": "BOXIL",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "summary": "改正公益通報者保護法の施行により、従事者を指定しない企業への命令・罰則が新設され、フリーランスの保護対象化や通報体制の周知義務化も盛り込まれた。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "首相、写真の無断使用でX投稿を謝罪",
-      "url": "https://www.ben54.jp/news/4157",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-07T01:58:00.000Z",
-      "summary": "高市首相が、X(旧Twitter)への投稿で写真を無断使用していたとして謝罪した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "滝川さん事故で小泉防衛相、Xで「おわび」",
-      "url": "https://kumanichi.com/articles/2065790",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-06T13:30:00.000Z",
-      "summary": "滝川クリステルさんが起こした事故を受け、小泉防衛相がX（旧ツイッター）でおわびの言葉を投稿した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "SCOグループ元代表を逮捕 傷害容疑、サッカー協会契約終了",
-      "url": "https://kumanichi.com/articles/2065643",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-05T22:30:00.000Z",
-      "summary": "傷害容疑でSCOグループの元代表が逮捕され、サッカー協会との契約が終了したことが分かった。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ロシアの「影の船団」対策強化へ 英仏主導、約20カ国",
-      "url": "https://kumanichi.com/articles/2065386",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-04T22:00:00.000Z",
-      "summary": "英仏主導のもと、約20カ国がロシアの石油輸送を担う「影の船団」への対策強化で足並みをそろえた。"
     },
     {
       "categoryId": "base-law",
