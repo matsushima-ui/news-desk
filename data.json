@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T05:17:58.407Z",
+  "syncedAt": "2026-12-16T05:17:08.029Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -34,12 +34,188 @@
   ],
   "articles": [
     {
+      "categoryId": "base-economy",
+      "title": "イタリア産生ハム、輸入条件で合意し16日発効へ",
+      "url": "https://news.ksb.co.jp/ann/article/17132924",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T22:40:00.000Z",
+      "summary": "輸入停止が続いていたイタリア産生ハムについて輸入条件で合意し、16日付で発効する見通しとなった。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "経済界トップ層、3月に訪中へ",
+      "url": "https://news.ksb.co.jp/ann/article/17133237",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T22:40:00.000Z",
+      "summary": "日中関係の悪化で昨年度は見送られていた経済界トップ層の訪中が、来年3月に実施される見通しとなった。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "高市首相、Ｇ２０会場で習近平主席と言葉交わす",
+      "url": "https://news.ksb.co.jp/ann/article/17135767",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T22:40:00.000Z",
+      "summary": "G20サミット会場で高市首相が中国の習近平国家主席と短時間言葉を交わした。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "埼玉・川口市で車2台衝突、歩行者ら巻き込み2人死傷",
+      "url": "https://news.ksb.co.jp/ann/article/17135994",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T22:40:00.000Z",
+      "summary": "埼玉・川口市で車2台が衝突し、歩行者らを巻き込んで2人が死傷した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "衆院定数削減法案、参院で審議入り",
+      "url": "https://news.ksb.co.jp/ann/article/17135381",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T11:50:00.000Z",
+      "summary": "衆院の定数削減法案が参議院で審議入りし、与野党が審議入りに合意した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "蓮池透さん死去、71歳　拉致被害者家族会の元事務局長",
+      "url": "https://news.ksb.co.jp/ann/article/17135372",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T11:43:00.000Z",
+      "summary": "拉致被害者家族会の元事務局長を務めた蓮池透さんが71歳で死去した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "東京都議会の超党派議連、税収偏在是正で総務省に緊急要望",
+      "url": "https://news.ksb.co.jp/ann/article/17135303",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T11:05:00.000Z",
+      "summary": "東京都議会の超党派議員連盟が、税収の偏在是正をめぐり総務省に緊急要望を行った。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "メルカリ社員への投稿は無罪、投資家の発言は「論評の域」",
+      "url": "https://www.ben54.jp/news/4197",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-15T10:10:00.000Z",
+      "summary": "メルカリ社員への投稿を巡る裁判で、投資家の発言は論評の域にあるとして無罪と判断された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "埼玉・熊谷市の国道で車と電動車いすが衝突、84歳男性死亡",
+      "url": "https://news.ksb.co.jp/ann/article/17135171",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T10:09:00.000Z",
+      "summary": "埼玉県熊谷市の国道で車と電動車いすが衝突し、84歳の男性が死亡した。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "JR東日本、年末年始の乗務員への差し入れを禁止",
+      "url": "https://www.ben54.jp/news/4196",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-15T09:55:00.000Z",
+      "summary": "JR東日本が年末年始に勤務する乗務員への差し入れを禁止する対応を取ったことが伝えられた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "偽サプリ販売容疑で逮捕の女性、不起訴処分に",
+      "url": "https://news.ksb.co.jp/ann/article/17135136",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T09:53:00.000Z",
+      "summary": "偽サプリメントを販売したとして逮捕された女性について、東京地検が不起訴処分とした。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "ふるさと納税仲介サイト手数料、3%までに規制へ",
+      "url": "https://news.ksb.co.jp/ann/article/17134179",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T05:54:00.000Z",
+      "summary": "政府・与党はふるさと納税の仲介サイト手数料について、3%までに規制する方針を固めた。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "看護職員の長時間夜勤と採用減少、労組が増員を要求",
+      "url": "https://www.ben54.jp/news/4194",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-15T02:51:00.000Z",
+      "summary": "看護職員の長時間夜勤や採用減少を背景に、労働組合が人員の増員を求めている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "消費税減税関連法、異例の逆転可決",
+      "url": "https://news.ksb.co.jp/ann/article/17133058",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T01:55:00.000Z",
+      "summary": "参院委員会で一度否決されていた消費税減税関連法が異例の逆転可決となり、高市首相がSNSに長文を投稿した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "防衛費、5年間66兆3000億円で自維協議が了承　非核三原則は隔たり",
+      "url": "https://news.ksb.co.jp/ann/article/17133002",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-15T01:41:00.000Z",
+      "summary": "自民・維新の協議で防衛費を5年間で66兆3000億円とすることが了承された一方、非核三原則を巡っては両党に隔たりが残る。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "外国出身者への職務質問めぐる「人種差別」訴訟が結審",
+      "url": "https://www.ben54.jp/news/4193",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-15T00:58:00.000Z",
+      "summary": "外国出身者への職務質問が人種差別にあたるかが争われた訴訟が結審した。"
+    },
+    {
       "categoryId": "base-society",
       "title": "ハッカー集団の協力者をルーマニアで拘束、日本警察の特定が貢献、被害約620億円",
       "url": "https://news.ksb.co.jp/ann/article/17132262",
       "source": "KSBニュース（瀬戸内海放送）",
       "publishedAt": "2026-12-14T22:35:00.000Z",
       "summary": "国際的なハッカー集団に関与した疑いのある人物がルーマニアで拘束され、日本警察による人物特定が貢献した。被害額は約620億円に上るとされる。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "Ｇ２０首脳会議が開幕、トランプ大統領が議長",
+      "url": "https://news.ksb.co.jp/ann/article/17132558",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T21:07:00.000Z",
+      "summary": "G20首脳会議が開幕し、トランプ米大統領が議長を務めている。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "外国為替市場で円安進行、1ドル162円に迫る",
+      "url": "https://news.ksb.co.jp/ann/article/17132572",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T20:54:00.000Z",
+      "summary": "外国為替市場で円安が進み、1ドル162円に迫る水準となった。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "「日本版ＤＯＧＥ」の税外収入、１兆円超に",
+      "url": "https://news.ksb.co.jp/ann/article/17131981",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T20:53:00.000Z",
+      "summary": "政府の歳出改革「日本版DOGE」による税外収入が1兆円を超えたことが分かった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "プーチン氏、Ｇ２０でウクライナへの行動を「民族自決」と主張",
+      "url": "https://news.ksb.co.jp/ann/article/17132338",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T20:07:00.000Z",
+      "summary": "プーチン露大統領はG20の場で、ウクライナへの行動は侵攻ではなく民族自決の権利だと主張した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米政府機関約80、Microsoftの脆弱性突いたＡＩハッキングの標的に",
+      "url": "https://news.ksb.co.jp/ann/article/17132326",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T19:07:00.000Z",
+      "summary": "米NASAなど約80の政府機関が、Microsoft製ソフトの脆弱性を突いたAIによるハッキングの標的となった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ＥＵ、ロシアへの追加制裁方針　ロシアは反発",
+      "url": "https://news.ksb.co.jp/ann/article/17132332",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T19:07:00.000Z",
+      "summary": "EUがロシア選手の入国禁止などを含む追加制裁の方針を示し、ロシア側は反発している。"
     },
     {
       "categoryId": "base-politics",
@@ -122,6 +298,14 @@
       "summary": "山梨県甲府市の養豚場で豚熱の感染が確認され、飼育する豚を全頭殺処分する方針となった。"
     },
     {
+      "categoryId": "base-economy",
+      "title": "ヨドバシカメラで1000万件超の情報漏えい",
+      "url": "https://news.ksb.co.jp/ann/article/17132019",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T10:28:00.000Z",
+      "summary": "ヨドバシカメラで1000万件を超える顧客情報の漏えいが発生したことが明らかになった。"
+    },
+    {
       "categoryId": "base-society",
       "title": "土庄町の学校給食に金属片混入、けが人なし（香川）",
       "url": "https://news.ksb.co.jp/article/17131867",
@@ -136,6 +320,14 @@
       "source": "KSBニュース（瀬戸内海放送）",
       "publishedAt": "2026-12-14T09:46:00.000Z",
       "summary": "中国で発生した地震による死者が61人に拡大し、氷点下の寒さの中で被害が広がっている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米中首脳会談を前に、習主席を出迎えず",
+      "url": "https://news.ksb.co.jp/ann/article/17131681",
+      "source": "KSBニュース（瀬戸内海放送）",
+      "publishedAt": "2026-12-14T08:55:00.000Z",
+      "summary": "米中首脳会談を控え、トランプ氏が習近平主席を出迎える姿は見られなかった。"
     },
     {
       "categoryId": "base-politics",
@@ -264,6 +456,14 @@
       "source": "Yahoo!ニュース（テレビ新広島）",
       "publishedAt": "2026-12-13T22:20:00.000Z",
       "summary": "「アルコールは抜けていると思った」と話す会社員の男が、酒酔い運転の容疑で現行犯逮捕された。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "法務の時事ワード 第2回 立証責任の転換（公益通報者保護法）",
+      "url": "https://www.businesslawyers.jp/articles/1602",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-13T22:00:00.000Z",
+      "summary": "改正公益通報者保護法における立証責任の転換について、法務の時事ワードとして解説されている。"
     },
     {
       "categoryId": "base-international",
@@ -490,14 +690,6 @@
       "summary": "12日午前3時(日本時間)時点の外国為替市場における円相場の動向が伝えられた。"
     },
     {
-      "categoryId": "base-international",
-      "title": "ウクライナ新年停戦で合意　トランプ氏、ロシア大統領と電話会談",
-      "url": "https://www.jiji.com/jc/article?k=2026121200179&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-11T15:00:00.000Z",
-      "summary": "トランプ米大統領はロシア大統領と電話会談し、ウクライナの新年停戦について合意したと伝えられた。"
-    },
-    {
       "categoryId": "base-society",
       "title": "東通原発に異常なし",
       "url": "https://kumanichi.com/articles/2067886",
@@ -512,62 +704,6 @@
       "source": "KSBニュース（瀬戸内海放送）",
       "publishedAt": "2026-12-11T13:44:00.000Z",
       "summary": "楽天証券は約271万件分の情報漏えいを受け、該当する顧客に一人2000円相当を補償すると発表した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "訓練中の小型機墜落、３人不明　大分発着、愛媛沖で一部発見",
-      "url": "https://kumanichi.com/articles/2067617",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T13:41:00.000Z",
-      "summary": "訓練中の小型機が愛媛沖で墜落し、搭乗していた3人が行方不明となっているが、機体の一部が発見された。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "北海道、青森で震度４　Ｍ５・０、津波なし",
-      "url": "https://kumanichi.com/articles/2067884",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T13:34:00.000Z",
-      "summary": "北海道と青森でマグニチュード5.0の地震があり、震度4を観測したが、津波の心配はない。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "生徒暴力で教員休養相次ぐ　京都市立中、救急搬送も",
-      "url": "https://kumanichi.com/articles/2067879",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T13:09:00.000Z",
-      "summary": "京都市立中学校で生徒からの暴力を受けた教員が相次いで休養しており、救急搬送された例もある。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "【独自】「内密出産」指針、初改定検討　出自情報保全に公証役場活用案",
-      "url": "https://kumanichi.com/articles/2067866",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T12:05:00.000Z",
-      "summary": "「内密出産」に関する指針の初改定が検討されており、出自情報の保全に公証役場を活用する案が浮上している。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "自民、減税法案の緊急上程断念",
-      "url": "https://kumanichi.com/articles/2067815",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "summary": "自民党は、食料品の消費税減税関連法案を参議院本会議に緊急上程する方針を断念した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "元プロ野球選手を不起訴　山梨、２千万円詐取疑い",
-      "url": "https://kumanichi.com/articles/2067839",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T10:39:00.000Z",
-      "summary": "山梨県で2千万円をだまし取った疑いで告発されていた元プロ野球選手について、不起訴処分となった。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "視察中ゴルフ２県議を処分　自民が離団勧告",
-      "url": "https://kumanichi.com/articles/2067829",
-      "source": "熊本日日新聞（共同通信）",
-      "publishedAt": "2026-12-11T10:27:00.000Z",
-      "summary": "視察中にゴルフを行っていたとされる県議2人について、自民党が処分し離団を勧告した。"
     },
     {
       "categoryId": "base-economy",
@@ -626,28 +762,12 @@
       "summary": "日本が輸入停止していたイタリア産生ハムについて、来年にも輸入再開が見込まれていることが分かった。"
     },
     {
-      "categoryId": "base-international",
-      "title": "副大統領にアムラン氏　プラボウォ氏、再選へ基盤強化か―インドネシア",
-      "url": "https://www.jiji.com/jc/article?k=2026121101401&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "summary": "インドネシアでアムラン氏が新たに副大統領に就任し、プラボウォ大統領の再選に向けた基盤強化との見方が出ている。"
-    },
-    {
       "categoryId": "base-economy",
       "title": "減税控え、食品値上げ前倒し　消費者の反発懸念―メーカー各社",
       "url": "https://www.jiji.com/jc/article?k=2026121101171&g=eco",
       "source": "時事ドットコム",
       "publishedAt": "2026-12-11T04:00:00.000Z",
       "summary": "消費税減税の実施を控え、食品メーカー各社が値上げを前倒しする動きを見せており、消費者の反発を懸念する声が上がっている。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "国会、２３日まで延長＝消費減税、参院委で否決",
-      "url": "https://news.infoseek.co.jp/article/jiji_2026121100174/",
-      "source": "時事通信（Infoseekニュース）",
-      "publishedAt": "2026-12-11T04:00:00.000Z",
-      "summary": "国会の会期が12月23日まで延長される一方、消費税減税関連法案は参議院委員会で否決された。"
     },
     {
       "categoryId": "base-politics",
@@ -691,14 +811,6 @@
     },
     {
       "categoryId": "base-international",
-      "title": "イスラエルで４年ぶり政権交代　ネタニヤフ氏退陣、アイゼンコット新首相承認",
-      "url": "https://www.jiji.com/jc/article?k=2026121101163&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "イスラエル議会はアイゼンコット新首相を承認し、ネタニヤフ氏が退陣して4年ぶりの政権交代となった。"
-    },
-    {
-      "categoryId": "base-international",
       "title": "イスラエル　新政権が発足　ネタニヤフ氏は退陣　中東情勢対応が焦点に",
       "url": "https://txbiz.tv-tokyo.co.jp/hiru/news/post_354199",
       "source": "テレ東BIZ",
@@ -720,14 +832,6 @@
       "source": "Yahoo!ニュース（CBCテレビ）",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "名古屋入管施設で死亡したウィシュマさんの遺族が起こした訴訟で、名古屋地裁は医療対応の違法性と死亡との因果関係を認め、国に約2600万円の支払いを命じた。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "ＮＹ株、一時１０００ドル超安",
-      "url": "https://www.jiji.com/jc/article?k=2026121100044&g=eco",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T21:00:00.000Z",
-      "summary": "ニューヨーク株式市場で、ダウ平均が一時1000ドルを超える下落となる場面があった。"
     },
     {
       "categoryId": "base-law",
@@ -811,30 +915,6 @@
     },
     {
       "categoryId": "base-law",
-      "title": "無印良品、六花亭…クレカ情報流出相次ぐ 通知が来たら即“利用停止・再発行”申請すべき？",
-      "url": "https://www.ben54.jp/news/4144",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "summary": "無印良品や六花亭など複数の企業でクレジットカード情報の流出が相次いでおり、カード会社各社が利用者に推奨する対応が紹介されている。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "朝テスト不合格で「きょうの裏切り者」クラス全員に“連帯責任”の20分早朝登校…高2男子が自死 8年経っても癒えぬ遺族の傷",
-      "url": "https://www.ben54.jp/news/4148",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "summary": "高校のテスト不合格者への連帯責任とする早朝登校指導を巡り、自死した高2男子生徒の遺族が8年を経てもなお苦しみを抱えている実態が伝えられた。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "「ミスが多い」「指導従わず」理由に障害者雇い止め　“配慮”求め指導強化を要請 労組に相談相次ぐ",
-      "url": "https://www.ben54.jp/news/4153",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "summary": "障害のある労働者が「ミスが多い」等を理由に雇い止めされたとする相談が労働組合に相次いでおり、合理的配慮のあり方が問われている。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "AV出演歴がバレて大手企業を解雇…夜職女性のセカンドキャリア阻む「意外な壁」",
       "url": "https://www.ben54.jp/news/4159",
       "source": "弁護士JPニュース",
@@ -851,30 +931,6 @@
     },
     {
       "categoryId": "base-economy",
-      "title": "ＪＡＭ、ベア要求１万７０００円以上　中小労組、春闘方針案を発表",
-      "url": "https://www.jiji.com/jc/article?k=2026121000222&g=eco",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "中小企業の労働組合でつくるJAMが、来春闘でベースアップ1万7000円以上を要求する方針案を発表した。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "１１月の企業物価、７．７％上昇　日銀",
-      "url": "https://www.jiji.com/jc/article?k=2026121000442&g=eco",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "日銀が発表した11月の企業物価指数は前年同月比7.7%上昇し、原材料高などの影響が続いている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "米大統領の株購入禁止　法案が下院で可決",
-      "url": "https://www.jiji.com/jc/article?k=2026121000542&g=int",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "米下院で、大統領による株式購入を禁止する法案が可決された。"
-    },
-    {
-      "categoryId": "base-economy",
       "title": "日銀、１．５％に利上げへ　物価上振れ警戒―１２月会合",
       "url": "https://www.jiji.com/jc/article?k=2026121001031&g=eco",
       "source": "時事ドットコム",
@@ -883,91 +939,11 @@
     },
     {
       "categoryId": "base-economy",
-      "title": "スズキ、「空飛ぶクルマ」量産へ　小型自動運転車も",
-      "url": "https://www.jiji.com/jc/article?k=2026121001300&g=eco",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "スズキが「空飛ぶクルマ」の量産に乗り出す方針を示し、小型の自動運転車開発も進めている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ガザで建物崩壊、３人死亡　復興進まず天井崩落",
-      "url": "https://www.jiji.com/jc/article?k=2026121001329&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "ガザ地区で復興が進まない中、老朽化した建物の天井が崩落し、3人が死亡した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "中国との貿易休戦「延長」　米大統領",
-      "url": "https://www.jiji.com/jc/article?k=2026121001482&g=int&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "米大統領が、中国との貿易摩擦を巡る「休戦」状態を延長する考えを示した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "安保関連費、ＧＤＰ比３％に　３１年度、実質倍増を高市首相が表明へ―ＡＩ・テロ対策含めかさ増し",
-      "url": "https://jiji.com/jc/article?g=pol&k=2026121001174&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "高市首相が2031年度に安全保障関連費をGDP比3%に拡大し実質倍増させる方針を表明する見通しで、AI・テロ対策費も算入される。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "小沢系新党、年内結成で調整　代表に羽田次郎氏検討",
-      "url": "https://www.jiji.com/jc/article?k=2026121001296&g=pol&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-10T04:00:00.000Z",
-      "summary": "小沢一郎氏系の新党が年内の結成に向けて調整しており、代表には羽田次郎氏を起用する案が検討されている。"
-    },
-    {
-      "categoryId": "base-economy",
       "title": "「黒子でも構わない」スズキが挑む次世代公共交通、「空飛ぶクルマ」と「軽サイズの自動運転車」を新たな事業の柱に",
       "url": "https://response.jp/article/2026/12/10/420045.html",
       "source": "レスポンス(Response.jp)",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "summary": "スズキは日米のスタートアップ企業と協業し、「空飛ぶクルマ」と軽サイズの自動運転車を次世代公共交通の新たな事業の柱に据える方針を示した。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【令和8年度改正】関連者間取引の書類保存特例とは？ チェックリストで確認！",
-      "url": "https://www.ht-tax.or.jp/topics/kanrensya-torihiki-shoruihozon/",
-      "source": "辻・本郷税理士法人",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "令和8年度税制改正による、関連者間取引に関する書類保存の特例について、チェックリスト形式で実務対応のポイントが解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "インボイス発行事業者となる小規模事業者の経過措置(2割特例)の見直し",
-      "url": "https://www.obc.co.jp/360/list/post519",
-      "source": "OBC 360°",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "インボイス発行事業者となる小規模事業者向け経過措置(2割特例)の見直し内容が解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "インボイス制度の「3割特例」とは?経過措置の内容や要件、ポイントなどを詳しく解説",
-      "url": "https://sogyotecho.jp/invoice-3waritokurei/",
-      "source": "創業手帳",
-      "publishedAt": "2026-12-09T22:09:30.000Z",
-      "summary": "インボイス制度における「3割特例」の経過措置について、内容や適用要件、実務上のポイントが解説された。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "適応障害で時短勤務求めた50代男性、休職後に解雇され約300万円の支払い命令",
-      "url": "https://www.ben54.jp/news/4173",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-09T08:27:00.000Z",
-      "summary": "時短勤務を求めていた50代の男性が休職後に解雇されたとして争った裁判で、会社に約300万円の支払いを命じる判決が出た。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "個人情報保護法ガイドライン改正案の実務対応",
-      "url": "https://www.businesslawyers.jp/articles/1600",
-      "source": "BUSINESS LAWYERS",
-      "publishedAt": "2026-12-09T06:30:00.000Z",
-      "summary": "個人情報保護法のガイドライン改正案について、企業が実務上どのように対応すべきかが解説された。"
     },
     {
       "categoryId": "base-accounting",
@@ -987,22 +963,6 @@
     },
     {
       "categoryId": "base-accounting",
-      "title": "2027年度税制改正はどこへ向かうのか 扶養控除は守られ、優遇は削られる。くらしと企業への影響を論点ごとに読み解く",
-      "url": "https://note.com/hirokimiyano/n/n0fbed7cdc0c3",
-      "source": "note（宮野宏樹）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "2027年度税制改正を巡り、扶養控除は維持される一方で各種優遇税制の縮小が進む方向性が論点ごとに解説された。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【審理部】2026年度税制改正大綱 ~まずは概要把握を目的に~",
-      "url": "https://www.zeiken.co.jp/zeikenpress/?p=14677",
-      "source": "税務研究会（ZEIKEN PRESS）",
-      "publishedAt": "2026-12-08T22:07:46.000Z",
-      "summary": "2026年度税制改正大綱の全体像を把握することを目的に、主なポイントが整理された。"
-    },
-    {
-      "categoryId": "base-accounting",
       "title": "【令和8年度税制改正大綱】青色申告75万円控除へ!個人事業主・中小企業への影響をわかりやすく解説",
       "url": "https://sogyotecho.jp/tax-reform-2026-outline/",
       "source": "創業手帳",
@@ -1018,12 +978,52 @@
       "summary": "弁護士や個人事業主らが保育料の必要経費該当性を争った訴訟が結審し、判決は来年2月に言い渡される見通し。"
     },
     {
+      "categoryId": "base-accounting",
+      "title": "【2026年】年収の壁の計算方法、税制改正による変更点",
+      "url": "https://www.obc.co.jp/360/list/post459",
+      "source": "OBC 360°",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "summary": "税制改正による年収の壁の変更点と、実務上のポイントについて計算方法が解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "申告漏れに気を付けたい相続財産ベスト5",
+      "url": "https://www.ht-tax.or.jp/topics/sozokuzaisan-shinkokumore/",
+      "source": "辻・本郷税理士法人",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "summary": "税務調査で指摘されやすい、申告漏れが多い相続財産のベスト5が解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "所得税の基礎控除引き上げ、12月1日施行",
+      "url": "https://sogyotecho.jp/news/20261202kisokojo/",
+      "source": "創業手帳",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "summary": "所得税の基礎控除の引き上げが12月1日に施行され、年末調整済みの人は確定申告にも注意が必要となる。"
+    },
+    {
       "categoryId": "base-law",
       "title": "\"カニカニ詐欺\"受け取り拒否したら「損害賠償請求する」と怒鳴り電話が…12月に向け被害増加のおそれ　対処法は？",
       "url": "https://www.ben54.jp/news/4056",
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "summary": "注文していないカニを送り付けて代金を請求する「カニカニ詐欺」について、受け取りを拒否すると怒鳴り電話がかかってくる事例が増えており、12月に向けて被害増加のおそれがあるとして対処法が解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "消費税率引き下げに伴う実務上の留意点を国税庁が公開",
+      "url": "https://sogyotecho.jp/news/20261201tax/",
+      "source": "創業手帳",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "summary": "国税庁が消費税率引き下げに伴う実務上の留意点を公開し、免税事業者の手続きなどが解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "小規模企業共済・経営セーフティ共済、掛金納付方法が変更",
+      "url": "https://sogyotecho.jp/news/20261127kyosai/",
+      "source": "創業手帳",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "summary": "小規模企業共済と経営セーフティ共済について、現金納付が年末で終了し2027年1月から原則口座振替に変更される。"
     },
     {
       "categoryId": "base-accounting",
