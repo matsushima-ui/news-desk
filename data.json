@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T05:03:37.887Z",
+  "syncedAt": "2026-12-28T05:07:56.634Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -34,6 +34,134 @@
   ],
   "articles": [
     {
+      "categoryId": "base-economy",
+      "title": "【↑】日経平均 大引け| 大幅続伸、先物の買い戻しや権利取りが優勢 (12月26日)",
+      "url": "https://minkabu.jp/news/4106827",
+      "source": "みんかぶ",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "26日の日経平均株価は、先物の買い戻しや配当・権利取りの動きを背景に大幅続伸した。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "「年明け退職」代行業者への依頼に落とし穴　企業の30.4％が連絡拒絶、有休・退職金トラブルに「対応できない」現実",
+      "url": "https://www.ben54.jp/news/4216",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "年明けの退職代行利用を巡り、企業の3割超が代行業者からの連絡を拒否しており、有休消化や退職金を巡るトラブルが生じている実態が明らかになった。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "16歳でラグビー中に首を損傷、41歳の今も24時間介助の男性…補償金「最大4500万円」も足りず、救済求めれば“学校・仲間からの孤立”生む現実",
+      "url": "https://www.ben54.jp/news/4226",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "高校ラグビー中の事故で頸髄を損傷し現在も24時間介助が必要な男性が、補償の限界と救済を求めることで生じる孤立という現実に直面している。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "マンション天井から漏水被害、「誰を訴えればいい？」長年の議論に決着…最高裁が「管理組合に責任」と初判断、修繕積立金から支払うしくみへ",
+      "url": "https://www.ben54.jp/news/4251",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "マンションの天井漏水被害を巡る責任の所在について、最高裁が初めて管理組合の責任を認める判断を示し、修繕積立金から賠償する仕組みが明確になった。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "「競馬で1.4億円儲けたのに、税金で4億円超マイナス」で訴訟に…“外れ馬券代の控除”裁判所が認めた条件とは",
+      "url": "https://www.ben54.jp/news/4260",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "競馬で1.4億円の利益を得たにもかかわらず税負担で4億円超の持ち出しとなった事案を巡る訴訟で、外れ馬券代の控除が認められる条件が示された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "【倒産】負債約2億円…創業52年の新潟市東区の運送会社が破産　物価高でコスト増大、資金繰りが限界に",
+      "url": "http://www.excite.co.jp/news/article/NST_033566/",
+      "source": "新潟ニュースNST（エキサイトニュース）",
+      "publishedAt": "2026-12-27T20:00:00.000Z",
+      "summary": "創業52年の新潟市の運送会社が、物価高によるコスト増大で資金繰りが行き詰まり、負債約2億円を抱えて破産した。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "新聞販売店など6棟火災、4人死亡・1人安否不明　北海道・岩内町",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1510006375735361603/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-27T19:46:00.000Z",
+      "summary": "北海道岩内町で新聞販売店など6棟が焼ける火災が発生し、4人が死亡、1人の安否が分かっていない。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "95歳妻への殺人未遂容疑 77歳夫を逮捕　妻の口押さえ…その後死亡 「殺してしまった」自ら通報 横浜市金沢区",
+      "url": "http://www.excite.co.jp/news/article/FNN_1509976195956703793/",
+      "source": "FNNプライムオンライン（エキサイトニュース）",
+      "publishedAt": "2026-12-27T17:46:00.000Z",
+      "summary": "横浜市金沢区で95歳の妻の口を押さえて死亡させたとして、77歳の夫が殺人未遂容疑で逮捕され、夫自身が通報していた。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "本人が帰省して気づく…次男を名乗る男から「子供ができたので慰謝料を」などとウソ 70代女性が750万円の詐欺被害",
+      "url": "http://www.excite.co.jp/news/article/tokaitv_1509937177353863687/",
+      "source": "東海テレビ（エキサイトニュース）",
+      "publishedAt": "2026-12-27T15:11:00.000Z",
+      "summary": "次男を名乗る男から嘘の相談を持ちかけられた70代女性が750万円をだまし取られる特殊詐欺被害に遭った。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "大雪でスリップ事故59件 少なくとも3人けが、夜遅くにかけ交通障害に注意・警戒を　石川",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1509933416513208957/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-27T14:56:00.000Z",
+      "summary": "石川県内で大雪による車のスリップ事故が59件発生し、少なくとも3人がけがをした。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "NHK学園高校で漏えいか　生徒氏名4244人分",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1509900188270707104/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-27T12:44:00.000Z",
+      "summary": "通信制のNHK学園高校で生徒氏名など4244人分の個人情報が漏えいした可能性があることが分かった。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "住宅価格と購買力のギャップ、関連業種に迫る試練＝2026年を振り返って（3）",
+      "url": "http://www.excite.co.jp/news/article/Tsr_1203669/",
+      "source": "東京商工リサーチ（エキサイトニュース）",
+      "publishedAt": "2026-12-26T22:00:00.000Z",
+      "summary": "住宅価格の上昇と購買力のギャップが拡大し、不動産関連業種に経営上の試練が迫っていると2026年を振り返って分析している。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "大型粉飾、「じゃあどうすれば良かったんですか」＝2026年を振り返って（2）",
+      "url": "http://www.excite.co.jp/news/article/Tsr_1203678/",
+      "source": "東京商工リサーチ（エキサイトニュース）",
+      "publishedAt": "2026-12-26T21:59:00.000Z",
+      "summary": "2026年に表面化した大型の粉飾決算事案を振り返り、企業の内部統制のあり方に問いを投げかけている。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "人口減少なのに20代は4年で22万人も増えていた…海外進出を急ぐ日本企業が見落とす｢外国人400万人市場｣",
+      "url": "http://www.excite.co.jp/news/article/President_125150/",
+      "source": "プレジデントオンライン（エキサイトニュース）",
+      "publishedAt": "2026-12-26T21:15:00.000Z",
+      "summary": "人口減少が進む一方で在留外国人の20代人口が4年で22万人増加しており、国内の「外国人400万人市場」を見落とす日本企業の課題が指摘されている。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "駐留費負担「同盟へ投資」　米国務省、総額に触れず",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1509663442209358247/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-26T21:03:00.000Z",
+      "summary": "米国務省は同盟国による駐留費負担について「同盟への投資」との見解を示したが、総額には言及しなかった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "サウジアラビア　フーシ派が発射したミサイルの破片が落下　女性2人死亡",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1509655330031747548/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-26T20:31:00.000Z",
+      "summary": "イエメンのフーシ派が発射したミサイルの破片がサウジアラビア国内に落下し、女性2人が死亡した。"
+    },
+    {
       "categoryId": "base-international",
       "title": "クリスマス停戦終了　ロシアがウクライナ各地で攻撃再開",
       "url": "http://www.excite.co.jp/news/article/ntv_1509579350360589304/",
@@ -48,6 +176,14 @@
       "source": "共同通信（エキサイトニュース）",
       "publishedAt": "2026-12-26T12:54:00.000Z",
       "summary": "教育大手ベネッセホールディングスが不正アクセスを受け、提供する全てのデジタルサービスを停止した。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "短期養殖マグロ、飲食店に広がり",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3940625/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-26T11:35:00.000Z",
+      "summary": "短期間で育てる養殖マグロが、コストや供給の安定性から飲食店の間で採用が広がっている。"
     },
     {
       "categoryId": "base-international",
@@ -82,6 +218,14 @@
       "summary": "政府は安全保障関連3文書の改定に向け、防衛費を66兆円規模に増やす方向で検討を進めている。"
     },
     {
+      "categoryId": "base-politics",
+      "title": "特別防衛監察 元自衛官が語る“調査の実態”「訴えた3名は飛んだ」黒塗り記録・記憶にない聴取日時…申し出て「不利益取り扱い受けた」の声も",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1509498011136458976/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-26T10:06:00.000Z",
+      "summary": "陸上自衛隊員死亡事件を巡る特別防衛監察について、元自衛官が黒塗り記録や不利益な取り扱いなど調査の実態を証言した。"
+    },
+    {
       "categoryId": "base-international",
       "title": "中国、台湾東方での活動終了　日比に対抗",
       "url": "http://www.excite.co.jp/news/article/Kyodo_1509488789162426463/",
@@ -90,12 +234,60 @@
       "summary": "中国が台湾東方での軍事活動を終了させ、日本・フィリピンの海上での取り締まりに対抗する動きを見せている。"
     },
     {
+      "categoryId": "base-international",
+      "title": "台湾鉄道の特急「自強号」が脱線　乗客1人搬送",
+      "url": "http://www.excite.co.jp/news/article/Jpcna_CNA_20261226_202612260004/",
+      "source": "フォーカス台湾（エキサイトニュース）",
+      "publishedAt": "2026-12-26T09:26:00.000Z",
+      "summary": "台湾鉄道の特急「自強号」が脱線する事故が発生し、乗客1人が搬送された。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "「血で結ばれた同盟」を永久化…ロシアに北朝鮮軍の参戦記念碑、両国の軍事結合進む",
+      "url": "http://www.excite.co.jp/news/article/DailyNK_Japan_324233/",
+      "source": "デイリーNK Japan（エキサイトニュース）",
+      "publishedAt": "2026-12-26T06:09:00.000Z",
+      "summary": "ロシア国内に北朝鮮軍の参戦を記念する記念碑が建立され、両国の軍事的結びつきが一段と進んでいることを示している。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "進次郎防衛相が「神奈川県知事選対策」に奔走中 「受け止める」連発の特別監察よりライバル封じが大事？",
+      "url": "http://www.excite.co.jp/news/article/Gendai_1275411/",
+      "source": "日刊ゲンダイDIGITAL（エキサイトニュース）",
+      "publishedAt": "2026-12-26T06:05:00.000Z",
+      "summary": "小泉進次郎防衛相が自衛隊の私的訓練死亡事件を巡る特別防衛監察への対応よりも、神奈川県知事選対策に注力しているとされる。"
+    },
+    {
       "categoryId": "base-economy",
       "title": "再開発補助金、当初計画より3000億円増",
       "url": "http://www.excite.co.jp/news/article/Kyodo_1509436193285800273/",
       "source": "共同通信（エキサイトニュース）",
       "publishedAt": "2026-12-26T06:03:00.000Z",
       "summary": "大規模な都市再開発事業向けの補助金が、当初計画より3000億円増加していることが分かった。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "高齢者施設で火災、１４人死亡＝ブラジル",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3940484/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-26T05:18:00.000Z",
+      "summary": "ブラジルの高齢者施設で火災が発生し、14人が死亡した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "自民党の憲法改正キーマンに単独インタビュー　9条議論は「かつてない密度」、起草一歩手前の条文とは？",
+      "url": "http://www.excite.co.jp/news/article/ntv_1509421299744129809/",
+      "source": "日テレNEWS NNN（エキサイトニュース）",
+      "publishedAt": "2026-12-26T05:01:00.000Z",
+      "summary": "自民党の憲法改正議論のキーマンへの単独インタビューで、9条を巡る議論がかつてない密度で進み、条文起草に近づいている状況が語られた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "エプスタイン文書の追加開示めぐる攻防　多数派奪還する下院民主党と司法省",
+      "url": "http://www.excite.co.jp/news/article/CNN_1509412657520181749/",
+      "source": "CNN（エキサイトニュース）",
+      "publishedAt": "2026-12-26T04:27:00.000Z",
+      "summary": "ジェフリー・エプスタイン関連文書の追加開示を巡り、下院の主導権を握る民主党と米司法省の間で攻防が続いている。"
     },
     {
       "categoryId": "base-politics",
@@ -120,6 +312,14 @@
       "source": "ABEMA TIMES（エキサイトニュース）",
       "publishedAt": "2026-12-26T03:02:00.000Z",
       "summary": "シュウマイメーカーが原材料高などを背景に124品目の価格を値上げすると発表した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "東国原英夫氏16年ぶり宮崎県知事返り咲き濃厚でも漂う不安…兵庫パワハラ問題では誤情報発信で謝罪",
+      "url": "http://www.excite.co.jp/news/article/Gendai_1275402/",
+      "source": "日刊ゲンダイDIGITAL（エキサイトニュース）",
+      "publishedAt": "2026-12-26T02:20:00.000Z",
+      "summary": "宮崎県知事選で東国原英夫氏の16年ぶりの返り咲きが濃厚となる一方、過去の兵庫県パワハラ問題を巡る誤情報発信への謝罪が話題となっている。"
     },
     {
       "categoryId": "base-law",
@@ -152,6 +352,14 @@
       "source": "共同通信（エキサイトニュース）",
       "publishedAt": "2026-12-26T00:36:00.000Z",
       "summary": "フィンランド領空をロシア軍用機とみられる機体が侵犯した可能性があることが分かった。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "政府、「陰謀論者」の動画公開",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3940453/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-25T23:54:00.000Z",
+      "summary": "政府はインターネット上の陰謀論対策として、有名俳優や放送作家を起用した啓発動画を公開した。"
     },
     {
       "categoryId": "base-society",
@@ -379,6 +587,14 @@
     },
     {
       "categoryId": "base-accounting",
+      "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令等」の公布及びパブリックコメントの結果について",
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261225.html",
+      "source": "金融庁",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "summary": "金融庁は、企業会計基準委員会の改正会計基準を反映した財務諸表等規則等の改正内閣府令を公布・施行し、パブリックコメントの結果もあわせて公表した。"
+    },
+    {
+      "categoryId": "base-accounting",
       "title": "東京都、BCP策定支援の助成金　25日から申請受付",
       "url": "https://sogyotecho.jp/news/20261225bcp/",
       "source": "創業手帳",
@@ -448,14 +664,6 @@
       "source": "FNNプライムオンライン（エキサイトニュース）",
       "publishedAt": "2026-12-24T21:57:00.000Z",
       "summary": "ココアの袋などに隠された末端価格約6億7000万円相当のコカインを密輸しようとした事件が発覚した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "北―西日本、大雪警戒を　日本海側、交通障害恐れ",
-      "url": "http://www.excite.co.jp/news/article/Kyodo_1508951750672548848/",
-      "source": "共同通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:57:00.000Z",
-      "summary": "北日本から西日本の日本海側にかけて大雪となる見込みで、交通への影響に注意が呼びかけられている。"
     },
     {
       "categoryId": "base-international",
@@ -594,6 +802,14 @@
       "summary": "米軍普天間飛行場の返還期日を巡り日米が協議しているほか、高市首相は沖縄の保守系県政を後押しするため来年度の沖縄振興費3178億円の方針を伝達した。"
     },
     {
+      "categoryId": "base-law",
+      "title": "法改正タイムライン｜企業法務に関わる法改正・施行日まとめ",
+      "url": "https://www.businesslawyers.jp/articles/1502",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-24T10:30:00.000Z",
+      "summary": "企業法務の担当者向けに、直近から今後にかけて施行される主な法改正とその施行日がまとめられている。"
+    },
+    {
       "categoryId": "base-economy",
       "title": "キオクシアは9,000円割れ、ディスコ+1.26％高など「半導体・AI関連株7選」24日の終値・騰落まとめ（12月24日）",
       "url": "https://limo.media/articles/-/155574",
@@ -666,60 +882,12 @@
       "summary": "2026年度税制改正大綱において、消費税・インボイス制度導入時の経過措置の見直しが盛り込まれた。"
     },
     {
-      "categoryId": "base-international",
-      "title": "EU首脳と会談の習氏 「中国は欧州が直面する問題の原因ではない」",
-      "url": "https://www.afpbb.com/articles/-/3667205",
-      "source": "AFPBB News",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "習近平国家主席はEU首脳との会談で、中国は欧州が直面する問題の原因ではないと述べた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "G20サミット 参加国・地域の溝が深まった",
-      "url": "https://www.chugoku-np.co.jp/articles/-/940844",
-      "source": "中国新聞",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "G20サミットを通じて参加国・地域間の溝がむしろ深まったことが伝えられている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "トランプ大統領の「習近平愛」がスゴすぎて…米中首脳会談＆マイアミG20「中国にとって満額回答」に終わった理由",
-      "url": "https://gendai.media/articles/-/174215",
-      "source": "現代ビジネス",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "マイアミで開催されたG20と米中首脳会談は、中国にとって満額回答といえる結果に終わったと指摘されている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "G20サミットで見えたウクライナ情勢を巡る欧州の結束、トランプ大統領による習近平厚遇でも露わになった米中間の”溝”",
-      "url": "https://wedge.ismedia.jp/articles/-/41450",
-      "source": "Wedge ONLINE",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "G20サミットではウクライナ情勢を巡る欧州の結束が見える一方、トランプ大統領が習近平氏を厚遇したことで米中間の溝も露わになった。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "トランプ大統領「私たちがボス」G20で習主席と肩並べ”G2”演出 ロシア・プーチン大統領の参加に欧州首脳は直接批判、溝広がる",
-      "url": "https://news.yahoo.co.jp/articles/dc91fa406f45467340d1a85c5565d84e38384eff",
-      "source": "TBS NEWS DIG（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "トランプ大統領はG20で習近平主席と肩を並べ「G2」を演出する一方、プーチン大統領の参加を巡り欧州首脳と直接対立し溝が広がった。"
-    },
-    {
       "categoryId": "base-law",
       "title": "「同性婚」認めない東京高裁判決は「論理的に脆い」 弁護団・原告ら、最高裁での”違憲判決”求め要請行動",
       "url": "https://www.ben54.jp/news/2952",
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-23T22:09:00.000Z",
       "summary": "同性婚を認めない東京高裁判決について弁護団と原告らが「論理的に脆い」と批判し、最高裁での違憲判決を求める要請行動を行った。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "「失われた一票は戻りません」元受刑者の訴え、刑期満了で却下、仮釈放中の選挙権めぐり最高裁",
-      "url": "https://bengo4.com/c_1017/n_21680",
-      "source": "弁護士ドットコムニュース",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "仮釈放中の選挙権を巡る訴訟で、元受刑者の訴えは刑期満了を理由に却下された。"
     },
     {
       "categoryId": "base-law",
@@ -730,68 +898,12 @@
       "summary": "受刑者の選挙権制限について最高裁大法廷は合憲と判断しつつ見直しに言及し、6人の裁判官は違憲無効との意見を示した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "衆院議員の定数削減法が成立 与党や国民民主などの賛成多数で 関文科相への辞任求める声に高市首相「真摯に説明に努めている」",
-      "url": "https://news.yahoo.co.jp/articles/3f2b43f2b73e94952196484403159339147b6781",
-      "source": "日テレNEWS NNN（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "衆議院議員の定数削減法が与党や国民民主党などの賛成多数で成立し、関文部科学相への辞任要求に対し高市首相は真摯に説明する考えを示した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "今後の捜査は死因特定が焦点に 3等陸尉「私的訓練」死亡事件、これまではどんな捜査を?",
-      "url": "https://www.chunichi.co.jp/article/1354795",
-      "source": "中日新聞",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "私的訓練中に死亡した3等陸尉の事件について、今後の捜査では死因の特定が焦点となる見通し。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "後ろから「殺すぞ」 知人男性の頭を複数回ハンマーで殴った男逮捕 札幌市白石区",
-      "url": "https://news.yahoo.co.jp/articles/3d9040726dcc1dce8adf96a01bb9a52176a3f096",
-      "source": "STVニュース北海道（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "札幌市白石区で知人男性の頭を複数回ハンマーで殴ったとして男が逮捕された。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "軽自動車とバイクが交差点で衝突しバイクの会社員男性（51）死亡 車運転の女性が右折時にバイク見落としか 大阪・堺市南区",
-      "url": "https://news.yahoo.co.jp/articles/5e91540daf232cd0cd95ac7ed11d32557cd5620e",
-      "source": "ABCニュース（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "大阪・堺市南区の交差点で軽自動車とバイクが衝突し、バイクに乗っていた51歳の会社員男性が死亡した。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "高齢女性がタンクローリーにはねられ死亡…ひき逃げの疑いで運転手の男逮捕 男は容疑否認「事故を起こした認識ない」大阪・堺市",
-      "url": "https://news.yahoo.co.jp/articles/bde2cd67ee5eb823602df7c0f305f6fa8a57e552",
-      "source": "MBSニュース（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "大阪・堺市でタンクローリーにはねられた高齢女性が死亡し、ひき逃げの疑いで運転手の男が逮捕されたが、容疑を否認している。"
-    },
-    {
       "categoryId": "base-law",
       "title": "楽天証券の情報漏えい「2000円では不十分」資産情報が流出した顧客5人が提訴、1人5万5000円請求",
       "url": "http://www.excite.co.jp/news/article/bengo4_1508370849425883912/",
       "source": "弁護士ドットコムニュース（エキサイトニュース）",
       "publishedAt": "2026-12-23T07:27:00.000Z",
       "summary": "楽天証券の情報漏えいを巡り、資産情報が流出した顧客5人が1人あたり5万5000円の損害購償を求めて提訴し、同社が示した2000円の対応では不十分だと訴えている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "東京株式 23日終値",
-      "url": "https://www.kumanichi.com/articles/1939624",
-      "source": "熊本日日新聞",
-      "publishedAt": "2026-12-23T06:00:00.000Z",
-      "summary": "23日の東京株式市場の終値が伝えられた。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "東京株式(大引け)=214円安と続落、一時6万2000円割れも後場下げ渋る",
-      "url": "https://www.minkabu.jp/news/4641492",
-      "source": "みんかぶ",
-      "publishedAt": "2026-12-23T06:00:00.000Z",
-      "summary": "東京株式市場で日経平均株価は214円安と続落し、一時6万2000円を割り込んだが後場は下げ渋った。"
     },
     {
       "categoryId": "base-law",
@@ -826,14 +938,6 @@
       "summary": "マイナンバーポータルへの不正アクセスを受け、法人設立ワンストップサービスなど一部の電子申請サービスが停止した。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "臨時国会が閉幕 定数削減、与党が野党押し切る",
-      "url": "https://www.jiji.com/jc/article?k=2026122300969&g=pol&m=rss",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "summary": "臨時国会が閉幕し、衆院定数削減法案は与党が野党の反対を押し切る形で成立した。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "【【2027年度（令和9年度）税制改正大網】家事代行・ベビーシッター減税、住宅資金贈与の非課税拡充、NISAなど主な改正点を解説",
       "url": "https://media.monex.co.jp/articles/-/30756",
@@ -850,60 +954,12 @@
       "summary": "今年度のデジタル・AI導入補助金で、レジ・POS導入を対象とする申請枠が1月15日から開始される。"
     },
     {
-      "categoryId": "base-economy",
-      "title": "【日経平均、６万円割れ目前】２日間で１２４２円安、米長期金利５％台、今晩の米物価指標が年末相場の焦点に",
-      "url": "https://www.media-ir.com/news/?p=192443",
-      "source": "Media-IR",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "日経平均は2日間で1242円安となり6万円割れが目前に迫る中、米長期金利が5%台に上昇し、米物価指標の発表が年末相場の焦点となっている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "シカゴ日経平均先物 大取終値比250円安（12月22日）",
-      "url": "https://finance.yahoo.co.jp/news/detail/cbadd12870255ceae05694d6237f882bd674d0ba",
-      "source": "株探（Yahoo!ファイナンス）",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "シカゴ日経平均先物は大阪取引所の終値に比べ250円安の水準で取引された。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "衆院１票の格差訴訟来年１月判決",
-      "url": "https://daily.co.jp/society/national/2026/12/22/0021162377.shtml",
-      "source": "デイリースポーツ",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "衆院選の「1票の格差」を巡る訴訟について、最高裁が来年1月に判決を言い渡す見通しとなった。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "首相の国会軽視、最終盤まで 審議強行で野党反発 自身の出席巡り自民とも溝",
-      "url": "https://www.hokkaido-np.co.jp/article/1341902/",
-      "source": "北海道新聞",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "首相による国会軽視の姿勢が最終盤まで続き、審議強行に野党が反発、自身の国会出席を巡り自民党内にも溝が生じている。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "2027年4月に飲食料品の消費畆1％引下げ。EC・通販事業者が押さえるべき経過措置と実務対応",
       "url": "https://netshop.impress.co.jp/e/2026/12/22/17244",
       "source": "ネットショップ担当者フォーラム（Impress）",
       "publishedAt": "2026-12-21T22:00:00.000Z",
       "summary": "2027年4月から2年間、飲食料品の消費税率が1％に引き下げられる制度について、EC・通販事業者が対応すべき経過措置や価格表示、インボイス対応のポイントが解説されている。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "衆院１票の格差訴訟来年１月判決 最高裁、「合憲」の公算",
-      "url": "https://www.tokyo-np.co.jp/article/536607",
-      "source": "東京新聞デジタル",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "summary": "衆院選の「1票の格差」を巡る訴訟で最高裁が来年1月に判決を言い渡すこととなり、合憲判断となる公算が大きいとみられている。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "仮釈放中の選挙人登録、訴え却下 一審の「違憲」判決破棄 最高裁",
-      "url": "https://news.yahoo.co.jp/articles/a259a586ee35f397ca2cf7ac769e4ac07ab218da",
-      "source": "Yahoo!ニュース（時事通信）",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "summary": "仮釈放中の受刑者の選挙人名簿登録を巡る訴訟で、最高裁は一審の違憲判断を破棄し訴えを却下した。"
     },
     {
       "categoryId": "base-accounting",
@@ -928,22 +984,6 @@
       "source": "創業手帳",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "日銀が政策金利を1.5％に引き上げたことを受け、中小企業の資金調達への影響が注目されている。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "終盤国会、審議は空転 野党、衆院でも審議応じず 与党、「数の力」で法案成立急ぐ",
-      "url": "https://www.hokkaido-np.co.jp/article/1330442/",
-      "source": "北海道新聞",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "国会終盤で野党が衆院の審議に応じず空転する中、与党は数の力を背景に法案成立を急いでいる。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "税制改正大綱2027、租特の上位10社を社名公表へ 隠れた補助金はどこに流れているか",
-      "url": "https://coki.jp/article/column/102521/",
-      "source": "coki（公器）",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "2027年度税制改正大綱で租税特別措置の適用額上位10社の社名を公表する方針が盛り込まれ、隠れた補助金の実態に焦点が当たっている。"
     },
     {
       "categoryId": "base-accounting",
@@ -971,19 +1011,27 @@
     },
     {
       "categoryId": "base-accounting",
-      "title": "【速報】2027年度税制改正大綱が決定…企業支援と資産課税の見直し、租税回避対策の強化策が盛り込まれる",
-      "url": "https://gentosha-go.com/articles/-/85007",
-      "source": "幻冬舎ゴールドオンライン",
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "summary": "2027年度税制改正大綱が決定し、企業支援策や資産課税の見直し、租税回避対策の強化が盛り込まれた。"
-    },
-    {
-      "categoryId": "base-accounting",
       "title": "東京都「クイックつなぎ」融資限度額を引き上げ",
       "url": "https://sogyotecho.jp/news/20261217quick/",
       "source": "創業手帳",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "東京都の無利子融資制度「クイックつなぎ」について、融資限度額が引き上げられた。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【コラム】令和８年度所得税基礎控除等の税制改正と年末調整の留意点 ［あいわ税理士法人コラム］",
+      "url": "https://www.zeiken.co.jp/zeikenpress/press/0004pp20261201/",
+      "source": "税務研究会（あいわ税理士法人コラム）",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "令和8年度税制改正による所得税基礎控除の見直しを踏まえ、年末調整実務における留意点が解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "【ストックオプション】非上場会社における資金調達直後のストックオプション発行 ―「調達株価」「公正価値」「税法評価額」の関係― ［あいわ税理士法人 News Letter 2026.12］",
+      "url": "https://www.zeiken.co.jp/zeikenpress/press/0004pp20261214b/",
+      "source": "税務研究会（あいわ税理士法人 News Letter）",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "非上場会社が資金調達直後にストックオプションを発行する際の、調達株価・公正価値・税法評価額の関係について税務上の留意点が解説されている。"
     },
     {
       "categoryId": "base-accounting",
