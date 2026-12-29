@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T05:07:56.634Z",
+  "syncedAt": "2026-12-29T05:03:19.223Z",
   "categories": [
     {
       "id": "base-accounting",
@@ -33,6 +33,198 @@
     }
   ],
   "articles": [
+    {
+      "categoryId": "base-international",
+      "title": "キューバ大統領も米国との断交を表明",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1510377143170662430/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T20:19:00.000Z",
+      "summary": "キューバ大統領が、米国との国交断絶を表明した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "仏マクロン大統領が米の攻撃を国際法違反と非難、独政府も根拠を求める",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1510330000145678894/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-28T17:12:00.000Z",
+      "summary": "フランスのマクロン大統領が米国によるキューバ攻撃を国際法違反だと非難し、ドイツ政府も攻撃の根拠を示すよう求めた。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "タイで上院選談合疑惑、現職25人に職務停止命令",
+      "url": "http://www.excite.co.jp/news/article/Global_news_asia_12467/",
+      "source": "Global News Asia（エキサイトニュース）",
+      "publishedAt": "2026-12-28T17:00:00.000Z",
+      "summary": "タイの上院選挙を巡る談合疑惑で、現職議員25人に職務停止命令が出された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "キューバ攻撃を受け円安・ドル高が進む",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1510322244890608069/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-28T16:41:00.000Z",
+      "summary": "米軍によるキューバ攻撃を受け、為替市場で円安・ドル高が進んだ。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "国連事務総長、米のキューバ攻撃を国際法違反と非難",
+      "url": "http://www.excite.co.jp/news/article/FNN_1510321514448289886/",
+      "source": "FNNプライムオンライン（エキサイトニュース）",
+      "publishedAt": "2026-12-28T16:38:00.000Z",
+      "summary": "国連事務総長が、米国によるキューバ攻撃を国際法違反だと非難した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "ロシアがフィンランドへのミサイル侵入を認める",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1510314229574828540/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T16:09:00.000Z",
+      "summary": "ロシアが、フィンランド領空へのミサイル侵入があったことを認めた。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "米軍によるキューバ攻撃を受けた外務省の連絡室設置",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1510300830541168857/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-28T15:16:00.000Z",
+      "summary": "米軍によるキューバ攻撃を受け、外務省が邦人保護などのための連絡室を設置した。"
+    },
+    {
+      "categoryId": "base-international",
+      "title": "米がキューバを攻撃、指導部交代で圧力強化",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941641/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T15:04:00.000Z",
+      "summary": "米軍がキューバを攻撃し、指導部交代を狙って圧力を強化しているとみられている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "中道改革連合、クラウドファンディング1億円の国庫納付",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941413/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T12:58:00.000Z",
+      "summary": "新党「中道改革連合」が、クラウドファンディングで集めた1億円超の寄付金を国庫に返納する方針を示した。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "高階氏、文科相就任会見で抱負を語る",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1510240781183533608/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T11:17:00.000Z",
+      "summary": "新たに文部科学相に就任した高階恵美子氏が、就任会見で抱負を語った。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "高市首相、イスラエル首相と電話会談",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941551/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "summary": "高市首相がイスラエル首相と電話会談を行った。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "立民が渡辺氏ら2人の復党を認める、小川淳也氏は中道改革へ",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941375/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T08:34:00.000Z",
+      "summary": "立憲民主党が渡辺氏ら2人の復党を認める一方、小川淳也氏は新党「中道改革」に参加する見通しとなった。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "個人情報保護法ガイドライン改正案の実務対応 〜安全管理措置の見直しと「検知等」の新設を踏まえて",
+      "url": "https://www.businesslawyers.jp/articles/1600",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-28T07:00:00.000Z",
+      "summary": "個人情報保護法のガイドライン改正案を踏まえ、安全管理措置の見直しなど企業の実務対応が解説されている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "再審請求中の植松死刑囚に執行、法律上の問題は？",
+      "url": "https://www.ben54.jp/news/4266",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-28T03:38:00.000Z",
+      "summary": "再審請求中だった植松聖死刑囚に刑が執行されたことを受け、その法律上の問題点が解説されている。"
+    },
+    {
+      "categoryId": "base-politics",
+      "title": "関文科相が辞任、後任に高階恵美子氏",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941211/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-28T03:12:00.000Z",
+      "summary": "関文部科学相が辞任し、後任に高階恵美子氏が起用されることになった。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "12人死傷の余部鉄橋転落事故から40年",
+      "url": "https://www.ben54.jp/news/4252",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-28T01:42:00.000Z",
+      "summary": "12人が死傷した余部鉄橋列車転落事故の発生から40年を迎え、当時の経緯が振り返られている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "2027年の株式実務の展望 ―法令・制度改正の動向と上場会社に求められる対応―",
+      "url": "https://www.businesslawyers.jp/articles/1607",
+      "source": "BUSINESS LAWYERS",
+      "publishedAt": "2026-12-28T01:30:00.000Z",
+      "summary": "2027年に向けた法令・制度改正の動向を踏まえ、上場会社の株式実務に求められる対応が解説されている。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "チャイルドシートない「実家の車」6歳未満の子どもを乗せるリスク",
+      "url": "https://www.ben54.jp/news/4165",
+      "source": "弁護士JPニュース",
+      "publishedAt": "2026-12-28T00:42:00.000Z",
+      "summary": "チャイルドシートのない「実家の車」に6歳未満の子どもを乗せることの法的リスクが解説されている。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "宮城・大衡村のため池で小1男児死亡",
+      "url": "http://www.excite.co.jp/news/article/sendai_1510068340504691215/",
+      "source": "仙台放送（エキサイトニュース）",
+      "publishedAt": "2026-12-27T23:52:00.000Z",
+      "summary": "宮城県大衡村のため池で小学1年生の男児が発見され、死亡が確認された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "アイヌの女性による差別をめぐるエッセー集",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1510055309001999165/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-27T23:01:00.000Z",
+      "summary": "アイヌの女性が経験した差別について綴ったエッセー集が出版された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "横浜市保土ケ谷区で男性はねられ死亡、運転手逮捕",
+      "url": "http://www.excite.co.jp/news/article/TBSNews_1510055472091218899/",
+      "source": "TBS NEWS DIG（エキサイトニュース）",
+      "publishedAt": "2026-12-27T23:01:00.000Z",
+      "summary": "横浜市保土ケ谷区で男性が車にはねられて死亡し、運転手が逮捕された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "苫小牧市信号待ち車に追突、酒気帯び運転74歳逮捕",
+      "url": "http://www.excite.co.jp/news/article/uhb_1510054208196657652/",
+      "source": "UHB北海道文化放送（エキサイトニュース）",
+      "publishedAt": "2026-12-27T22:56:00.000Z",
+      "summary": "北海道苫小牧市で信号待ちをしていた車に追突事故を起こしたとして、酒気帯び運転の疑いで74歳の男が逮捕された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "神奈川の保育施設側溝で3歳男児死亡",
+      "url": "http://www.excite.co.jp/news/article/ntv_1510053725475979682/",
+      "source": "日テレNEWS NNN（エキサイトニュース）",
+      "publishedAt": "2026-12-27T22:54:00.000Z",
+      "summary": "神奈川県内の保育施設の側溝で3歳の男児が発見され、死亡が確認された。"
+    },
+    {
+      "categoryId": "base-society",
+      "title": "バー個室壁の女性殺害事件、懲役17年判決確定",
+      "url": "http://www.excite.co.jp/news/article/stv_1510048696128454692/",
+      "source": "STV札幌テレビ（エキサイトニュース）",
+      "publishedAt": "2026-12-27T22:34:00.000Z",
+      "summary": "バーの個室で女性が殺害された事件で、被告に懲役17年の判決が言い渡された。"
+    },
     {
       "categoryId": "base-economy",
       "title": "【↑】日経平均 大引け| 大幅続伸、先物の買い戻しや権利取りが優勢 (12月26日)",
@@ -72,6 +264,14 @@
       "source": "弁護士JPニュース",
       "publishedAt": "2026-12-27T22:15:00.000Z",
       "summary": "競馬で1.4億円の利益を得たにもかかわらず税負担で4億円超の持ち出しとなった事案を巡る訴訟で、外れ馬券代の控除が認められる条件が示された。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "日本の自動車メーカー、中国EV市場から撤退",
+      "url": "http://www.excite.co.jp/news/article/President_117165/",
+      "source": "プレジデントオンライン（エキサイトニュース）",
+      "publishedAt": "2026-12-27T21:15:00.000Z",
+      "summary": "日本の自動車メーカーが中国のEV市場からの撤退を進めている動向が報じられた。"
     },
     {
       "categoryId": "base-society",
@@ -114,12 +314,36 @@
       "summary": "石川県内で大雪による車のスリップ事故が59件発生し、少なくとも3人がけがをした。"
     },
     {
+      "categoryId": "base-economy",
+      "title": "SMFG、インドの銀行買収検討",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941002/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-27T14:05:00.000Z",
+      "summary": "三井住友フィナンシャルグループが、インドの銀行の買収を検討していることが分かった。"
+    },
+    {
       "categoryId": "base-society",
       "title": "NHK学園高校で漏えいか　生徒氏名4244人分",
       "url": "http://www.excite.co.jp/news/article/Kyodo_1509900188270707104/",
       "source": "共同通信（エキサイトニュース）",
       "publishedAt": "2026-12-27T12:44:00.000Z",
       "summary": "通信制のNHK学園高校で生徒氏名など4244人分の個人情報が漏えいした可能性があることが分かった。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "記録的個人情報漏えい件数、過去最多に",
+      "url": "http://www.excite.co.jp/news/article/Kyodo_1509824439202480472/",
+      "source": "共同通信（エキサイトニュース）",
+      "publishedAt": "2026-12-27T07:43:00.000Z",
+      "summary": "今年の個人情報漏えい件数が記録的な水準となり、過去最多を更新したことが分かった。"
+    },
+    {
+      "categoryId": "base-economy",
+      "title": "関西電力 美浜3号機、50年超運転",
+      "url": "http://www.excite.co.jp/news/article/Jiji_3941079/",
+      "source": "時事通信（エキサイトニュース）",
+      "publishedAt": "2026-12-27T05:43:00.000Z",
+      "summary": "関西電力の美浜原発3号機が運転開始から50年を超えて稼働を続けている状況が報じられた。"
     },
     {
       "categoryId": "base-economy",
@@ -475,14 +699,6 @@
     },
     {
       "categoryId": "base-society",
-      "title": "「助けて襲われた」繁華街で3日連続スプレー強盗　現金ケ1億円の被害も　と3件目はイブに　関連を捕査　名古屋市",
-      "url": "http://www.excite.co.jp/news/article/FNN_1509158808035820412/",
-      "source": "FNNプライムオンライン（エキサイトニュース）",
-      "publishedAt": "2026-12-25T11:38:00.000Z",
-      "summary": "名古屋市の繁華街で3日連続でスプレー強盗が発生し現金計1.2億円の被害が出ており、警察が一連の事件との関連を捕査している。"
-    },
-    {
-      "categoryId": "base-society",
       "title": "分岐器通過後、レールに脱線痕＝前日に車輪削る作業―京成線脱線事故",
       "url": "http://www.excite.co.jp/news/article/Jiji_3940099/",
       "source": "時事通信（エキサイトニュース）",
@@ -536,14 +752,6 @@
       "source": "時事通信（エキサイトニュース）",
       "publishedAt": "2026-12-25T10:52:00.000Z",
       "summary": "参院会派「いのち」の共同代表を務める天畠大輔参院議員が離党届を提出し、同会派では現職議員の離党が5人目となった。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "福島県立医大の元教授を在宅起訴　約1400万円の賫賫を受け取った疑い　特定の医療機器を優先して使う見返りか",
-      "url": "http://www.excite.co.jp/news/article/FNN_1509143206076318288/",
-      "source": "FNNプライムオンライン（エキサイトニュース）",
-      "publishedAt": "2026-12-25T10:36:00.000Z",
-      "summary": "福島県立医科大学の元教授が約1400万円の賫賫を受け取った痑薑で在宅起訴された。"
     },
     {
       "categoryId": "base-politics",
@@ -626,164 +834,12 @@
       "summary": "国土交通省が公表した置き配のガイドラインは、指定場所に置いた時点で配達完了とみなしその後の盗難や破損は原則利用者が負う内容で、誤配や写真なしトラブルも多いことから消費者の受け取りリスクに疑問が持たれている。"
     },
     {
-      "categoryId": "base-society",
-      "title": "【ニュースto】大阪・河内長野市で5000平方メートル超の無許可開発！中止勧告を無視し続ける悪質業者の実態と狙いとは",
-      "url": "http://www.excite.co.jp/news/article/ytv_1508953516663521779/",
-      "source": "読売テレビ（エキサイトニュース）",
-      "publishedAt": "2026-12-24T22:02:00.000Z",
-      "summary": "大阪府河内長野市で5000平方メートルを超える無許可の開発行為が行われ、行政の中止勧告を無視し続ける業者の実態が報じられている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "聖夜の停戦は幻想か、発効直後に露宇が攻撃応酷で非難合戦へ 和平交渉の行方に早くも暗雲漂う",
-      "url": "http://www.excite.co.jp/news/article/Global_news_asia_12428/",
-      "source": "Global News Asia（エキサイトニュース）",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "summary": "クリスマスの一時停戦が発効した直後からロシアとウクライナが互いに違反を非難し合い、和平交渉の先行きに早くも不透明感が漂っている。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "尾道市、固定資産税など過大徴収　61人に利息含み1238万円返還へ",
-      "url": "http://www.excite.co.jp/news/article/chugoku_np_1507886773176418858/",
-      "source": "中国新聞（エキサイトニュース）",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "summary": "広島県尾道市が固定資産税などを過大に徴収していたことが分かり、対象となる61人に利息を含め計1238万円を返還する。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "名古屋でまたも“スプレー強盗” 3日連続で…覆面姿の人物らが男性を棒のようなもので殴る様子も",
-      "url": "http://www.excite.co.jp/news/article/nagoyatv_1508952467424412062/",
-      "source": "メ～テレ（名古屋テレビ）（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:58:00.000Z",
-      "summary": "名古屋市内で覆面姿の人物らによる「スプレー強盗」が3日連続で発生し、男性が棒のようなもので殴られる様子も確認された。"
-    },
-    {
-      "categoryId": "base-society",
-      "title": "コカイン密輸未遂　ココアの袋などに6.7億円相当",
-      "url": "http://www.excite.co.jp/news/article/FNN_1508952241403331185/",
-      "source": "FNNプライムオンライン（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:57:00.000Z",
-      "summary": "ココアの袋などに隠された末端価格約6億7000万円相当のコカインを密輸しようとした事件が発覚した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "インドネシアに近く移送か　トルコ準備、ロシア製ミサイル",
-      "url": "http://www.excite.co.jp/news/article/Kyodo_1508951624314405610/",
-      "source": "共同通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:55:00.000Z",
-      "summary": "トルコが保有するロシア製ミサイルについて、近くインドネシアへの移送を準備していると伝えられている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "クリスマスの48時間停戦　ロシア・ウクライナ双方が「違反」指摘　プーチン大統領「軽微な違反はあった」",
-      "url": "http://www.excite.co.jp/news/article/FNN_1508947693492338700/",
-      "source": "FNNプライムオンライン（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:39:00.000Z",
-      "summary": "クリスマスの48時間停戦を巡りロシアとウクライナが互いに違反を指摘し合い、プーチン大統領は「軽微な違反はあった」と認めた。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "ロシア、日本企業幹部入国禁止　無人機開発社長ら１６人",
-      "url": "http://www.excite.co.jp/news/article/Kyodo_1508945838501347421/",
-      "source": "共同通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:33:00.000Z",
-      "summary": "ロシアはウクライナ支援への関与を理由に、無人機開発会社の社長ら日本企業幹部16人の入国を禁止した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "民主改革の会が年内に解党へ 結党からわずか3か月　小川代表「非常に申し訳なく思っている」",
-      "url": "http://www.excite.co.jp/news/article/TBSNews_1508941904906158624/",
-      "source": "TBS NEWS DIG（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:16:00.000Z",
-      "summary": "新党「民主改革の会」が結党からわずか3か月で年内の解党を決め、小川代表は「非常に申し訳なく思っている」と陳謝した。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "オマーン沖で石油タンカー被弾しインド人2人不明、原油高騰で日本の物価直撃か【緊迫の中東】",
-      "url": "http://www.excite.co.jp/news/article/Global_news_asia_12425/",
-      "source": "Global News Asia（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:15:00.000Z",
-      "summary": "オマーン沖で石油タンカーが被弾しインド人乗組員2人が行方不明となっており、原油価格の高騰が日本の物価を直撃する懸念が出ている。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "陸自隊員死亡　小泉防衛相きょう特別防衛監察めぐり説明予定　“日報問題”では曖昧な表現に…「調査は強制力なくここが限界」",
-      "url": "http://www.excite.co.jp/news/article/ntv_1508940915806389119/",
-      "source": "日テレNEWS NNN（エキサイトニュース）",
-      "publishedAt": "2026-12-24T21:12:00.000Z",
-      "summary": "陸上自衛隊員の私的訓練中死亡事件を受け、小泉防衛相が特別防衛監察について説明する予定で、強制力のない調査の限界も指摘されている。"
-    },
-    {
-      "categoryId": "base-international",
-      "title": "金正男氏暗殺事件から９年…北朝鮮国連大使に「疑惑」発生",
-      "url": "http://www.excite.co.jp/news/article/DailyNK_Japan_324225/",
-      "source": "デイリーNK Japan（エキサイトニュース）",
-      "publishedAt": "2026-12-24T20:46:00.000Z",
-      "summary": "金正男氏暗殺事件から9年を迎える中、北朝鮮の国連大使を巡って新たな疑惑が浮上している。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "半導体法案に近く署名か　トランプ氏、対中規制強化",
-      "url": "http://www.excite.co.jp/news/article/Kyodo_1508929982320198046/",
-      "source": "共同通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T20:29:00.000Z",
-      "summary": "トランプ米大統領が近く半導体関連の輸出規制法案に署名するとみられ、対中規制が一段と強化される見通しとなっている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "12月24日のNY為替概況",
-      "url": "https://jp.investing.com/news/forex-news/article-1798821",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-24T19:24:00.000Z",
-      "summary": "24日のニューヨーク外為市場でドル円は162円04錢まで上昇後に反落し161円81錢で引け、米中貿易休戦延長への好感と介入警戒が綱引きとなった。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "ＮＹ株続伸、４３２ドル高＝米中貿易休戦延長を好感",
-      "url": "http://www.excite.co.jp/news/article/Jiji_3939539/",
-      "source": "時事通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T19:20:00.000Z",
-      "summary": "24日のニューヨーク株式市場は、米中貿易摩擦の休戦延長を好感して買いが優勢となり、ダウ平均は432ドル高と続伸した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "【速報】「特別防衛監察」初期報告の概要が判明　“私的訓練”で陸自隊員死亡",
-      "url": "http://www.excite.co.jp/news/article/ntv_1508848532193837862/",
-      "source": "日テレNEWS NNN（エキサイトニュース）",
-      "publishedAt": "2026-12-24T15:05:00.000Z",
-      "summary": "私的訓練中の陸上自衛隊員死亡事件について、特別防衛監察の初期報告の概要が明らかになった。"
-    },
-    {
       "categoryId": "base-law",
       "title": "電通過労自死から11年、高橋まつりさん母が規制緩和の動きに危機感「どうして、この国から過労死はなくならないのでしょうか」",
       "url": "http://www.excite.co.jp/news/article/ben54_jp_news_4249/",
       "source": "弁護士JPニュース（エキサイトニュース）",
       "publishedAt": "2026-12-24T15:00:00.000Z",
       "summary": "電通の新入社員だった高橋まつりさんの母親が、命日11年を前に都内で会見し、政府による労働時間規制の緩和の動きに強く反対し、過労死の根絶を訴えた。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "NY円、162円近辺",
-      "url": "http://www.excite.co.jp/news/article/Kyodo_1508831210636427898/",
-      "source": "共同通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T13:56:00.000Z",
-      "summary": "24日のニューヨーク外国為替市場で、円相場は1ドル＝162円近辺で推移した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "いのち・大島参院議員、新党「自由党」への参加を表明　“小沢グループ”が立ち上げ",
-      "url": "http://www.excite.co.jp/news/article/TBSNews_1508797147771715693/",
-      "source": "TBS NEWS DIG（エキサイトニュース）",
-      "publishedAt": "2026-12-24T11:41:00.000Z",
-      "summary": "参院会派「いのち」の大島九州男参院議員が、小沢一郎氏のグループが立ち上げる新党「自由党」への参加を表明した。"
-    },
-    {
-      "categoryId": "base-politics",
-      "title": "総務省、NTTドコモに厳重注意の行政指導　11月に3度の通信障害",
-      "url": "http://www.excite.co.jp/news/article/ntv_1508788655423947471/",
-      "source": "日テレNEWS NNN（エキサイトニュース）",
-      "publishedAt": "2026-12-24T11:07:00.000Z",
-      "summary": "総務省は、11月に3度の通信障害を起こしたNTTドコモに対し厳重注意の行政指導を行った。"
     },
     {
       "categoryId": "base-economy",
@@ -794,28 +850,12 @@
       "summary": "12月24日の大引け後に発表された、自社株消却や業績修正など個別銘柄の好悪材料がまとめられている。"
     },
     {
-      "categoryId": "base-politics",
-      "title": "普天間返還期日巡り日米協議＝沖縄振興費は３１７８億円―保守県政後押しへ高市首相伝達",
-      "url": "http://www.excite.co.jp/news/article/Jiji_3939060/",
-      "source": "時事通信（エキサイトニュース）",
-      "publishedAt": "2026-12-24T10:36:00.000Z",
-      "summary": "米軍普天間飛行場の返還期日を巡り日米が協議しているほか、高市首相は沖縄の保守系県政を後押しするため来年度の沖縄振興費3178億円の方針を伝達した。"
-    },
-    {
       "categoryId": "base-law",
       "title": "法改正タイムライン｜企業法務に関わる法改正・施行日まとめ",
       "url": "https://www.businesslawyers.jp/articles/1502",
       "source": "BUSINESS LAWYERS",
       "publishedAt": "2026-12-24T10:30:00.000Z",
       "summary": "企業法務の担当者向けに、直近から今後にかけて施行される主な法改正とその施行日がまとめられている。"
-    },
-    {
-      "categoryId": "base-economy",
-      "title": "キオクシアは9,000円割れ、ディスコ+1.26％高など「半導体・AI関連株7選」24日の終値・騰落まとめ（12月24日）",
-      "url": "https://limo.media/articles/-/155574",
-      "source": "LIMO",
-      "publishedAt": "2026-12-24T08:10:00.000Z",
-      "summary": "24日の東京市場で半導体・AI関連で7銘柄のう3样が上昇する一方、キオクシアは下落し9000円を割り込んだ。日経平均株価は418円高の6万615円で3営業日ぶりに反発した。"
     },
     {
       "categoryId": "base-law",
@@ -834,14 +874,6 @@
       "summary": "正常分娩を公的医療保険の対象にする国の方針に対し、医師団体の調査では基本単価が現行の一時金と同顈50万円だと分娩施設の約9割が分娩を続けられないと回答した。"
     },
     {
-      "categoryId": "base-law",
-      "title": "同僚の不正疑惑を報告したら減給　長野大教授への処分は「懲戒権の澫用」と東京高裁が認定、逆転無効",
-      "url": "http://www.excite.co.jp/news/article/ben54_jp_news_4243/",
-      "source": "弁護士JPニュース（エキサイトニュース）",
-      "publishedAt": "2026-12-24T05:01:00.000Z",
-      "summary": "同僚の不正疑惑を報告した長野大教授への減給処分について、東京高裁は「懲戒権の澫用」と認定し、一審を覆して処分を無効とした。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "国税庁、暗号資産の税務FAQを改訂！　2026年分の確定申告から評価方法の届出手続きが簡素化",
       "url": "https://sogyotecho.jp/news/20261224cryptocurrency/",
@@ -851,19 +883,11 @@
     },
     {
       "categoryId": "base-accounting",
-      "title": "インボイス制度が再改正！ 令和8年税制改正の内容と今すぐ始めたい準備",
-      "url": "https://www.ht-tax.or.jp/topics/invoive-reiwa8kaisei/",
-      "source": "辻・本郷税理士法人",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "令和8年度税制改正によりインボイス制度が再改正され、企業が今から準備すべき対応点が解説されている。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "【令和8年度税制改正解説】インボイス経過措置はどう変わる？現行制度との変更点を解説",
-      "url": "https://media.urcareer.jp/articles/news/3110/",
-      "source": "Urcareer",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "令和8年度税制改正によるインボイス経過措置の変更点と現行制度との違いが解説されている。"
+      "title": "青色申告特別控除制度の見直し ほか【TAX TOPICS】",
+      "url": "https://www.zeiken.co.jp/zeikenpress/column/0036zp20261224/",
+      "source": "税務研究会（TAX TOPICS）",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summary": "青色申告特別控除制度の見直しなど、最近の税務関連トピックスがまとめられている。"
     },
     {
       "categoryId": "base-accounting",
@@ -883,35 +907,11 @@
     },
     {
       "categoryId": "base-law",
-      "title": "「同性婚」認めない東京高裁判決は「論理的に脆い」 弁護団・原告ら、最高裁での”違憲判決”求め要請行動",
-      "url": "https://www.ben54.jp/news/2952",
-      "source": "弁護士JPニュース",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "同性婚を認めない東京高裁判決について弁護団と原告らが「論理的に脆い」と批判し、最高裁での違憲判決を求める要請行動を行った。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "受刑者の選挙権制限、最高裁は合憲判断も「見直し」言及…6裁判官は「違憲無効」 大法廷判決を読み解く",
-      "url": "https://news.yahoo.co.jp/articles/b706ee40b9ff9247cbe32c81dc77d7521c6bb360",
-      "source": "弁護士ドットコムニュース（Yahoo!ニュース）",
-      "publishedAt": "2026-12-23T22:09:00.000Z",
-      "summary": "受刑者の選挙権制限について最高裁大法廷は合憲と判断しつつ見直しに言及し、6人の裁判官は違憲無効との意見を示した。"
-    },
-    {
-      "categoryId": "base-law",
       "title": "楽天証券の情報漏えい「2000円では不十分」資産情報が流出した顧客5人が提訴、1人5万5000円請求",
       "url": "http://www.excite.co.jp/news/article/bengo4_1508370849425883912/",
       "source": "弁護士ドットコムニュース（エキサイトニュース）",
       "publishedAt": "2026-12-23T07:27:00.000Z",
       "summary": "楽天証券の情報漏えいを巡り、資産情報が流出した顧客5人が1人あたり5万5000円の損害購償を求めて提訴し、同社が示した2000円の対応では不十分だと訴えている。"
-    },
-    {
-      "categoryId": "base-law",
-      "title": "「普通に暮らすこともままならず」17年務めた東京海洋大の非常勤講師、雇止め無効が最高裁で確定、未払い賃金の支払い命令も　大学の上告退ける",
-      "url": "http://www.excite.co.jp/news/article/ben54_jp_news_4235/",
-      "source": "弁護士JPニュース（エキサイトニュース）",
-      "publishedAt": "2026-12-23T05:43:00.000Z",
-      "summary": "17年間勤務した東京海洋大学の非常勤講師に対する雇止めについて、最高裁が大学側の上告を退け、雇止め無効と未払い賃金の支払いを命じた判決が確定した。"
     },
     {
       "categoryId": "base-accounting",
@@ -922,20 +922,28 @@
       "summary": "年末ジャンボ宝くじの当選金を家族や同僚で分けると贈与税が課され最高55%の税負担になりうることを税理士が指摘し、回避方法を解説している。"
     },
     {
-      "categoryId": "base-law",
-      "title": "子どもと接する仕事の性犯罪歴を照会、新制度が25日施行",
-      "url": "http://www.excite.co.jp/news/article/ben54_jp_news_4229/",
-      "source": "弁護士JPニュース（エキサイトニュース）",
-      "publishedAt": "2026-12-23T00:43:00.000Z",
-      "summary": "子どもと接する仕事に就く人の性犯罪歴を照会できる新制度（日本版DBS）が12月25日に施行される。"
-    },
-    {
       "categoryId": "base-accounting",
       "title": "マイナポータル不正アクセスで法人設立関連サービスなど停止",
       "url": "https://sogyotecho.jp/news/20261223mynaportal-system/",
       "source": "創業手帳",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "マイナンバーポータルへの不正アクセスを受け、法人設立ワンストップサービスなど一部の電子申請サービスが停止した。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "移転価格税制における価格調整金｜税務通信 READER'S CLUB",
+      "url": "https://www.zeiken.co.jp/zeikenpress/column/0015zp20261223/",
+      "source": "税務研究会（税務通信 READER'S CLUB）",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "移転価格税制における価格調整金の取り扱いについて解説されている。"
+    },
+    {
+      "categoryId": "base-accounting",
+      "title": "「消費税率引下げに対応した申告書様式」｜税務通信 READER'S CLUB",
+      "url": "https://www.zeiken.co.jp/zeikenpress/column/0015zp20261223-2/",
+      "source": "税務研究会（税務通信 READER'S CLUB）",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "消費税率引下げに対応した申告書様式の変更点が解説されている。"
     },
     {
       "categoryId": "base-accounting",
@@ -952,6 +960,14 @@
       "source": "創業手帳",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "今年度のデジタル・AI導入補助金で、レジ・POS導入を対象とする申請枠が1月15日から開始される。"
+    },
+    {
+      "categoryId": "base-law",
+      "title": "【施行目前！日本版ＤＢＳとは】第47回",
+      "url": "https://www.zeiken.co.jp/zeikenpress/column/0032zp20261222/",
+      "source": "税務研究会",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "施行を間近に控えた「日本版DBS」制度の概要が解説されている。"
     },
     {
       "categoryId": "base-accounting",
@@ -984,22 +1000,6 @@
       "source": "創業手帳",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "日銀が政策金利を1.5％に引き上げたことを受け、中小企業の資金調達への影響が注目されている。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "2027年度（令和9年度）税制改正大綱のポイントまとめ｜中小企業・不動産投資家・オーナー経営者に関わる主な改正を一覧で",
-      "url": "https://media.crefty.jp/column/fy2027-tax-reform-outline-summary-2026/",
-      "source": "税理士法人クレフティ",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "令和9年度税制改正大綱について、中小企業や不動産投資家、オーナー経営者に関わる主な改正点が一覧でまとめられている。"
-    },
-    {
-      "categoryId": "base-accounting",
-      "title": "2027年度（令和9年度）税制改正大綱が決定！押さえておきたい7つの改正ポイント",
-      "url": "https://article.ejinzai.jp/column/tax-reform-2027/",
-      "source": "e人材バンク",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "summary": "令和9年度税制改正大綱の決定を受け、企業実務者が押さえておくべき7つの改正ポイントが解説されている。"
     },
     {
       "categoryId": "base-law",
